@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阴与阳 · 中子与同步辐射</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23dce8f5'/%3E%3Cpath d='M 16,31 A 7.5 7.5 0 0 1 8.5,23.5 A 7.5 7.5 0 0 1 16,16 A 7.5 7.5 0 0 0 23.5,8.5 A 7.5 7.5 0 0 0 16,1 A 15 15 0 0 1 16,31 Z' fill='%2316202c'/%3E%3Ccircle cx='16' cy='8.5' r='3' fill='%2316202c'/%3E%3Ccircle cx='16' cy='23.5' r='3' fill='%23dce8f5'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#080b10;
+    --panel:#111823;
+    --panel2:#0d131c;
+    --line:#22303f;
+    --ink:#e8eef6;
+    --sub:#8496ab;
+    --accent:#4da3ff;
+    --accent2:#ffb457;
+    /* 阴/阳两侧的主色：深色主题下阳是冷白
+       c-n/c-x = 色块填充色，c-*-ink = 文字墨色，c-*-b = 标签边框色 */
+    --c-n:#5b8ac9;  --c-n-ink:#8fb6ea;  --c-n-b:#5b8ac9;
+    --c-x:#eef4fb;  --c-x-ink:#eef4fb;  --c-x-b:#eef4fb;
+    /* 色块辉光：深色主题上用亮色才有"发光"感；浅色主题必须换成
+       半透明的亮蓝，否则深墨色辉光会在纸白底上糊成一团脏影。 */
+    --glow-n:rgba(143,182,234,.85);  --glow-x:rgba(238,244,251,.85);
+    /* 组件 */
+    --topbar1:#131c27;  --topbar2:#0d131c;
+    --seg-bg:#0a1017;    --seg-hover:#141d28;  --on-accent:#05121f;
+    --btn-bg:#141d28;    --scrollbar:#223040;
+    --tech-hover-bg:#16202c;  --tech-hover-line:#27374a;  --tech-on-bg:#15263a;
+    --stage-bg:radial-gradient(ellipse at 50% 42%, #1a2431 0%, #0d131b 52%, #06090d 100%);
+    --label-bg:rgba(9,14,21,.78);
+    --text-dim:#74889f;  --text-body:#c3d0de;  --text-note:#93a4b8;  --hint:#6e8298;
+    --wiki-bg:#131c27;   --wiki-hover-bg:#152131;
+    --vs-bg:rgba(255,180,87,.07);  --vs-text:#c9b393;
+    --meta-n-bg:rgba(91,138,201,.12);  --meta-n-line:rgba(91,138,201,.3);
+    --meta-s-bg:rgba(238,244,251,.07);  --meta-s-line:rgba(238,244,251,.22);
+    --ref-text:#9fb1c6;  --ref-line:#1c2734;
+    /* 顶栏 logo */
+    --logo-bg:#eef4fb;  --logo-fg:#16202c;
+  }
+  /* 浅色主题：纸白 UI + 板岩蓝灰舞台。
+     太极必须同时有"很暗"和"很亮"两半，所以画布底色不能是纯白，
+     否则白色阳片会彻底融进背景 —— 这里取中间调，白阳片与深阴片都能分辨。 */
+  body.light{
+    --bg:#eef2f7;
+    --panel:#ffffff;
+    --panel2:#f5f8fc;
+    --line:#d9e2ed;
+    --ink:#14202e;
+    --sub:#5c7086;
+    --accent:#0f6fc4;
+    --accent2:#8a5410;
+    /* 色块用色（圆点/色条），文字用色另设一套，避免浅底上浅字看不清。
+       画布上阴=深蓝点、阳=纯白点，UI 色块沿用同一套语义：
+       阴侧取深海军蓝（白底上 10:1），阳侧取纯白 —— 白块在白底上看不见，
+       靠 1px 描边（--c-x-b）勾出轮廓，所以 --c-x-b 必须是对比度足够的蓝。 */
+    --c-n:#1b3d6b;  --c-n-ink:#123054;  --c-n-b:#1b3d6b;
+    --c-x:#ffffff;  --c-x-ink:#4a6a86;  --c-x-b:#5b8cc0;
+    /* 浅色主题的辉光：换成半透明亮蓝。深色主题靠 currentColor（亮白/亮蓝）
+       制造发光感；浅底上同样的颜色会变成一圈灰影，所以改用带透明度的蓝。 */
+    --glow-n:rgba(91,138,201,.55);  --glow-x:rgba(91,140,192,.45);
+    --topbar1:#ffffff;  --topbar2:#f2f6fb;
+    --seg-bg:#eef3f9;    --seg-hover:#e2ebf5;  --on-accent:#ffffff;
+    --btn-bg:#eef3f9;    --scrollbar:#c3d2e2;
+    --tech-hover-bg:#f2f7fd;  --tech-hover-line:#c9dcef;  --tech-on-bg:#e6f0fb;
+    /* 舞台底色：必须是中间调 —— 太极要同时有"很暗"和"很亮"两半，
+       纯白底会让白色阳片彻底消失，纯黑底则与深色主题无异。
+       取中心偏深、边缘偏亮的均匀板岩蓝灰，两半都能从背景里跳出来。 */
+    --stage-bg:radial-gradient(ellipse at 50% 42%, #61748d 0%, #74879f 55%, #8698b0 100%);
+    --label-bg:rgba(255,255,255,.88);
+          --text-dim:#5f7286;  --text-body:#3d5068;  --text-note:#54677e;  --hint:#5f7286;    --wiki-bg:#f2f6fb;   --wiki-hover-bg:#e6effa;
+    --vs-bg:rgba(184,116,26,.08);  --vs-text:#7a5a2c;
+    --meta-n-bg:rgba(47,107,181,.10);  --meta-n-line:rgba(47,107,181,.28);
+    --meta-s-bg:rgba(120,160,200,.12);  --meta-s-line:rgba(120,160,200,.34);
+    --ref-text:#4a5e75;  --ref-line:#d7e0ea;
+    --logo-bg:#dce8f5;  --logo-fg:#16202c;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; height:100%; }
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+    font-size:13px;
+    overflow:hidden;
+  }
+  #app{ height:100vh; display:flex; flex-direction:column; }
+
+  /* ---------- 顶栏 ---------- */
+  .topbar{
+    display:flex; align-items:center; gap:14px;
+    padding:9px 14px;
+    background:linear-gradient(180deg,var(--topbar1),var(--topbar2));
+    border-bottom:1px solid var(--line);
+    flex:0 0 auto;
+  }
+  .brand{ display:flex; align-items:center; gap:10px; }
+  .brand .logo{
+    width:30px; height:30px; flex:0 0 auto; border-radius:50%;
+    box-shadow:0 0 0 1px var(--line);
+    filter:drop-shadow(0 0 7px rgba(120,170,230,.40));
+  }
+  .brand .logo svg{ display:block; width:100%; height:100%; }
+  .brand .t1{ font-size:1rem; font-weight:600; letter-spacing:.3px; }
+  .spacer{ flex:1 1 auto; }
+  .ctl-group{ display:flex; align-items:center; gap:7px; }
+  .ctl-label{ font-size:.74rem; color:var(--sub); }
+  .seg{ display:inline-flex; background:var(--seg-bg); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  .seg button{
+    background:transparent; border:none; color:var(--sub);
+    font-size:.76rem; padding:5px 11px; cursor:pointer; font-family:inherit;
+    border-right:1px solid var(--line);
+  }
+  .seg button:last-child{ border-right:none; }
+  .seg button:hover{ color:var(--ink); background:var(--seg-hover); }
+  .seg button.on{ background:var(--accent); color:var(--on-accent); font-weight:600; }
+  .top-btn{
+    background:var(--btn-bg); border:1px solid var(--line); color:var(--ink);
+    font-size:.78rem; padding:6px 12px; border-radius:6px; cursor:pointer; font-family:inherit;
+  }
+  .top-btn:hover{ border-color:var(--accent); color:var(--accent); }
+  .chk{ display:inline-flex; align-items:center; gap:5px; font-size:.78rem; color:var(--sub); cursor:pointer; user-select:none; }
+  .chk input{ accent-color:var(--accent); cursor:pointer; }
+
+  /* ---------- 三栏 ---------- */
+  .layout{
+    flex:1 1 auto; min-height:0;
+    display:grid; grid-template-columns:270px minmax(0,1fr) 312px;
+    gap:9px; padding:9px;
+  }
+  .col{
+    background:var(--panel); border:1px solid var(--line); border-radius:9px;
+    display:flex; flex-direction:column; min-height:0; overflow:hidden;
+  }
+  .col-head{
+    padding:8px 12px; font-size:.82rem; font-weight:600; letter-spacing:.4px;
+    border-bottom:1px solid var(--line);
+    background:var(--panel2);
+    display:flex; align-items:center; gap:8px;
+    flex:0 0 auto;
+  }
+  .col-head .badge{
+    font-size:.68rem; font-weight:400; color:var(--sub);
+    border:1px solid var(--line); border-radius:10px; padding:2px 8px;
+  }
+  .col-body{ flex:1 1 auto; overflow-y:auto; padding:11px 12px; }
+  .col-body::-webkit-scrollbar{ width:8px; }
+  .col-body::-webkit-scrollbar-thumb{ background:var(--scrollbar); border-radius:4px; }
+  .col-body::-webkit-scrollbar-track{ background:transparent; }
+
+  .group{ margin-bottom:15px; }
+  .group h3{
+    font-size:.76rem; color:var(--accent); margin:0 0 8px;
+    font-weight:600; letter-spacing:.5px; text-transform:none;
+    display:flex; align-items:center; gap:7px;
+  }
+  .group h3::before{ content:""; width:3px; height:12px; background:var(--accent); border-radius:2px; }
+  .group h3 .dot{
+    width:8px; height:8px; border-radius:50%; display:inline-block;
+    box-shadow:0 0 0 1px var(--ring,transparent);
+  }
+  .group h3 .hint{ margin-left:auto; font-size:.66rem; color:var(--sub); font-weight:400; }
+
+  /* ---------- 技术列表 ---------- */
+  .tech{
+    display:flex; align-items:flex-start; gap:9px;
+    padding:7px 9px; margin-bottom:5px;
+    border:1px solid transparent; border-radius:7px;
+    cursor:pointer; transition:background .15s, border-color .15s;
+  }
+  .tech:hover{ background:var(--tech-hover-bg); border-color:var(--tech-hover-line); }
+  .tech.on{ background:var(--tech-on-bg); border-color:var(--accent); }
+  .tech .swatch{
+    width:9px; height:9px; border-radius:50%; margin-top:4px; flex:0 0 auto;
+    box-shadow:0 0 0 1px var(--ring,transparent), 0 0 8px var(--glow,currentColor);
+  }
+  .tech .tx{ min-width:0; flex:1 1 auto; }
+  .tech .c1{ display:flex; align-items:baseline; gap:7px; }
+  .tech .code{ font-size:.8rem; font-weight:700; letter-spacing:.6px; font-family:Consolas,monospace; }
+  .tech .nm{ font-size:.75rem; color:var(--sub); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .tech .d2{ font-size:.7rem; color:var(--text-dim); margin-top:2px; line-height:1.5; }
+  .tech .link{
+    font-size:.66rem; color:var(--accent); opacity:0; transition:opacity .15s;
+    white-space:nowrap; align-self:center;
+  }
+  .tech:hover .link, .tech.on .link{ opacity:1; }
+
+  /* ---------- 画布 ---------- */
+  .col.mid .col-body{ padding:0; display:flex; flex-direction:column; overflow:hidden; }
+  .stage{
+    flex:1 1 auto; position:relative; min-height:0;
+    background:var(--stage-bg);
+    transition:background .35s ease;
+  }
+  .stage canvas{ display:block; width:100%; height:100%; }
+  .labels-layer{ position:absolute; inset:0; pointer-events:none; }
+  .nd-label{
+    position:absolute; transform:translate(-50%,-50%);
+    pointer-events:auto; cursor:pointer;
+    display:flex; align-items:center; gap:6px;
+    padding:3px 9px 3px 7px;
+    background:var(--label-bg);
+    border:1px solid var(--line);
+    border-left-width:3px;
+    border-radius:5px;
+    font-size:.72rem; white-space:nowrap;
+    transition:opacity .18s, transform .18s, box-shadow .18s, background .35s ease, border-color .35s ease;
+    backdrop-filter:blur(3px);
+  }
+  .nd-label .c{ font-weight:700; letter-spacing:.6px; font-family:Consolas,monospace; }
+  .nd-label .n{ color:var(--sub); }
+  /* 舞台不够宽时的分级降级：先藏名称只留代号，再微缩字号。
+     由 applyLabelPolicy() 按舞台实际尺寸切换，配套相机自动后退。 */
+  .nd-label.code .n{ display:none; }
+  .nd-label.sm{ font-size:.66rem; }
+  .nd-label:hover, .nd-label.on{ box-shadow:0 0 16px rgba(77,163,255,.4); border-color:var(--accent); }
+  .nd-label.back{ opacity:.22; }
+  .nd-label.hidden{ opacity:0; pointer-events:none; }
+
+  .stage-bar{
+    flex:0 0 auto; display:flex; align-items:center; gap:14px;
+    padding:6px 12px; border-top:1px solid var(--line); background:var(--panel2);
+    font-size:.74rem; color:var(--sub);
+  }
+  .legend{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .legend i{
+    display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:5px;
+    box-shadow:0 0 0 1px var(--ring,transparent), 0 0 7px var(--glow,currentColor);
+  }
+  .hint{ color:var(--hint); }
+
+  /* ---------- 详情卡 ---------- */
+  .detail{
+    background:var(--panel2); border:1px solid var(--line); border-radius:8px;
+    padding:12px 13px; margin-bottom:12px;
+  }
+  .detail .dcode{
+    font-size:1.35rem; font-weight:700; letter-spacing:1.6px;
+    font-family:Consolas,monospace; line-height:1.1;
+  }
+  .detail .dname{ font-size:.8rem; margin-top:4px; }
+  .detail .dname .en{ color:var(--ink); }
+  .detail .dname .zh{ color:var(--sub); }
+  .kv{ display:flex; gap:8px; margin-top:9px; font-size:.73rem; line-height:1.6; }
+  .kv .k{ color:var(--sub); flex:0 0 auto; min-width:64px; }
+  .kv .v{ color:var(--ink); flex:1 1 auto; }
+  .detail .desc{ font-size:.78rem; line-height:1.85; color:var(--text-body); margin-top:10px; }
+  .detail .vs{
+    margin-top:10px; padding:8px 10px; border-left:2px solid var(--accent2);
+    background:var(--vs-bg); border-radius:0 5px 5px 0;
+    font-size:.73rem; line-height:1.75; color:var(--vs-text);
+  }
+  .detail .vs b{ color:var(--accent2); }
+  .wiki-links{ display:flex; gap:8px; margin-top:12px; flex-wrap:wrap; }
+  .wiki-btn{
+    display:inline-flex; align-items:center; gap:6px;
+    padding:6px 11px; border-radius:6px; font-size:.75rem;
+    border:1px solid var(--line); background:var(--wiki-bg); color:var(--ink);
+    text-decoration:none; transition:.15s;
+  }
+  .wiki-btn:hover{ border-color:var(--accent); color:var(--accent); background:var(--wiki-hover-bg); }
+  .wiki-btn .ext{ font-size:.68rem; color:var(--sub); }
+
+  .note{
+    font-size:.73rem; line-height:1.85; color:var(--text-note);
+    background:var(--panel2); border:1px solid var(--line);
+    border-radius:8px; padding:11px 12px; margin-bottom:12px;
+  }
+  .note b{ color:var(--ink); }
+  .note .metaphor{ display:flex; gap:9px; margin-top:9px; }
+  .note .metaphor div{ flex:1 1 0; border-radius:6px; padding:8px 9px; font-size:.71rem; line-height:1.7; }
+  .note .mn{ background:var(--meta-n-bg); border:1px solid var(--meta-n-line); }
+  .note .ms{ background:var(--meta-s-bg); border:1px solid var(--meta-s-line); }
+  .note .metaphor b{ display:block; margin-bottom:3px; }
+
+  .ref-list a{
+    display:block; font-size:.73rem; color:var(--ref-text); text-decoration:none;
+    padding:4px 0; border-bottom:1px dashed var(--ref-line);
+  }
+  .ref-list a:hover{ color:var(--accent); }
+  .ref-list a:last-child{ border-bottom:none; }
+
+  .fallback{
+    position:absolute; inset:0; display:none;
+    align-items:center; justify-content:center; text-align:center;
+    color:var(--sub); font-size:.85rem; padding:30px; line-height:1.9;
+  }
+
+  @media (max-width:1180px){
+    .layout{ grid-template-columns:232px minmax(0,1fr); grid-template-rows:minmax(0,1fr) auto; }
+    .col.right{ grid-column:1 / -1; max-height:262px; }
+  }
+  @media (max-width:860px){
+    .ctl-group .ctl-label{ display:none; }
+  }
+</style>
+</head>
+<!-- 默认浅色风格：先在 body 元素上预置 light 类，
+     CSS 变量在首帧就取浅色值，不会先闪一下深色再切回来 -->
+<body class="light">
+<div id="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="15" fill="var(--logo-bg)"/>
+          <path d="M 16,31 A 7.5 7.5 0 0 1 8.5,23.5 A 7.5 7.5 0 0 1 16,16 A 7.5 7.5 0 0 0 23.5,8.5 A 7.5 7.5 0 0 0 16,1 A 15 15 0 0 1 16,31 Z" fill="var(--logo-fg)"/>
+          <circle cx="16" cy="8.5" r="3" fill="var(--logo-fg)"/>
+          <circle cx="16" cy="23.5" r="3" fill="var(--logo-bg)"/>
+        </svg>
+      </span>
+      <div>
+        <div class="t1">{{ T.title }}</div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="ctl-group">
+      <span class="ctl-label">{{ T.langLabel }}</span>
+      <div class="seg">
+        <button :class="{on:lang==='zh'}" @click="lang='zh'">中文</button>
+        <button :class="{on:lang==='en'}" @click="lang='en'">EN</button>
+      </div>
+    </div>
+
+    <div class="ctl-group">
+      <span class="ctl-label">{{ T.densityLabel }}</span>
+      <div class="seg">
+        <button :class="{on:density===12000}" @click="setDensity(12000)">12k</button>
+        <button :class="{on:density===26000}" @click="setDensity(26000)">26k</button>
+        <button :class="{on:density===50000}" @click="setDensity(50000)">50k</button>
+      </div>
+    </div>
+
+    <div class="ctl-group">
+      <span class="ctl-label">{{ T.themeLabel }}</span>
+      <div class="seg">
+        <button :class="{on:theme==='light'}" @click="setTheme('light')">{{ T.themeLight }}</button>
+        <button :class="{on:theme==='dark'}" @click="setTheme('dark')">{{ T.themeDark }}</button>
+      </div>
+    </div>
+
+    <div class="ctl-group">
+      <label class="chk"><input type="checkbox" v-model="spin" @change="onSpin"> {{ T.spin }}</label>
+      <label class="chk"><input type="checkbox" v-model="glow" @change="onGlow"> {{ T.glow }}</label>
+      <label class="chk"><input type="checkbox" v-model="outline" @change="onOutline"> {{ T.outline }}</label>
+      <button class="top-btn" @click="resetView">{{ T.reset }}</button>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- ============ 左栏：技术清单 ============ -->
+    <div class="col">
+      <div class="col-head">{{ T.listTitle }} <span class="badge">{{ TECHS.length }}</span></div>
+      <div class="col-body">
+
+        <div class="group">
+          <h3><span class="dot" style="background:var(--c-n);color:var(--c-n);--ring:var(--c-n-b)"></span>{{ T.grpNeutron }}</h3>
+          <div v-for="t in neutronTechs" :key="t.id" class="tech"
+               :class="{on: sel===t.id}" @click="select(t.id)" @mouseenter="hover(t.id)" @mouseleave="hover(null)">
+            <span class="swatch" style="background:var(--c-n);color:var(--c-n);--ring:var(--c-n-b);--glow:var(--glow-n)"></span>
+            <span class="tx">
+              <span class="c1">
+                <span class="code" style="color:var(--c-n-ink)">{{ t.code }}</span>
+                <span class="nm">{{ lang==='zh' ? t.nameZh : t.nameEn }}</span>
+              </span>
+              <span class="d2">{{ lang==='zh' ? t.seesZh : t.seesEn }}</span>
+            </span>
+            <span class="link" @click.stop="openWiki(t)">↗ wiki</span>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3><span class="dot" style="background:var(--c-x);color:var(--c-x);--ring:var(--c-x-b)"></span>{{ T.grpSynch }}</h3>
+          <div v-for="t in synchTechs" :key="t.id" class="tech"
+               :class="{on: sel===t.id}" @click="select(t.id)" @mouseenter="hover(t.id)" @mouseleave="hover(null)">
+            <span class="swatch" style="background:var(--c-x);color:var(--c-x);--ring:var(--c-x-b);--glow:var(--glow-x)"></span>
+            <span class="tx">
+              <span class="c1">
+                <span class="code" style="color:var(--c-x-ink)">{{ t.code }}</span>
+                <span class="nm">{{ lang==='zh' ? t.nameZh : t.nameEn }}</span>
+              </span>
+              <span class="d2">{{ lang==='zh' ? t.seesZh : t.seesEn }}</span>
+            </span>
+            <span class="link" @click.stop="openWiki(t)">↗ wiki</span>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>{{ T.refsTitle }}</h3>
+          <div class="ref-list">
+            <a v-for="r in refs" :key="r.en" :href="r.en" target="_blank" rel="noopener">{{ r.labelEn }} / {{ r.labelZh }}</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============ 中栏：3D 画布 ============ -->
+    <div class="col mid">
+      <div class="col-head">
+        <span>{{ T.stageTitle }}</span>
+        <span class="badge">{{ T.stageBadge }}</span>
+      </div>
+      <div class="col-body">
+        <div class="stage" ref="stageBox">
+          <canvas ref="cv"></canvas>
+          <div class="labels-layer" ref="labelLayer"></div>
+          <div class="fallback" v-if="noWebGL">{{ T.fallback }}</div>
+        </div>
+        <div class="stage-bar">
+          <div class="legend">
+            <span style="color:var(--c-n-ink)"><i style="background:var(--c-n);--ring:var(--c-n-b);--glow:var(--glow-n)"></i>{{ T.legendNeutron }}</span>
+            <span style="color:var(--c-x-ink)"><i style="background:var(--c-x);--ring:var(--c-x-b);--glow:var(--glow-x)"></i>{{ T.legendSynch }}</span>
+          </div>
+          <span class="hint">{{ T.stageHint }}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 右栏：详情 ============ -->
+    <div class="col right">
+      <div class="col-head">{{ T.detailTitle }}</div>
+      <div class="col-body">
+
+        <div class="detail" v-if="cur">
+          <div class="dcode" :style="{color: cur.side==='n' ? 'var(--c-n-ink)' : 'var(--c-x-ink)'}">{{ cur.code }}</div>
+          <div class="dname">
+            <div class="en">{{ cur.nameEn }}</div>
+            <div class="zh">{{ cur.nameZh }}</div>
+          </div>
+          <div class="kv"><span class="k">{{ T.kProbe }}</span><span class="v">{{ lang==='zh' ? cur.probeZh : cur.probeEn }}</span></div>
+          <div class="kv"><span class="k">{{ T.kEnergy }}</span><span class="v">{{ lang==='zh' ? cur.energyZh : cur.energyEn }}</span></div>
+          <div class="kv"><span class="k">{{ T.kSees }}</span><span class="v">{{ lang==='zh' ? cur.seesZh : cur.seesEn }}</span></div>
+          <div class="desc">{{ lang==='zh' ? cur.descZh : cur.descEn }}</div>
+          <div class="vs"><b>{{ T.kVs }}</b> {{ lang==='zh' ? cur.vsZh : cur.vsEn }}</div>
+          <div class="wiki-links">
+            <a class="wiki-btn" :href="cur.wikiEn" target="_blank" rel="noopener">
+              <span>English Wikipedia</span><span class="ext">↗</span>
+            </a>
+            <a class="wiki-btn" v-if="cur.wikiZh" :href="cur.wikiZh" target="_blank" rel="noopener">
+              <span>中文维基百科</span><span class="ext">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="note">
+          <b>{{ T.metaTitle }}</b>
+          <div class="metaphor">
+            <div class="mn">
+              <b>{{ T.metaDark }}</b>
+              {{ T.metaDarkText }}
+            </div>
+            <div class="ms">
+              <b>{{ T.metaLight }}</b>
+              {{ T.metaLightText }}
+            </div>
+          </div>
+          <div style="margin-top:9px">{{ T.metaTail }}</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="libs/three.min.js"></script>
+<script src="libs/OrbitControls.js"></script>
+<script src="libs/vue.js"></script>
+<script>
+/* =========================================================================
+   阴与阳 · 中子与同步辐射 —— 同一座科学设施的两副面孔
+   纯前端：three.js（点云 + 拾取）+ Vue 2（界面状态）
+   ========================================================================= */
+
+/* ------------------------------------------------------------------ *
+ * 1. 技术数据（URL 已逐条通过 MediaWiki API 校验存在）
+ * ------------------------------------------------------------------ */
+var TECHS = [
+  {
+    id: 'nd', code: 'ND', side: 'n',
+    nameEn: 'Neutron Diffraction', nameZh: '中子衍射',
+    tagEn: 'Diffraction', tagZh: '中子衍射',
+    probeEn: 'Neutrons (thermal, cold)', probeZh: '中子（热中子 / 冷中子）',
+    energyEn: '~0.02–0.2 eV  ⇒  λ ≈ 1–4 Å', energyZh: '~0.02–0.2 eV  ⇒  λ ≈ 1–4 Å',
+    seesEn: 'Atomic positions in a periodic crystal',
+    seesZh: '周期晶体中的原子位置',
+    descEn: 'Neutrons scatter elastically from nuclei. Because the neutron wavelength (Å) is comparable to atomic spacings, the diffraction pattern encodes the lattice — and, unlike X-rays, nuclei scatter neutrons strongly regardless of atomic number, so light nuclei such as H and D stand out clearly.',
+    descZh: '中子在原子核上发生弹性散射。由于中子波长（Å 量级）与原子间距相当，衍射图样直接编码了晶格信息；且核散射强度基本不随原子序数变化，氢、氘等轻元素反而格外醒目。',
+    vsEn: 'Use neutrons when you need hydrogen positions, or when X-rays are blocked by heavy elements such as lead or uranium.',
+    vsZh: '需要氢的位置、或样品含铅铀等重元素导致 X 射线难以穿透时，用中子。',
+    wikiEn: 'https://en.wikipedia.org/wiki/Neutron_diffraction',
+    wikiZh: 'https://zh.wikipedia.org/wiki/中子衍射技术'
+  },
+  {
+    id: 'npdf', code: 'NPDF', side: 'n',
+    nameEn: 'Neutron Pair Distribution Function', nameZh: '中子对分布函数',
+    tagEn: 'Pair Dist.', tagZh: '对分布函数',
+    probeEn: 'Neutrons (total scattering)', probeZh: '中子（全散射）',
+    energyEn: 'broad range, λ ≈ 0.5–3 Å', energyZh: '宽波段，λ ≈ 0.5–3 Å',
+    seesEn: 'Local coordination, even without long-range order',
+    seesZh: '局域配位，即使没有长程有序',
+    descEn: 'The total-scattering pattern is Fourier transformed into real space, giving the pair distribution function G(r): a direct histogram of interatomic distances. Because it needs no periodicity, it works equally well on liquids, glasses, amorphous films and nanoparticles.',
+    descZh: '把全散射图样做傅里叶变换，得到实空间的对分布函数 G(r)——原子间距的直接直方图。由于不要求周期性，它对液体、玻璃、非晶薄膜和纳米颗粒同样有效。',
+    vsEn: 'NPDF is the neutron twin of XPDF: same idea, but the neutron probe is far more sensitive to hydrogen and light elements.',
+    vsZh: 'NPDF 是 XPDF 的中子孪生兄弟：思路完全相同，但中子探针对氢与轻元素敏感得多。',
+    wikiEn: 'https://en.wikipedia.org/wiki/Pair_distribution_function',
+    wikiZh: ''
+  },
+  {
+    id: 'ni', code: 'NI', side: 'n',
+    nameEn: 'Neutron Imaging', nameZh: '中子成像',
+    tagEn: 'Imaging', tagZh: '中子成像',
+    probeEn: 'Neutrons (radiography / tomography)', probeZh: '中子（透射成像 / 断层成像）',
+    energyEn: '~meV, flux-driven', energyZh: '~meV，靠通量取胜',
+    seesEn: 'Bulk density of hydrogen-rich matter',
+    seesZh: '富氢物质体的三维密度分布',
+    descEn: 'Neutrons penetrate centimetres of metal and are strongly absorbed by hydrogen, so a neutron radiograph reads out where hydrogen sits: reactor fuel pins, lithium battery cells, moisture in concrete, and even counterfeits or archaeological finds.',
+    descZh: '中子能穿透数厘米厚的金属，却对氢有强烈吸收，因此中子照片直接读出氢在哪里：反应堆燃料棒、锂电池芯、混凝土中的含水量，甚至工业零件真伪与考古断代。',
+    vsEn: 'X-ray CT images heavy atoms well; neutron imaging is the complement for light atoms and for buried hydrogen.',
+    vsZh: 'X 射线断层成像擅长看重原子；中子成像正好补上轻原子与埋藏氢的盲区。',
+    wikiEn: 'https://en.wikipedia.org/wiki/Neutron_imaging',
+    wikiZh: ''
+  },
+  {
+    id: 'qens', code: 'QENS', side: 'n',
+    nameEn: 'Quasielastic Neutron Scattering', nameZh: '准弹性中子散射',
+    tagEn: 'Quasielastic', tagZh: '准弹性散射',
+    probeEn: 'Neutrons (quasielastic)', probeZh: '中子（准弹性）',
+    energyEn: 'μeV–meV energy transfer', energyZh: 'μeV–meV 量级能量转移',
+    seesEn: 'Atomic & molecular motion on ps time scales',
+    seesZh: '皮秒尺度上的原子与分子运动',
+    descEn: 'If the neutron exchanges only a fraction of a meV with the sample, the width of the scattered spectrum directly measures how fast the scatterers move. Translation, rotation and local vibrations of hydrogen are resolved — the neutron counterpart of NMR.',
+    descZh: '若中子只与样品交换不到一个 meV，散射谱的展宽就直接反映散射体运动有多快。氢原子的平移、转动与局域振动都能分辨——这是核磁共振的中子对应物。',
+    vsEn: 'QENS watches how things move; diffraction tells you where they sit. Together they give position plus dynamics.',
+    vsZh: 'QENS 看“怎么动”，衍射看“在哪”。两者合起来才同时给出位置与动力学。',
+    wikiEn: 'https://en.wikipedia.org/wiki/Quasielastic_neutron_scattering',
+    wikiZh: ''
+  },
+  {
+    id: 'sans', code: 'SANS', side: 'n',
+    nameEn: 'Small-Angle Neutron Scattering', nameZh: '小角中子散射',
+    tagEn: 'Small-Angle', tagZh: '小角中子',
+    probeEn: 'Neutrons (small-angle geometry)', probeZh: '中子（小角几何）',
+    energyEn: 'cold neutrons, λ ≈ 4–20 Å', energyZh: '冷中子，λ ≈ 4–20 Å',
+    seesEn: 'Mesoscale structure: 1 nm – 1 μm',
+    seesZh: '介观结构：1 nm – 1 μm',
+    descEn: 'Scattering at very small angles probes structure far beyond the atomic scale. Because the deflection angle is tiny, the resolution in real space is set by the sample–detector distance rather than by the wavelength — a ten-metre flight path resolves nanometre features in polymers, colloids, emulsions and biological macromolecules.',
+    descZh: '极小角度的散射探测的是远超原子尺度的结构。由于偏转角极小，实空间分辨率由样品到探测器的距离而非波长决定——十米长的飞行路径足以分辨聚合物、胶体、乳液与生物大分子中的纳米级特征。',
+    vsEn: 'SANS and SAXS share the geometry but not the probe: neutrons see hydrogen, so deuteration can be used to tune the contrast. The same hydrogen-rich sample can look completely different to the two.',
+    vsZh: 'SANS 与 SAXS 几何相同、探针不同：中子对氢敏感，可以用氘代来调节对比度。同一份富氢样品，在两台仪器上可能完全不同。',
+    wikiEn: 'https://en.wikipedia.org/wiki/Small-angle_neutron_scattering',
+    wikiZh: ''
+  },
+  {
+    id: 'xrd', code: 'XRD', side: 'x',
+    nameEn: 'X-ray Diffraction', nameZh: 'X 射线衍射',
+    tagEn: 'Diffraction', tagZh: 'X 射线衍射',
+    probeEn: 'X-rays (synchrotron or lab)', probeZh: 'X 射线（同步辐射或实验室）',
+    energyEn: '8–40 keV  ⇒  λ ≈ 0.3–1.5 Å', energyZh: '8–40 keV  ⇒  λ ≈ 0.3–1.5 Å',
+    seesEn: 'Crystal structure, phase, texture, stress',
+    seesZh: '晶体结构、物相、织构、残余应力',
+    descEn: 'Bragg diffraction from a periodic lattice. Because the X-ray wavelength is hundreds of picometres, a whole family of planes reflects at a slightly different angle — so the angular pattern separates families one by one, and the intensities refine into a full structural model.',
+    descZh: '周期晶格上的布拉格衍射。由于 X 射线波长在皮米量级，一族晶面各自以略微不同的角度反射，图样把各族逐一分开，强度再经精修即可还原完整结构模型。',
+    vsEn: 'XRD is fast, high-resolution and element-blind by and large — it sees the average electron density, not individual atoms.',
+    vsZh: 'XRD 快、分辨率高，但基本不区分元素——它看到的是平均电子密度，而非单个原子。',
+    wikiEn: 'https://en.wikipedia.org/wiki/X-ray_crystallography',
+    wikiZh: 'https://zh.wikipedia.org/wiki/X射线衍射'
+  },
+  {
+    id: 'xpdf', code: 'XPDF', side: 'x',
+    nameEn: 'X-ray Pair Distribution Function', nameZh: 'X 射线对分布函数',
+    tagEn: 'Pair Dist.', tagZh: 'X 对分布',
+    probeEn: 'X-rays (total scattering)', probeZh: 'X 射线（全散射）',
+    energyEn: 'wide range, 4–80 keV', energyZh: '宽波段，4–80 keV',
+    seesEn: 'Local structure of disordered and nano phases',
+    seesZh: '无序与纳米相的局域结构',
+    descEn: 'X-ray total scattering, Fourier transformed into G(r). With a much higher energy than neutrons, X-rays probe heavier atoms more strongly; with a very wide energy range they can follow chemical bonds that change with temperature or pressure, even in samples that never form a crystal.',
+    descZh: 'X 射线全散射经傅里叶变换得到 G(r)。X 射线能量远高于中子，对重原子更敏感；能量范围又宽，可以跟踪随温压变化的化学键，哪怕样品始终不结晶。',
+    vsEn: 'Compared with NPDF, XPDF favours heavy atoms and offers a far wider Q range, but misses hydrogen.',
+    vsZh: '相比 NPDF，XPDF 偏重重原子、Q 范围宽得多，但看不见氢。',
+    wikiEn: 'https://en.wikipedia.org/wiki/Pair_distribution_function',
+    wikiZh: ''
+  },
+  {
+    id: 'xas', code: 'XAS', side: 'x',
+    nameEn: 'X-ray Absorption Spectroscopy', nameZh: 'X 射线吸收谱',
+    tagEn: 'Absorption', tagZh: 'X 吸收谱',
+    probeEn: 'X-rays (absorption edge)', probeZh: 'X 射线（吸收边）',
+    energyEn: 'tunable, element-specific edges', energyZh: '可调谐，逐元素吸收边',
+    seesEn: 'Oxidation state & coordination of one element',
+    seesZh: '单一元素的价态与配位环境',
+    descEn: 'Tune the photon energy across an absorption edge and only that element responds: the edge position gives the oxidation state, while the EXAFS oscillations encode the number and distance of neighbouring atoms. The measurement is element-selective, non-destructive and works in solids, liquids and, with a cell window, in vivo.',
+    descZh: '把光子能量调到某元素的吸收边附近，只有该元素会响应：吸收边位置给出价态，EXAFS 振荡给出邻居原子的数目与距离。该测量元素选择性、无损，固体液体皆可，借助窗片甚至能做活体测量。',
+    vsEn: 'XAS is element-specific but averaged over the whole sample; XRD is structural but not element-specific.',
+    vsZh: 'XAS 对元素有选择性却是全样品平均；XRD 有结构信息却不区分元素。',
+    wikiEn: 'https://en.wikipedia.org/wiki/X-ray_absorption_spectroscopy',
+    wikiZh: ''
+  },
+  {
+    id: 'xct', code: 'XCT', side: 'x',
+    nameEn: 'X-ray Computed Tomography', nameZh: 'X 射线计算机断层成像',
+    tagEn: 'Tomography', tagZh: 'X 射线断层',
+    probeEn: 'X-rays (many projections)', probeZh: 'X 射线（多角度投影）',
+    energyEn: '20–200 keV, microfocus', energyZh: '20–200 keV，微焦点',
+    seesEn: 'Three-dimensional morphology, non-destructively',
+    seesZh: '无损三维形貌',
+    descEn: 'Rotate the sample and collect hundreds of projections, then reconstruct a volume. Microfocus synchrotron beams reach micrometre resolution, enough to watch a battery electrode crack, a composite delaminate, the internal structure of a fossil, or the tracheal system of an insect.',
+    descZh: '转动样品采集上百幅投影，再重建出三维体。同步辐射的微焦点束流可达微米分辨率，足以看清电池电极的裂纹、复合材料的分层、化石的内部结构，乃至昆虫的气管系统。',
+    vsEn: 'XCT gives shape and internal morphology; diffraction gives lattice-level structure. Often the best answer is both.',
+    vsZh: 'XCT 给的是形貌与内部构造，衍射给的是晶格层面的结构。最好的答案往往是两者都做。',
+    wikiEn: 'https://en.wikipedia.org/wiki/CT_scan',
+    wikiZh: 'https://zh.wikipedia.org/wiki/计算机体层成像'
+  },
+  {
+    id: 'saxs', code: 'SAXS', side: 'x',
+    nameEn: 'Small-Angle X-ray Scattering', nameZh: '小角 X 射线散射',
+    tagEn: 'Small-Angle', tagZh: '小角 X 射线',
+    probeEn: 'X-rays (small-angle geometry)', probeZh: 'X 射线（小角几何）',
+    energyEn: '8–40 keV  ⇒  q ≈ 0.001–0.5 Å⁻¹', energyZh: '8–40 keV  ⇒  q ≈ 0.001–0.5 Å⁻¹',
+    seesEn: 'Mesoscale structure: 1 nm – 1 μm',
+    seesZh: '介观结构：1 nm – 1 μm',
+    descEn: 'The same small-angle geometry as SANS, but with a far shorter wavelength and a much brighter source. Synchrotron X-rays deliver a whole scattering curve in seconds, resolving nanometre-scale structure in block-copolymer micelles, nanoparticles, surfactants and amyloid fibrils — and because X-rays couple to electrons, dense particles in a soft matrix stand out clearly.',
+    descZh: '与 SANS 同样的小角几何，但波长短得多、源也亮得多。同步辐射 X 射线几秒就能拿到一条完整散射曲线，分辨嵌段共聚物胶束、纳米颗粒、表面活性剂与类淀粉纤维中的纳米级结构；又因为 X 射线耦合于电子，软基体里的致密颗粒格外醒目。',
+    vsEn: 'SAXS is fast and needs only milligrams of sample; SANS is slower but far more sensitive to hydrogen. The pair is often measured on the same sample, at the same beamline, within hours of each other.',
+    vsZh: 'SAXS 快、几毫克样品就够；SANS 慢些，但对氢敏感得多。同一台站上常常在几小时内对同一份样品把两者都测一遍。',
+    wikiEn: 'https://en.wikipedia.org/wiki/Small-angle_X-ray_scattering',
+    wikiZh: 'https://zh.wikipedia.org/wiki/小角度X射线散射'
+  }
+];
+
+var REFS = [
+  { labelEn: 'Synchrotron radiation', labelZh: '同步辐射', en: 'https://en.wikipedia.org/wiki/Synchrotron_radiation', zh: 'https://zh.wikipedia.org/wiki/同步辐射' },
+  { labelEn: 'Neutron scattering', labelZh: '中子散射', en: 'https://en.wikipedia.org/wiki/Neutron_scattering', zh: '' },
+  { labelEn: "Bragg's law", labelZh: '布喇格定律', en: 'https://en.wikipedia.org/wiki/Bragg%27s_law', zh: '' },
+  { labelEn: 'Extended X-ray absorption fine structure', labelZh: '扩展 XAFS', en: 'https://en.wikipedia.org/wiki/Extended_X-ray_absorption_fine_structure', zh: '' },
+  { labelEn: 'X-ray diffraction', labelZh: 'X 射线衍射', en: 'https://en.wikipedia.org/wiki/X-ray_diffraction', zh: 'https://zh.wikipedia.org/wiki/X射线衍射' }
+];
+
+/* ------------------------------------------------------------------ *
+ * 2. 文案字典
+ * ------------------------------------------------------------------ */
+var DICT = {
+  zh: {
+    title: '阴与阳 · 中子与同步辐射',
+    langLabel: '语言',
+    densityLabel: '点云密度',
+    spin: '自动旋转',
+    glow: '边缘辉光',
+    outline: '轮廓线',
+    themeLabel: '风格',
+    themeDark: '深色',
+    themeLight: '浅色',
+    reset: '重置视角',
+    listTitle: '技术图谱',
+    grpNeutron: '阴 · 中子技术',
+    grpSynch: '阳 · 同步辐射技术',
+    refsTitle: '延伸阅读',
+    stageTitle: '三维太极点云',
+    stageBadge: '黑 = 中子　|　白 = 同步辐射',
+    stageHint: '拖拽旋转 · 滚轮缩放 · 点击亮点打开维基百科',
+    fallback: '你的浏览器未启用 WebGL，无法渲染三维点云。<br>请更换浏览器或开启硬件加速后重试。',
+    detailTitle: '技术详情',
+    kProbe: '探针',
+    kEnergy: '典型能量',
+    kSees: '能看到什么',
+    kVs: '选型提示',
+    metaTitle: '为什么用太极？',
+    metaDark: '阴 · 中子',
+    metaLight: '阳 · 同步辐射',
+    metaDarkText: '波长 Å 量级，能量 meV 量级。慢，因此温和；轻，因此穿透。看氢、看运动。',
+    metaLightText: '波长皮米量级，能量 keV 量级。快，因此锋利；重，因此挑重原子。看结构、看形貌。',
+    metaTail: '太极不是对立，而是互补：同一个样品，两种探针会给出彼此无法替代的信息。这正是同步辐射与散裂中子源常被并列提及的原因。'
+  },
+  en: {
+    title: 'Yin & Yang · Neutrons and Synchrotron Radiation',
+    langLabel: 'Lang',
+    densityLabel: 'Point density',
+    spin: 'Auto-rotate',
+    glow: 'Edge glow',
+    outline: 'Outline',
+    themeLabel: 'Theme',
+    themeDark: 'Dark',
+    themeLight: 'Light',
+    reset: 'Reset view',
+    listTitle: 'Technique atlas',
+    grpNeutron: 'Yin · Neutron techniques',
+    grpSynch: 'Yang · Synchrotron techniques',
+    refsTitle: 'Further reading',
+    stageTitle: 'Three-dimensional taiji point cloud',
+    stageBadge: 'Dark = neutrons | Light = synchrotron',
+    stageHint: 'Drag to orbit · scroll to zoom · click a node for Wikipedia',
+    fallback: 'WebGL is unavailable in this browser, so the 3D point cloud cannot be rendered.<br>Try another browser or enable hardware acceleration.',
+    detailTitle: 'Technique detail',
+    kProbe: 'Probe',
+    kEnergy: 'Typical energy',
+    kSees: 'Reveals',
+    kVs: 'When to pick it',
+    metaTitle: 'Why a taiji?',
+    metaDark: 'Yin · Neutrons',
+    metaLight: 'Yang · Synchrotron',
+    metaDarkText: 'Å wavelengths, meV energies. Slow, therefore gentle; light, therefore penetrating. Sees hydrogen, sees motion.',
+    metaLightText: 'Picometre wavelengths, keV energies. Fast, therefore sharp; heavy, therefore selective. Sees structure, sees morphology.',
+    metaTail: 'A taiji is not opposition but complementarity: for one sample, two probes return information neither can supply alone — which is why synchrotrons and spallation neutron sources are so often paired.'
+  }
+};
+
+/* ------------------------------------------------------------------ *
+ * 3. 太极几何：S 形分界线把大圆分成两半，再补两个小圆点睛
+ *
+ *    经典手绘太极的真实结构（关键：不是"两个半圆叠一起"）：
+ *
+ *      ① 外圆 —— 半径 R 的整圆；
+ *      ② S 形分界线 —— 由 4 段 1/4 圆弧首尾相接：
+ *           段1  圆心 M=(0, +R/2)  (0,+R) → (+R/2, +R/2)
+ *           段2  圆心 M=(0, +R/2)  (+R/2,+R/2) → (0, 0)
+ *           段3  圆心 N=(0, −R/2)  (0, 0) → (−R/2, −R/2)
+ *           段4  圆心 N=(0, −R/2)  (−R/2,−R/2) → (0, −R)
+ *         即"上小圆的右半弧 + 下小圆的左半弧"，关于原点 180° 中心对称，
+ *         所以它把大圆切成面积相等的两块：
+ *           分界线左侧（含左上那一大块）= 阳(light，同步辐射)
+ *           分界线右侧（含右下那一大块）= 阴(dark，中子)
+ *      ③ 点睛 —— 两个独立的小圆（半径 ≈ R/5），不是 R/2 的半圆：
+ *           M=(0, +R/2) 处的阴眼，嵌在左上阳块里；
+ *           N=(0, −R/2) 处的阳眼，嵌在右下阴块里。
+ *         加眼后黑白面积仍然各半：πR²/2 − π(0.2R)² + π(0.2R)² = πR²/2。
+ *
+ *    图案定义在 XY 平面（法线沿 Z 轴），"上"为 +y，正对默认相机。
+ *    注意 half 必须与盘的半径匹配，否则正投影出来的不是太极图。
+ * ------------------------------------------------------------------ */
+var SPHERE_R = 2.15;
+var TAIJI_HALF = SPHERE_R * 0.5;
+var TAIJI_EYE_R = SPHERE_R * 0.20;   // 点睛小眼半径
+
+/* +1 = 阳（light，同步辐射）; -1 = 阴（dark，中子） */
+function taijiSide(x, y, half) {
+  var d1 = Math.sqrt(x * x + (y - half) * (y - half));   // 到上小圆圆心 M
+  var d2 = Math.sqrt(x * x + (y + half) * (y + half));   // 到下小圆圆心 N
+  var side;
+  if (y >= 0) {
+    /* 上半：S 曲线 = 上小圆的右半弧；弧左（含小圆内部）为阳，弧右为阴 */
+    side = (x <= 0 || d1 <= half) ? 1 : -1;
+  } else {
+    /* 下半：S 曲线 = 下小圆的左半弧；弧左为阳，弧右为阴 */
+    side = (x <= 0 && d2 >= half) ? 1 : -1;
+  }
+  /* 点睛：上为阴眼（嵌在阳块里）、下为阳眼（嵌在阴块里） */
+  if (d1 <= TAIJI_EYE_R) side = -1;
+  if (d2 <= TAIJI_EYE_R) side = 1;
+  return side;
+}
+
+/* 点到一段圆弧（圆心 cx,cy、半径 r、角度 a0..a1 弧度）的最短距离 */
+function arcDistance(px, py, cx, cy, r, a0, a1) {
+  var dx = px - cx, dy = py - cy;
+  var d = Math.sqrt(dx * dx + dy * dy);
+  var a = Math.atan2(dy, dx);
+  var lo = a0, hi = a1, t;
+  if (hi < lo) { t = lo; lo = hi; hi = t; }
+  /* 把 a 折算到 [lo, lo+2π] 区间，再判断是否落在弧上 */
+  while (a < lo) a += 2 * Math.PI;
+  while (a > lo + 2 * Math.PI) a -= 2 * Math.PI;
+  if (a >= lo && a <= hi) return Math.abs(d - r);
+  /* 不在弧上：取弧的两个端点中更近的一个 */
+  var e0x = cx + r * Math.cos(lo), e0y = cy + r * Math.sin(lo);
+  var e1x = cx + r * Math.cos(hi), e1y = cy + r * Math.sin(hi);
+  var d0 = Math.sqrt((px - e0x) * (px - e0x) + (py - e0y) * (py - e0y));
+  var d1 = Math.sqrt((px - e1x) * (px - e1x) + (py - e1y) * (py - e1y));
+  return d0 < d1 ? d0 : d1;
+}
+
+/* 到 S 形分界线（真正的边界弧）的距离，用于点亮边界，half 同上 */
+function taijiEdgeDist(x, y, half) {
+  var D = Math.PI / 180;
+  if (y >= 0) return arcDistance(x, y, 0, half, half, -90 * D, 90 * D);
+  return arcDistance(x, y, 0, -half, half, 90 * D, 270 * D);
+}
+
+/* 方向（球外节点）投影到太极盘后的归属 */
+function taijiSideDir(vx, vy) {
+  var dxy = Math.sqrt(vx * vx + vy * vy);
+  if (dxy < 1e-9) return 1;
+  return taijiSide(vx * SPHERE_R / dxy, vy * SPHERE_R / dxy, TAIJI_HALF);
+}
+
+/* 采样一段圆弧（XY 平面），返回 [x,y, x,y, ...]；close 时绕成一个整圆 */
+function arcSamples(cx, cy, r, a0, a1, n, close) {
+  var m = close ? n : n + 1;
+  var out = new Array(m * 2);
+  for (var i = 0; i < m; i++) {
+    var a = a0 + (a1 - a0) * (i / n);
+    out[i * 2] = cx + r * Math.cos(a);
+    out[i * 2 + 1] = cy + r * Math.sin(a);
+  }
+  return out;
+}
+
+/* 把若干段弧拼成一条折线，返回 [x,y,z, x,y,z, ...] */
+function polyline(parts, z, close) {
+  var pts = [];
+  for (var i = 0; i < parts.length; i++) {
+    var p = parts[i];
+    for (var j = 0; j < p.length; j += 2) {
+      var m = pts.length;
+      if (m >= 3 && Math.abs(pts[m - 3] - p[j]) < 1e-9 &&
+          Math.abs(pts[m - 2] - p[j + 1]) < 1e-9) continue;   // 去掉接缝处的重复点
+      pts.push(p[j], p[j + 1], z);
+    }
+  }
+  if (close && pts.length >= 6) pts.push(pts[0], pts[1], pts[2]);
+  return pts;
+}
+
+/* 可复现的伪随机数（mulberry32） */
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    var t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/* ------------------------------------------------------------------ *
+ * 4. three.js 场景
+ * ------------------------------------------------------------------ */
+var NODE_R = 3.0;
+
+var SCENE = {
+  renderer: null, scene: null, camera: null, controls: null,
+  points: null, dust: null, geo: null, outline: null,
+  count: 0, spin: true, glow: true, outlineOn: true, noWebGL: false,
+  nodes: [], ray: null, mouse: { x: 0, y: 0 }, hovered: null,
+      labelLayer: null, baseCam: { x: 2.18, y: 1.55, z: 8.28 }, clock: null,  tmpV: null, tmpN: null, tmpW: null
+};
+
+/* ------------------------------------------------------------------ *
+ * 4b. 主题配色表（three.js 侧）
+ *
+ *   UI 层的颜色由 CSS 变量切换（:root / body.light）；
+ *   这里管的是画布内 three.js 对象的颜色，两边一一对应：
+ *     点云阴阳两色与亮度抖动范围、轮廓线 8 色、节点 8 色、星尘亮度。
+ *
+ *   浅色主题的关键取舍：舞台背景改用中间调的板岩蓝灰
+ *   （CSS --stage-bg），否则"白"的阳片在纯白背景上会彻底看不见。
+ *   背景是中间调后，阳片点要够亮、阴片点要够暗才拉得开，
+ *   所以浅色主题把点云亮度抖动范围收窄（b 越接近 1 越均匀）。
+ * ------------------------------------------------------------------ */
+var THEMES = {
+  dark: {
+    point: {
+      yin: [0.15, 0.23, 0.40], yang: [0.96, 0.98, 1.00],
+      bYin: [0.82, 1.00], bYang: [0.82, 1.00]
+    },
+    outline: {
+      outerLine: 0x41628f, outerDot: 0x4f78ab,
+      sLine: 0xcfe4ff, sDot: 0x9fc9ff,
+      eyeUpLine: 0x5f8ec9, eyeUpDot: 0x2c4a75,
+      eyeDnLine: 0xf2f8ff, eyeDnDot: 0xcfe4ff
+    },
+    node: {
+      nHalo: 0x6f9de0, nCore: 0x9dc4f5, nRing: 0x6f9de0, nLine: 0x4d7fbf,
+      xHalo: 0xeaf2ff, xCore: 0xffffff, xRing: 0xffffff, xLine: 0xc9dcf5
+    },
+    dust: { g0: 0.22, g1: 0.72 }
+  },
+  light: {
+    point: {
+      yin: [0.07, 0.14, 0.29], yang: [1.00, 1.00, 1.00],
+      bYin: [0.90, 1.00], bYang: [0.95, 1.00]
+    },
+    outline: {
+      outerLine: 0x2b4a75, outerDot: 0x5b83b8,
+      sLine: 0xeef5ff, sDot: 0xbcd8ff,
+      eyeUpLine: 0x1e3a63, eyeUpDot: 0x0f2038,
+      eyeDnLine: 0xf4f9ff, eyeDnDot: 0xdce9f8
+    },
+    node: {
+      /* 节点用 AdditiveBlending 叠加，在中间调舞台上会"加亮"而不是"显色"，
+         所以阳侧（白）保持纯白、阴侧（蓝）要压得更暗更纯，才能与阳侧拉开。
+         阴侧的取值与 CSS 的 --c-n 对齐，保证画布与 UI 的"阴=深蓝"语义一致。 */
+      nHalo: 0x2f6bb5, nCore: 0x1b3d6b, nRing: 0x5b8cc0, nLine: 0x1b3d6b,
+      xHalo: 0xffffff, xCore: 0xffffff, xRing: 0xffffff, xLine: 0xdce9f8
+    },
+    dust: { g0: 0.80, g1: 1.00 }
+  }
+};
+var CUR_THEME = 'light';
+var THEME = THEMES.light;
+
+/* 圆形柔边贴图（普通点） */
+function makeDotTexture() {
+  var c = document.createElement('canvas');
+  c.width = c.height = 64;
+  var g = c.getContext('2d');
+  var grd = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grd.addColorStop(0.00, 'rgba(255,255,255,1)');
+  grd.addColorStop(0.28, 'rgba(255,255,255,0.85)');
+  grd.addColorStop(0.62, 'rgba(255,255,255,0.22)');
+  grd.addColorStop(1.00, 'rgba(255,255,255,0)');
+  g.fillStyle = grd;
+  g.fillRect(0, 0, 64, 64);
+  var t = new THREE.CanvasTexture(c);
+  t.needsUpdate = true;
+  return t;
+}
+
+/* 节点辉光贴图（多层光晕） */
+function makeGlowTexture() {
+  var c = document.createElement('canvas');
+  c.width = c.height = 128;
+  var g = c.getContext('2d');
+  var grd = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  grd.addColorStop(0.00, 'rgba(255,255,255,1)');
+  grd.addColorStop(0.12, 'rgba(255,255,255,0.95)');
+  grd.addColorStop(0.26, 'rgba(190,220,255,0.45)');
+  grd.addColorStop(0.55, 'rgba(150,195,255,0.13)');
+  grd.addColorStop(1.00, 'rgba(120,170,255,0)');
+  g.fillStyle = grd;
+  g.fillRect(0, 0, 128, 128);
+  var t = new THREE.CanvasTexture(c);
+  t.needsUpdate = true;
+  return t;
+}
+
+/* 脉冲环贴图 */
+function makeRingTexture() {
+  var c = document.createElement('canvas');
+  c.width = c.height = 128;
+  var g = c.getContext('2d');
+  g.strokeStyle = 'rgba(255,255,255,0.95)';
+  g.lineWidth = 5;
+  g.beginPath();
+  g.arc(64, 64, 50, 0, Math.PI * 2);
+  g.stroke();
+  g.strokeStyle = 'rgba(160,200,255,0.30)';
+  g.lineWidth = 12;
+  g.beginPath();
+  g.arc(64, 64, 50, 0, Math.PI * 2);
+  g.stroke();
+  var t = new THREE.CanvasTexture(c);
+  t.needsUpdate = true;
+  return t;
+}
+
+/* ---- 点云构建 ---- */
+/* 盘心处的最大厚度（直径约 4.3，中心厚约 0.43 → 比例 ~1:10） */
+var DISK_T = SPHERE_R * 0.20;
+/* 厚度剖面指数：越大则中间越鼓、边缘越薄 */
+var DISK_FALLOFF = 1.0;
+/* 盘缘保留的厚度比例：0 = 收到纸片，1 = 等厚圆盘 */
+var DISK_EDGE = 0.40;
+
+function smoothstep(t) {
+  t = t < 0 ? 0 : (t > 1 ? 1 : t);
+  return t * t * (3 - 2 * t);
+}
+
+/* 厚度剖面：中心最厚、边缘较薄但仍留一圈"盘沿"的透镜形。
+   T(r) = DISK_T · [ e + (1 − e) · (1 − (r/R)²)^β ]
+   e = DISK_EDGE 为盘缘保底厚度比例（0 = 收到纸片，1 = 等厚圆盘），
+   β = DISK_FALLOFF 控制中间鼓起的程度。
+   采样仍按 xy 面积均匀，所以正投影密度与厚度无关，
+   太极图案的比例与可读性保持不变；只是盘面从"等厚薄饼"变成"中间鼓、边上薄"。 */
+function diskThickness(r) {
+  var u = r / SPHERE_R;
+  var k = 1 - u * u;
+  if (k < 0) k = 0;
+  return DISK_T * (DISK_EDGE + (1 - DISK_EDGE) * Math.pow(k, DISK_FALLOFF));
+}
+
+/* 透镜状点云：xy 平面内按面积均匀采样，z 方向厚度随半径收敛。
+   球面采样投影后中心密、边缘挤，视觉上只会变成一颗发光球；
+   透镜状的正投影才是一张能看清阴阳鱼比例的太极图。 */
+function buildPointCloud(n) {
+  var rnd = mulberry32(20261118);
+  var pos = new Float32Array(n * 3);
+  var base = new Float32Array(n * 3);
+  var rim = new Float32Array(n);
+  var col = new Float32Array(n * 3);
+
+  /* 阴（dark）= 墨蓝；阳（light）= 冷白。
+     深色背景（#1a2431）上要"阴阳一眼分明"，两者亮度必须拉开：
+     阳区最暗的点也要明显亮过背景，阴区最亮的点仍明显暗于阳区。
+     颜色随主题走，浅色主题下阴色压深、阳色提亮以适配中间调背景。 */
+  var DARK = THEME.point.yin;
+  var LIGHT = THEME.point.yang;
+
+  for (var i = 0; i < n; i++) {
+    var rr = SPHERE_R * Math.sqrt(rnd());      // 面积均匀
+    var th = 2 * Math.PI * rnd();
+    var x = rr * Math.cos(th);
+    var y = rr * Math.sin(th);
+    var z = (rnd() - 0.5) * diskThickness(rr);   // 中间厚、边上薄
+
+    pos[i * 3] = x; pos[i * 3 + 1] = y; pos[i * 3 + 2] = z;
+
+    /* 太极盘与饼同尺度：直接用绝对坐标判定，正投影即标准太极图 */
+    var s = taijiSide(x, y, TAIJI_HALF);
+    var c = (s > 0) ? LIGHT : DARK;
+    /* 亮度抖动：深色主题区间宽（0.82~1.00），白区不出现"黑洞点"；
+       浅色主题背景是中间调板岩蓝灰，抖动收窄才能让阴阳两半都拉得开。 */
+    var bR = (s > 0) ? THEME.point.bYang : THEME.point.bYin;
+    var b = bR[0] + (bR[1] - bR[0]) * rnd();
+
+    /* 分界线附近点亮，形成一条发光的 S 形曲线 */
+    var ed = taijiEdgeDist(x, y, TAIJI_HALF);
+    var edgeW = SPHERE_R * 0.018;
+    var kw = ed < edgeW ? 0.65 * (1 - ed / edgeW) : 0;
+
+    /* 同一半径上顶面亮、底面暗，把鼓起的盘心照出体积感。
+       z 与 diskThickness 同尺度采样，故 z/tloc 恒在 [-0.5, 0.5]。 */
+    var tloc = diskThickness(rr);
+    var zn = tloc > 1e-6 ? z / tloc : 0;
+    var lit = 0.88 + 0.20 * (zn + 0.5);
+
+    base[i * 3] = (c[0] * b * (1 - kw) + kw) * lit;
+    base[i * 3 + 1] = (c[1] * b * (1 - kw) + kw) * lit;
+    base[i * 3 + 2] = (c[2] * b * (1 - kw) + kw) * lit;
+
+    /* 盘缘发光环（静态，开关只切换它，不必每帧重算颜色） */
+    rim[i] = smoothstep((rr / SPHERE_R - 0.90) / 0.10);
+  }
+
+  applyRim(col, base, rim, n, 1);
+
+  var geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+
+  var mat = new THREE.PointsMaterial({
+    size: 0.055,
+    map: makeDotTexture(),
+    vertexColors: true,
+    transparent: true,
+    depthWrite: false,
+    alphaTest: 0.01,
+    sizeAttenuation: true
+  });
+
+  var pts = new THREE.Points(geo, mat);
+  pts.userData.base = base;
+  pts.userData.rim = rim;
+  pts.userData.count = n;
+  return pts;
+}
+
+/* 把盘缘发光环叠加到颜色上（k = 0 关闭，k = 1 开启） */
+function applyRim(col, base, rim, n, k) {
+  for (var i = 0; i < n; i++) {
+    var i3 = i * 3;
+    var g = 1 + 0.45 * rim[i] * k;      // 基准 1：主体亮度不被辉光压暗
+    col[i3] = base[i3] * g;
+    col[i3 + 1] = base[i3 + 1] * g;
+    col[i3 + 2] = base[i3 + 2] * g;
+  }
+}
+
+/* ---- 太极轮廓：把圆弧画出来 ---- */
+/* 一条轮廓 = 1px 实线（保证形状一眼可读，WebGL 下 linewidth 不可依赖）
+   + 沿同一条弧撒的亮点（点云质感 + 辉光） */
+/* key：给材质打上配色键（key+'Line' / key+'Dot'），
+   记录到 parent.userData.tint，切换主题时据此直接改色，不必重建 Group */
+function addCurve(parent, parts, z, lineColor, lineOpacity, dotSize, dotColor, closed, key) {
+  var pos = polyline(parts, z, closed);
+
+  var lg = new THREE.BufferGeometry();
+  lg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(pos), 3));
+  var line = new THREE.Line(lg, new THREE.LineBasicMaterial({
+    color: lineColor, transparent: true, opacity: lineOpacity
+  }));
+  line.frustumCulled = false;
+  parent.add(line);
+
+  var dg = new THREE.BufferGeometry();
+  dg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(pos), 3));
+  var dots = new THREE.Points(dg, new THREE.PointsMaterial({
+    size: dotSize, map: makeGlowTexture(), color: dotColor,
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    sizeAttenuation: true
+  }));
+  dots.frustumCulled = false;
+  parent.add(dots);
+
+  if (key && parent.userData.tint) {
+    parent.userData.tint.push([line.material, key + 'Line']);
+    parent.userData.tint.push([dots.material, key + 'Dot']);
+  }
+}
+
+/* 按经典画法拼出整幅太极：
+     外圆（1/2 圆的两端） + S 形分界线（4 段 1/4 圆弧） + 两个点睛小圆 */
+function buildOutline() {
+  var g = new THREE.Group();
+  /* 记录每个材质的配色键，切换主题时直接改色，无需重建 Group
+     （重建会改变 group.children 顺序，进而改变半透明物体的渲染顺序） */
+  g.userData.tint = [];
+  var R = SPHERE_R;
+  var h = TAIJI_HALF;
+  var D = Math.PI / 180;
+
+  var outer = [arcSamples(0, 0, R, 0, 2 * Math.PI, 360, true)];
+  var sCurve = [
+    arcSamples(0, h, h, 90 * D, 0, 44),          // 段1  (0,+R) → (+R/2,+R/2)
+    arcSamples(0, h, h, 0, -90 * D, 44),          // 段2  (+R/2,+R/2) → (0,0)
+    arcSamples(0, -h, h, 90 * D, 180 * D, 44),    // 段3  (0,0) → (−R/2,−R/2)
+    arcSamples(0, -h, h, 180 * D, 270 * D, 44)    // 段4  (−R/2,−R/2) → (0,−R)
+  ];
+    /* 点睛小眼：M=(0,+R/2) 处是阴眼（嵌在左上阳块里），
+       N=(0,−R/2) 处是阳眼（嵌在右下阴块里）；半径约 R/5，不是 R/2 的大圆 */
+    var eyeUp = [arcSamples(0, h, TAIJI_EYE_R, 0, 2 * Math.PI, 96, true)];
+    var eyeDn = [arcSamples(0, -h, TAIJI_EYE_R, 0, 2 * Math.PI, 96, true)];
+  
+    /* z 依次前移，保证轮廓压在点云之上不被遮住 */
+    var O = THEME.outline;
+    addCurve(g, outer, 0.250, O.outerLine, 0.60, 0.020, O.outerDot, true, 'outer');
+    addCurve(g, sCurve, 0.262, O.sLine, 0.95, 0.030, O.sDot, false, 's');
+    addCurve(g, eyeUp,  0.270, O.eyeUpLine, 0.70, 0.022, O.eyeUpDot, true, 'eyeUp');   // 阴眼：暗蓝描边
+    addCurve(g, eyeDn,  0.270, O.eyeDnLine, 0.95, 0.026, O.eyeDnDot, true, 'eyeDn');   // 阳眼：亮白描边
+
+  return g;
+}
+
+/* ---- 背景星尘 ---- */
+function buildDust(n) {
+  var rnd = mulberry32(778899);
+  var pos = new Float32Array(n * 3);
+  var col = new Float32Array(n * 3);
+  for (var i = 0; i < n; i++) {
+    var rr = 6 + rnd() * 22;
+    var ct = 2 * rnd() - 1;
+    var st = Math.sqrt(Math.max(0, 1 - ct * ct));
+    var ph = 2 * Math.PI * rnd();
+    pos[i * 3] = rr * st * Math.cos(ph);
+    pos[i * 3 + 1] = rr * ct;
+    pos[i * 3 + 2] = rr * st * Math.sin(ph);
+    /* 星尘亮度按主题给区间：舞台底色越亮，星尘必须比底更亮才有"星"的感觉 */
+    var g = THEME.dust.g0 + (THEME.dust.g1 - THEME.dust.g0) * rnd();
+    col[i * 3] = g * 0.72; col[i * 3 + 1] = g * 0.84; col[i * 3 + 2] = g;
+  }
+  var geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  var mat = new THREE.PointsMaterial({
+    size: 0.055, vertexColors: true, transparent: true, opacity: 0.75,
+    depthWrite: false, map: makeDotTexture(), sizeAttenuation: true
+  });
+  return new THREE.Points(geo, mat);
+}
+
+/* ---- 节点：每个技术一个亮点 ---- */
+    /* 节点方向：(x,y) 为太极盘上的位置（大鱼翼），z 为深度错开量。
+       太极盘现在按 S 曲线左右分块：右半为阴(dark，中子)、左半为阳(light，同步辐射)，
+       所以中子五项落在右半、同步辐射五项落在左半；
+       成对技术（ND/XRD、QENS/XAS、NPDF/XPDF、NI/XCT、SANS/SAXS）互为对角，
+       整圈还关于 98.5° 这条轴镜像对称（SAXS 与 SANS 正好落在这条轴上）。
+       相邻亮点的角间距控制在 33°~37°，10 个节点沿圆周均匀铺开、互不挤占。
+       z 只留 ±0.10~0.14 的浅层前后错动：错得太深会让相邻两点一前一后被透视拉大
+       与缩小，标签间距被压扁到互相重叠。 */
+    var NODE_DIR = {
+      nd:   [ 0.906,  0.423,  0.125],   // 中子衍射
+      qens: [ 0.469,  0.883, -0.110],   // 中子非弹性散射
+      npdf: [ 0.990, -0.139,  0.100],   // 中子对分布函数
+      ni:   [ 0.707, -0.707, -0.120],   // 中子成像
+      sans: [ 0.149, -0.989,  0.125],   // 小角中子散射
+      xrd:  [-0.906, -0.423,  0.130],   // X 射线衍射
+      xas:  [-0.469, -0.883, -0.100],   // X 射线吸收谱
+      xpdf: [-0.990,  0.139,  0.110],   // X 射线对分布函数
+      xct:  [-0.707,  0.707, -0.140],   // X 射线计算机断层
+      saxs: [-0.149,  0.989,  0.120]    // 小角 X 射线散射
+    };
+function buildNodes(techs, labelLayer) {
+  var glowTex = makeGlowTexture();
+  var ringTex = makeRingTexture();
+  var nodes = [];
+
+  for (var i = 0; i < techs.length; i++) {
+    var t = techs[i];
+    var dir = NODE_DIR[t.id];
+    var v = new THREE.Vector3(dir[0], dir[1], dir[2]).normalize().multiplyScalar(NODE_R);
+
+    var g = new THREE.Group();
+    g.position.copy(v);
+
+    var halo = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: glowTex, color: (t.side === 'n') ? THEME.node.nHalo : THEME.node.xHalo,
+      transparent: true, depthWrite: false, blending: THREE.AdditiveBlending
+    }));
+    halo.scale.setScalar(0.85);
+    g.add(halo);
+
+    var core = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: makeDotTexture(), color: (t.side === 'n') ? THEME.node.nCore : THEME.node.xCore,
+      transparent: true, depthWrite: false, blending: THREE.AdditiveBlending
+    }));
+    core.scale.setScalar(0.17);
+    g.add(core);
+
+    var ring = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: ringTex, color: (t.side === 'n') ? THEME.node.nRing : THEME.node.xRing,
+      transparent: true, depthWrite: false, opacity: 0.55
+    }));
+    ring.scale.setScalar(0.7);
+    g.add(ring);
+
+    var pick = new THREE.Mesh(
+      new THREE.SphereGeometry(0.30, 12, 12),
+      new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false })
+    );
+    g.add(pick);
+
+    // 选中时显示的引导线（节点 → 盘面）
+    var ldir = v.clone().normalize();
+    var lgeo = new THREE.BufferGeometry();
+    lgeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array([
+      ldir.x * SPHERE_R, ldir.y * SPHERE_R, ldir.z * SPHERE_R,
+      v.x, v.y, v.z
+    ]), 3));
+    var line = new THREE.Line(lgeo, new THREE.LineBasicMaterial({
+      color: (t.side === 'n') ? THEME.node.nLine : THEME.node.xLine, transparent: true, opacity: 0
+    }));
+    line.frustumCulled = false;
+
+    /* HTML 标签：颜色走 CSS 变量，切换主题时随 --c-*-ink / --c-*-b 自动变，
+       不必重建 DOM（重建会丢失节点与动画状态） */
+    var el = document.createElement('div');
+    el.className = 'nd-label';
+    el.style.borderLeftColor = (t.side === 'n') ? 'var(--c-n-b)' : 'var(--c-x-b)';
+    el.innerHTML = '<span class="c" style="color:var(--c-' + (t.side === 'n' ? 'n' : 'x') + '-ink)">' + t.code + '</span>' +
+      '<span class="n"></span>';
+    labelLayer.appendChild(el);
+
+    var node = {
+      tech: t, group: g, halo: halo, core: core, ring: ring, pick: pick, line: line,
+      el: el, base: v.clone(), phase: i * 0.9, elN: el.querySelector('.n')
+    };
+    nodes.push(node);
+  }
+  return nodes;
+}
+
+/* ------------------------------------------------------------------ *
+ * 5. Vue 应用
+ * ------------------------------------------------------------------ */
+var vm = new Vue({
+  el: '#app',
+  data: {
+    lang: 'zh',
+    sel: 'nd',
+    hoverId: null,
+    density: 26000,
+    spin: true,
+    glow: true,
+    outline: true,
+    theme: 'light',
+    noWebGL: false,
+    TECHS: TECHS,
+    refs: REFS
+  },
+  computed: {
+    T: function () { return DICT[this.lang]; },
+    neutronTechs: function () { return TECHS.filter(function (t) { return t.side === 'n'; }); },
+    synchTechs: function () { return TECHS.filter(function (t) { return t.side === 'x'; }); },
+    cur: function () {
+      var id = this.sel;
+      for (var i = 0; i < TECHS.length; i++) if (TECHS[i].id === id) return TECHS[i];
+      return TECHS[0];
+    }
+  },
+  watch: {
+    /* 中英文标签宽度不同：切换后要重新分级并重新取景 */
+    lang: function () {
+      var self = this;
+      this.$nextTick(function () { self.applyLabelPolicy(); self.applyFit(true); });
+    }
+  },
+  mounted: function () {
+    var self = this;
+    this.initScene();
+    window.addEventListener('resize', function () { self.onResize(); });
+  },
+  methods: {
+    initScene: function () {
+      var self = this;
+      var cv = this.$refs.cv;
+      var stage = this.$refs.stageBox;
+      SCENE.labelLayer = this.$refs.labelLayer;
+
+      try {
+        SCENE.renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
+      } catch (e) {
+        this.noWebGL = true;
+        SCENE.noWebGL = true;
+        return;
+      }
+      if (!SCENE.renderer || !SCENE.renderer.getContext()) {
+        this.noWebGL = true;
+        SCENE.noWebGL = true;
+        return;
+      }
+
+      SCENE.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      SCENE.renderer.setClearColor(0x000000, 0);
+      /* 颜色以 sRGB 数值直接给出，不设置 outputEncoding：所见即所得，
+   避免不同 three.js 版本的 ColorManagement 差异把暗部整体提亮 */
+
+      SCENE.scene = new THREE.Scene();
+      SCENE.camera = new THREE.PerspectiveCamera(46, 1, 0.1, 200);
+      SCENE.camera.position.set(SCENE.baseCam.x, SCENE.baseCam.y, SCENE.baseCam.z);
+
+      SCENE.controls = new THREE.OrbitControls(SCENE.camera, SCENE.renderer.domElement);
+      SCENE.controls.enableDamping = true;
+      SCENE.controls.dampingFactor = 0.07;
+      SCENE.controls.minDistance = 4.6;
+      SCENE.controls.maxDistance = 16;
+      SCENE.controls.enablePan = false;
+      /* 透镜盘侧视会退化成一条线，锁住俯仰范围让太极图始终可读 */
+      SCENE.controls.minPolarAngle = 0.55;
+      SCENE.controls.maxPolarAngle = 1.50;
+
+      SCENE.group = new THREE.Group();
+      SCENE.scene.add(SCENE.group);
+
+      /* 太极轮廓（外圆 + S 形分界线 + 两个点睛小圆），随盘一起自转 */
+      SCENE.outline = buildOutline();
+      SCENE.outline.visible = this.outline;
+      SCENE.group.add(SCENE.outline);
+
+      SCENE.dust = buildDust(2600);
+      SCENE.scene.add(SCENE.dust);
+
+      SCENE.nodes = buildNodes(TECHS, SCENE.labelLayer);
+      for (var i = 0; i < SCENE.nodes.length; i++) {
+        SCENE.group.add(SCENE.nodes[i].group);
+        SCENE.group.add(SCENE.nodes[i].line);
+      }
+
+      SCENE.ray = new THREE.Raycaster();
+      SCENE.mouse = { x: 0, y: 0 };
+      SCENE.tmpV = new THREE.Vector3();
+      SCENE.tmpN = new THREE.Vector3();
+      SCENE.tmpW = new THREE.Vector3();
+
+      this.setDensity(this.density);
+
+      var dom = SCENE.renderer.domElement;
+      dom.addEventListener('pointermove', function (e) { self.onPointerMove(e); });
+      dom.addEventListener('pointerleave', function () { self.setHover(null); });
+      dom.addEventListener('pointerdown', function (e) { self.downX = e.clientX; self.downY = e.clientY; });
+      dom.addEventListener('pointerup', function (e) {
+        var dx = e.clientX - (self.downX || 0);
+        var dy = e.clientY - (self.downY || 0);
+        if (dx * dx + dy * dy < 25) self.onClick();
+      });
+
+      this.onResize();
+      this.loop();
+    },
+
+    setDensity: function (n) {
+      this.density = n;
+      if (!SCENE.scene) return;
+      if (SCENE.points) {
+        SCENE.group.remove(SCENE.points);
+        if (SCENE.points.geometry) SCENE.points.geometry.dispose();
+        if (SCENE.points.material) SCENE.points.material.dispose();
+      }
+      SCENE.points = buildPointCloud(n);
+      SCENE.group.add(SCENE.points);
+      SCENE.count = n;
+      this.applyGlow(this.glow);
+    },
+
+    onSpin: function () { SCENE.spin = this.spin; },
+    onGlow: function () {
+      SCENE.glow = this.glow;
+      this.applyGlow(this.glow);
+    },
+    /* 轮廓线（外圆 + S 形分界线 + 两枚点睛眼）整体显示/隐藏 */
+    onOutline: function () {
+      SCENE.outlineOn = this.outline;
+      if (SCENE.outline) SCENE.outline.visible = this.outline;
+    },
+
+    /* ---- 风格（主题）切换 ----
+       UI 层颜色由 CSS 变量切换（:root / body.light）；
+       画布内 three.js 对象的颜色写进了顶点色/材质，必须重建或改材质。
+       四类对象各走各的路径：
+         点云   —— 颜色在顶点色里，重建（随机种子固定，几何不变）
+         轮廓线 —— 颜色在材质里，按配色键原地改色（不重建，保持渲染顺序）
+         节点   —— 颜色在 sprite 材质里，直接改材质
+         星尘   —— 颜色在顶点色里，重建
+       节点标签是 HTML，走 CSS 变量，随主题自动变，不用重建 DOM。 */
+    setTheme: function (name) {
+      if (!THEMES[name] || name === CUR_THEME) return;
+      CUR_THEME = name;
+      THEME = THEMES[name];
+      this.theme = name;
+      document.body.classList.toggle('light', name === 'light');
+      if (!SCENE.scene) return;
+      this.setDensity(this.density);   /* 重建点云：颜色在顶点色里，几何不变 */
+      this.applyOutlineTheme();         /* 轮廓线：原地改材质颜色 */
+      this.applyNodeTheme();            /* 遍历改节点材质颜色 */
+      this.rebuildDust();               /* 星尘：vertexColors，需重建 */
+    },
+    applyOutlineTheme: function () {
+      if (!SCENE.group || !SCENE.outline) return;
+      /* 直接改材质颜色，不重建 Group：
+         重建会把 outline 从 group.children 的首位挪到末位，
+         改变半透明 Line/Points 的绘制顺序，轮廓可能被点云盖住 */
+      var tints = SCENE.outline.userData.tint || [];
+      for (var i = 0; i < tints.length; i++) {
+        var mat = tints[i][0], key = tints[i][1];
+        if (mat && mat.color && THEME.outline[key] !== undefined) {
+          mat.color.setHex(THEME.outline[key]);
+        }
+      }
+    },
+    applyNodeTheme: function () {
+      for (var i = 0; i < SCENE.nodes.length; i++) {
+        var nd = SCENE.nodes[i];
+        var isN = nd.tech.side === 'n';
+        nd.halo.material.color.setHex(isN ? THEME.node.nHalo : THEME.node.xHalo);
+        nd.core.material.color.setHex(isN ? THEME.node.nCore : THEME.node.xCore);
+        nd.ring.material.color.setHex(isN ? THEME.node.nRing : THEME.node.xRing);
+        nd.line.material.color.setHex(isN ? THEME.node.nLine : THEME.node.xLine);
+      }
+    },
+    rebuildDust: function () {
+      if (!SCENE.scene) return;
+      if (SCENE.dust) {
+        SCENE.scene.remove(SCENE.dust);
+        if (SCENE.dust.geometry) SCENE.dust.geometry.dispose();
+        if (SCENE.dust.material) SCENE.dust.material.dispose();
+      }
+      SCENE.dust = buildDust(2600);
+      SCENE.scene.add(SCENE.dust);
+    },
+    applyGlow: function (on) {
+      var pts = SCENE.points;
+      if (!pts) return;
+      var col = pts.geometry.getAttribute('color');
+      applyRim(col.array, pts.userData.base, pts.userData.rim, pts.userData.count, on ? 1 : 0);
+      col.needsUpdate = true;
+    },
+    resetView: function () {
+      if (!SCENE.camera) return;
+      SCENE.camera.position.set(SCENE.baseCam.x, SCENE.baseCam.y, SCENE.baseCam.z);
+      if (SCENE.controls) SCENE.controls.target.set(0, 0, 0);
+      this.applyFit(false);
+    },
+
+    /* ---- 标签分级 ----
+       十个技术亮点沿节点环绕一圈，标签是「代号 + 名称」的长条。
+       舞台一窄，相邻标签就会压在一起、或者被画布裁掉。
+       这里按舞台实际尺寸分三级：先藏名称只留代号，再微缩字号，最后交给相机后退。 */
+    applyLabelPolicy: function () {
+      var stage = this.$refs.stageBox;
+      var W = stage ? stage.clientWidth : 0;
+      var H = stage ? stage.clientHeight : 0;
+      var codeOnly = (Math.min(W, H) < 560 || W < 700);
+      var small = (!codeOnly && W < 900);
+      for (var i = 0; i < SCENE.nodes.length; i++) {
+        var nd = SCENE.nodes[i];
+        nd.el.classList.toggle('code', codeOnly);
+        nd.el.classList.toggle('sm', small);
+        nd.elN.textContent = (this.lang === 'zh') ? (nd.tech.tagZh || nd.tech.nameZh) : (nd.tech.tagEn || nd.tech.nameEn);
+        nd.el.title = (this.lang === 'zh') ? nd.tech.nameZh : nd.tech.nameEn;
+      }
+    },
+
+    /* ---- 取景距离 ----
+       节点环的屏幕半径约 K·H/d（K≈3.8，含透视近侧放大约 11%）：
+       相机越远环越小——太近标签会被画布边裁掉，太远相邻标签又会互相压叠。
+       于是按舞台宽高与实测最宽标签反算一个两头都兼顾的距离。 */
+    fitDistance: function () {
+      var stage = this.$refs.stageBox;
+      if (!stage) return 0;
+      var W = stage.clientWidth, H = stage.clientHeight;
+      if (!W || !H) return 0;
+      var half = 0;
+      for (var i = 0; i < SCENE.nodes.length; i++) {
+        var w = SCENE.nodes[i].el.offsetWidth;
+        if (w > half) half = w / 2;
+      }
+      var K = 3.8, SAFE = 1.06, BASE = 9.4, HALF_V = 12;
+      var dX = SAFE * K * H / Math.max(60, W / 2 - half);   /* 水平不出边 */
+      var dY = 2 * K * H / Math.max(60, H - 2 * HALF_V);    /* 垂直不出边 */
+      return Math.min(15, Math.max(6, Math.max(BASE, dX, dY)));
+    },
+
+    /* 把相机沿当前视线推到取景距离；onlyGrow 为真时只在必要时后退，
+       不打断用户自己拉近的视角。 */
+    applyFit: function (onlyGrow) {
+      if (!SCENE.camera) return;
+      var d = this.fitDistance();
+      if (!d) return;
+      var p = SCENE.camera.position;
+      var len = Math.sqrt(p.x * p.x + p.y * p.y + p.z * p.z);
+      if (!len) return;
+      if (onlyGrow && len >= d - 0.05) return;
+      p.set(p.x * d / len, p.y * d / len, p.z * d / len);
+      if (SCENE.controls) SCENE.controls.update();
+    },
+
+    select: function (id) { this.sel = id; this.setHover(id); },
+    hover: function (id) { this.setHover(id); },
+
+    setHover: function (id) {
+      this.hoverId = id;
+      SCENE.hovered = id;
+      var cv = SCENE.renderer ? SCENE.renderer.domElement : null;
+      if (cv) cv.style.cursor = id ? 'pointer' : 'default';
+    },
+
+    openWiki: function (t) {
+      var url = (this.lang === 'zh' && t.wikiZh) ? t.wikiZh : t.wikiEn;
+      window.open(url, '_blank', 'noopener');
+    },
+
+    onPointerMove: function (e) {
+      if (!SCENE.ray) return;
+      var rect = SCENE.renderer.domElement.getBoundingClientRect();
+      var nx = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      var ny = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+      SCENE.mouse.x = nx; SCENE.mouse.y = ny;
+      var hit = this.pickNode();
+      this.setHover(hit ? hit.tech.id : null);
+    },
+
+    pickNode: function () {
+      if (!SCENE.ray) return null;
+      SCENE.ray.setFromCamera(SCENE.mouse, SCENE.camera);
+      var targets = [];
+      for (var i = 0; i < SCENE.nodes.length; i++) targets.push(SCENE.nodes[i].pick);
+      var hits = SCENE.ray.intersectObjects(targets, false);
+      if (!hits.length) return null;
+      for (var j = 0; j < SCENE.nodes.length; j++) {
+        if (SCENE.nodes[j].pick === hits[0].object) return SCENE.nodes[j];
+      }
+      return null;
+    },
+
+    onClick: function () {
+      var hit = this.pickNode();
+      if (!hit) return;
+      this.sel = hit.tech.id;
+      this.openWiki(hit.tech);
+    },
+
+    onResize: function () {
+      if (!SCENE.renderer) return;
+      var stage = this.$refs.stageBox;
+      var w = stage.clientWidth, h = stage.clientHeight;
+      if (!w || !h) return;
+      SCENE.renderer.setSize(w, h, false);
+      SCENE.camera.aspect = w / h;
+      SCENE.camera.updateProjectionMatrix();
+      /* 舞台尺寸变了：标签先降级/升级，相机再按新尺寸取景 */
+      this.applyLabelPolicy();
+      this.applyFit(true);
+    },
+
+    /* ---- 渲染循环 ---- */
+    loop: function () {
+      var self = this;
+      requestAnimationFrame(function () { self.loop(); });
+      if (!SCENE.renderer) return;
+
+      var t = (SCENE.clock = SCENE.clock || new THREE.Clock()).getElapsedTime();
+
+      /* 太极盘在自身平面内自转（负号 = 顺时针） */
+      if (SCENE.spin && SCENE.group) SCENE.group.rotation.z -= 0.0016;
+      if (SCENE.dust) SCENE.dust.rotation.y -= 0.00022;
+
+      // 节点动画 + 标签投影
+      var stage = this.$refs.stageBox;
+      var W = stage.clientWidth, H = stage.clientHeight;
+      var active = this.hoverId || this.sel;
+
+      for (var k = 0; k < SCENE.nodes.length; k++) {
+        var nd = SCENE.nodes[k];
+        var on = (nd.tech.id === active);
+        var pulse = 1 + 0.14 * Math.sin(t * 2.1 + nd.phase);
+        var float = Math.sin(t * 0.9 + nd.phase) * 0.11;
+
+        nd.group.position.set(nd.base.x, nd.base.y + float, nd.base.z);
+        nd.halo.scale.setScalar((on ? 1.28 : 0.82) * pulse);
+        nd.halo.material.opacity = on ? 0.95 : 0.62;
+        nd.core.scale.setScalar((on ? 0.22 : 0.15) * pulse);
+
+        // 脉冲环
+        var rp = (t * 0.55 + nd.phase * 0.16) % 1;
+        nd.ring.scale.setScalar(0.45 + rp * 1.35);
+        nd.ring.material.opacity = 0.5 * (1 - rp);
+
+        nd.line.material.opacity = on ? 0.5 : 0.0;
+
+        /* 标签：必须用世界坐标投影，否则自转时标签会原地不动 */
+        nd.group.getWorldPosition(SCENE.tmpV);
+        SCENE.tmpV.project(SCENE.camera);
+        var behind = SCENE.tmpV.z > 1;
+        var px = (SCENE.tmpV.x * 0.5 + 0.5) * W;
+        var py = (-SCENE.tmpV.y * 0.5 + 0.5) * H;
+        nd.el.style.left = px.toFixed(1) + 'px';
+        nd.el.style.top = py.toFixed(1) + 'px';
+        nd.el.classList.toggle('back', behind);
+        nd.el.classList.toggle('hidden', behind && !on);
+        nd.el.classList.toggle('on', on);
+        nd.elN.textContent = (this.lang === 'zh') ? (nd.tech.tagZh || nd.tech.nameZh) : (nd.tech.tagEn || nd.tech.nameEn);
+        nd.el.title = (this.lang === 'zh') ? nd.tech.nameZh : nd.tech.nameEn;
+      }
+
+      if (SCENE.controls) SCENE.controls.update();
+      SCENE.renderer.render(SCENE.scene, SCENE.camera);
+    }
+  }
+});
+</script>
+</body>
+</html>

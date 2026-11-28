@@ -1,0 +1,28 @@
+{{/* Full-screen overlay hosting the neutron / synchrotron technique map — the
+     taiji point cloud built in November 2026.
+
+     The map itself is a self-contained page under static/techniques/, so the
+     overlay only has to frame it. The iframe is NOT created here: it is built
+     on first open (see assets/js/emp-taiji.js) so that the ~1 MB of Three.js
+     and Vue is only fetched by visitors who actually ask for the map.
+
+     Two URLs are used:
+       - $taijiSrc  the raw interactive page, framed inside the overlay;
+       - $taijiPage the standalone, indexable page under /techniques/taiji/,
+                    linked from the overlay's toolbar.
+*/}}
+{{- $taijiSrc := relURL "techniques/taiji_cloud_demo.html" -}}
+{{- $taijiPage := relURL "techniques/taiji/" -}}
+<div class="emp-taiji-modal" id="emp-taiji-modal" hidden>
+  <div class="emp-taiji-modal__backdrop" data-taiji-close></div>
+  <div class="emp-taiji-modal__panel" role="dialog" aria-modal="true" aria-labelledby="emp-taiji-modal-title">
+    <div class="emp-taiji-modal__bar">
+      <span class="emp-taiji-modal__title" id="emp-taiji-modal-title">Neutron &amp; synchrotron technique map</span>
+      <a class="emp-taiji-modal__open" href="{{ $taijiPage }}" target="_blank" rel="noopener">Open in a new tab &rarr;</a>
+      <button type="button" class="emp-taiji-modal__close" data-taiji-close aria-label="Close the technique map">&times;</button>
+    </div>
+    <div class="emp-taiji-modal__stage" data-taiji-stage data-src="{{ $taijiSrc }}">
+      <p class="emp-taiji-modal__loading" data-taiji-loading>Loading the technique map&hellip;</p>
+    </div>
+  </div>
+</div>

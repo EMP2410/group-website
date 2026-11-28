@@ -39,6 +39,7 @@ header:
     show_language: false
     show_day_night: true
     show_search: true
+    show_taiji_map: true
     highlight_active_link: false
 
 
@@ -126,3 +127,4 @@ plugins_js:
   - hero-slider
   - emp-film
   - emp-navbar
+  - emp-taiji

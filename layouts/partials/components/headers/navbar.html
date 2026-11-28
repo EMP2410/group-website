@@ -4,6 +4,8 @@
 {{ $current_page := . }}
 {{ $highlight_active_link := site.Params.header.navbar.highlight_active_link | default true }}
 {{ $show_current_language := site.Params.header.navbar.show_language | default false }}
+{{/* Hidden entry point to the neutron / synchrotron technique map (taiji point cloud). */}}
+{{ $show_taiji := site.Params.header.navbar.show_taiji_map | default false }}
 
 {{/* Get site logo. */}}
 {{ $show_logo := site.Params.header.navbar.show_logo | default true }}
@@ -120,6 +122,26 @@
           {{ end }}
           {{ end }}
 
+        {{/* Narrow screens: the collapsed menu is the only place with room for
+             the technique map, because the brand name spans the whole width of
+             the collapsed navbar. */}}
+        {{ if $show_taiji }}
+        <li class="nav-item d-lg-none">
+          <a class="nav-link emp-taiji-btn emp-taiji-btn--label" href="{{ relURL "techniques/taiji/" }}" data-taiji-open
+             aria-label="Neutron and synchrotron technique map">
+            <svg class="emp-taiji-btn__icon" viewBox="0 0 32 32" width="16" height="16" aria-hidden="true" focusable="false">
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <circle cx="16" cy="16" r="14"></circle>
+                <path d="M16,2 A7,7 0 0 1 16,16 A7,7 0 0 0 16,30"></path>
+              </g>
+              <circle cx="16" cy="9" r="2.6" fill="currentColor"></circle>
+              <circle cx="16" cy="23" r="2.6" fill="currentColor"></circle>
+            </svg>
+            <span class="emp-taiji-btn__label">Technique map</span>
+          </a>
+        </li>
+        {{ end }}
+
         {{ if site.Menus.main_right | and (eq $align_menu "l") }}
         </ul>
         <ul class="navbar-nav ml-md-auto">
@@ -157,6 +179,31 @@
               </a>
             </li>
           {{ end }}
+        {{ end }}
+
+        {{/* The technique map lives behind a deliberately quiet button: an 18px
+             taiji glyph at low opacity that brightens on hover. The geometry is
+             the same standard yin-yang used inside the map itself.
+
+             On wide screens the glyph sits in the icon row. Below the lg
+             breakpoint the navbar collapses and the brand name already spans
+             the full width, so there is no room for another icon there — the
+             same link is repeated inside the collapsed menu instead. */}}
+        {{ if $show_taiji }}
+        <li class="nav-item d-none d-lg-inline-flex">
+          <a class="nav-link emp-taiji-btn" href="{{ relURL "techniques/taiji/" }}" data-taiji-open
+             aria-label="Neutron and synchrotron technique map"
+             title="Neutron &amp; synchrotron technique map">
+            <svg class="emp-taiji-btn__icon" viewBox="0 0 32 32" width="18" height="18" aria-hidden="true" focusable="false">
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <circle cx="16" cy="16" r="14"></circle>
+                <path d="M16,2 A7,7 0 0 1 16,16 A7,7 0 0 0 16,30"></path>
+              </g>
+              <circle cx="16" cy="9" r="2.6" fill="currentColor"></circle>
+              <circle cx="16" cy="23" r="2.6" fill="currentColor"></circle>
+            </svg>
+          </a>
+        </li>
         {{ end }}
 
         {{/* Override: hide search icon if provider is Docsearch so we only show Docsearch once in the docs sidebar. */}}
@@ -216,4 +263,8 @@
     </div><!-- /.container -->
   </nav>
 </header>
+
+{{ if $show_taiji }}
+{{ partial "components/taiji-modal" . }}
+{{ end }}
 {{end}}{{/* End show navbar. */}}

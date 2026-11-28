@@ -1584,3 +1584,191 @@ body.emp-demo-page .emp-demo-frame {
 .dark .emp-person__name-cn {
   color: #94a3b8;
 }
+
+/* ---------------------------------------------------------------------------
+   Hidden "technique map" (taiji point cloud) overlay
+   --------------------------------------------------------------------------- */
+
+/* The navbar entry point: an 18px taiji glyph kept deliberately quiet, so it
+   reads as a watermark rather than as another menu item, but still shows up
+   for anyone who hovers over it. The glyph is drawn with `currentColor`, so it
+   stays legible on both the frosted panel and the transparent navbar used
+   over the homepage hero. */
+.emp-taiji-btn {
+  position: relative;
+  background: none;
+  border: 0;
+  padding: 0;
+  line-height: 0;
+  cursor: pointer;
+  /* The glyph is drawn in the navbar's own link colour, so the only way to
+     hide it against the background is to take it to zero opacity — it then
+     matches the frosted panel and the transparent hero navbar equally well,
+     and simply fades in when the pointer lands on it. */
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+/* The site dims every navbar link to 0.75 while the navbar is transparent over
+   the homepage hero (body.navbar-transparent … .nav-link:hover), so the
+   fade-in needs one more class of specificity to win over that rule. */
+body #navbar-main .navbar-nav .nav-item .emp-taiji-btn:hover,
+body #navbar-main .navbar-nav .nav-item .emp-taiji-btn:focus-visible {
+  opacity: 1;
+}
+/* A hidden 18px glyph is a small target, so the clickable area is grown
+   without changing the layout. */
+.emp-taiji-btn::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  bottom: -7px;
+  left: -7px;
+}
+.emp-taiji-btn:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.emp-taiji-btn__icon {
+  display: block;
+}
+
+/* The variant that sits in the collapsed mobile menu, where there is a text
+   label next to the glyph and no hover to reveal it. */
+.emp-taiji-btn--label {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.4;
+}
+.emp-taiji-btn__label {
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 991.98px) {
+  /* In the collapsed menu the entry carries a text label, so it has to stay
+     readable; the glyph itself is kept faint so it does not shout. */
+  body #navbar-main .navbar-nav .nav-item .emp-taiji-btn--label {
+    opacity: 1;
+  }
+  body #navbar-main .navbar-nav .nav-item .emp-taiji-btn--label .emp-taiji-btn__icon {
+    opacity: 0.5;
+  }
+}
+
+/* Scroll lock while the overlay is open. */
+body.emp-taiji-open {
+  overflow: hidden;
+}
+
+.emp-taiji-modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1060; /* above the Bootstrap navbar (z-index 1030) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.emp-taiji-modal[hidden] {
+  display: none;
+}
+
+.emp-taiji-modal__backdrop {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(5, 9, 15, 0.86);
+}
+
+.emp-taiji-modal__panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: calc(100vw - 2.5rem);
+  max-width: 1440px;
+  height: 88vh;
+  max-height: 920px;
+  background: #0d131c;
+  border-radius: 0.6rem;
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+
+.emp-taiji-modal__bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.45rem 0.75rem;
+  background: #111823;
+  border-bottom: 1px solid #22303f;
+  color: #e8eef6;
+  font-size: 0.88rem;
+}
+.emp-taiji-modal__title {
+  margin-right: auto;
+  color: #8496ab;
+  letter-spacing: 0.02em;
+}
+.emp-taiji-modal__open {
+  color: #8fb6ea;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.emp-taiji-modal__open:hover {
+  color: #cfe1f8;
+  border-bottom-color: currentColor;
+}
+.emp-taiji-modal__close {
+  background: none;
+  border: 0;
+  color: #8496ab;
+  font-size: 1.5rem;
+  line-height: 1;
+  padding: 0 0.25rem;
+  cursor: pointer;
+}
+.emp-taiji-modal__close:hover {
+  color: #e8eef6;
+}
+
+.emp-taiji-modal__stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  background: #0d131c;
+}
+.emp-taiji-modal__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.emp-taiji-modal__loading {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: #8496ab;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 767.98px) {
+  .emp-taiji-modal__panel {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+  }
+  .emp-taiji-modal__title {
+    display: none;
+  }
+}
