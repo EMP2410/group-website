@@ -1,7 +1,7 @@
 ---
 # Display name
-title: LIU Han
-
+title: Han LIU
+name_cn: 刘韩
 slug: liuhan
 
 # Full Name (for SEO)
@@ -16,18 +16,21 @@ authors:
 superuser: false
 
 # Role/position
-role: Postdoc (composite polymer electrolytes)
+role: Research Assistant Professor
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+period_start: "2023-12"
+
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on Postdoc (composite polymer electrolytes).
+bio: Postdoctoral researcher working on composite polymer electrolytes.
 
 interests:
-  - Postdoc (composite polymer electrolytes)
+  - Composite Polymer Electrolytes
+  - Functional Materials
 
 education:
   courses:
@@ -57,15 +60,11 @@ user_groups:
 weight: 10
 ---
 
-LIU Han - Postdoc (composite polymer electrolytes)
-
 <!--more-->
-
-Research, functional materials studies on composite polymer electrolytes.
 
 ## Research Topic
 
-Postdoc (composite polymer electrolytes)
+Functional materials studies on composite polymer electrolytes
 
 ## Period
 

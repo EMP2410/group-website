@@ -1,7 +1,7 @@
 ---
 # Display name
-title: LIU Yiran
-
+title: Yiran LIU
+name_cn: 刘怡然
 slug: liuyiran
 
 # Full Name (for SEO)
@@ -23,17 +23,26 @@ organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2024-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching Preparation and investigation of the gel solid-state electrolyte in lithium-metal batteries.
+bio: PhD student researching 高能量密度锂金属电池的电解质设计与电极界面调控。.
 
 interests:
-  - Preparation and investigation of the gel solid-state electrolyte in lithium-metal batteries
+  - 高能量密度锂金属电池
+  - 电解质设计
+  - 电极界面调控
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
       year: 2028
+    - course: MPhil
+      institution: Beijing Institute of Technology
+      year: 2024
 
 # Social/Academic Networking
 social:
@@ -56,16 +65,11 @@ user_groups:
 # User-specific content
 weight: 20
 ---
-
-LIU Yiran - PhD student
-
 <!--more-->
-
-Preparation and investigation of the gel solid-state electrolyte in lithium-metal batteries
 
 ## Research Topic
 
-Preparation and investigation of the gel solid-state electrolyte in lithium-metal batteries
+高能量密度锂金属电池的电解质设计与电极界面调控。
 
 ## Period
 
@@ -77,4 +81,4 @@ PhD
 
 ## Anticipated Graduation Date
 
-30/08/2028
+31/08/2028

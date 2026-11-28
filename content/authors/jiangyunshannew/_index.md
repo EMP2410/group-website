@@ -1,7 +1,7 @@
 ---
 # Display name
-title: JIANG Yunshan
-
+title: Yunshan JIANG
+name_cn: 姜云山
 slug: jiangyunshannew
 
 # Full Name (for SEO)
@@ -16,24 +16,28 @@ authors:
 superuser: false
 
 # Role/position
-role: Postdoc (cathodes materials)
+role: Postdoctoral Researcher
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2025-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on Postdoc (cathodes materials).
+bio: Postdoctoral researcher working on Cathode Materials.
 
 interests:
-  - Postdoc (cathodes materials)
+  - Cathode Materials
 
 education:
   courses:
     - course: PhD
-      institution: City University of Hong Kong
-      year: 2025
+      institution: Harbin Institute of Technology
+      year: 2024
 
 # Social/Academic Networking
 social:
@@ -56,16 +60,11 @@ user_groups:
 # User-specific content
 weight: 10
 ---
-
-JIANG Yunshan - Postdoc (cathodes materials)
-
 <!--more-->
-
-Research on High-capacity cathode materials and oxygen redox mechanism
 
 ## Research Topic
 
-Postdoc (cathodes materials)
+Cathode Materials
 
 ## Period
 

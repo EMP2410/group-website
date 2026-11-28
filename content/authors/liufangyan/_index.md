@@ -1,7 +1,7 @@
 ---
 # Display name
-title: LIU Fangyan
-
+title: Fangyan LIU
+name_cn: 刘方岩
 slug: liufangyan
 
 # Full Name (for SEO)
@@ -23,17 +23,25 @@ organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2023-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching Preparation and investigation of the gel solid-state electrolyte in lithium-metal batteries.
+bio: PhD student researching 聚合物电解质设计.
 
 interests:
-  - Preparation and investigation of the gel solid-state electrolyte in lithium-metal batteries
+  - 聚合物电解质
+  - 电解质设计
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
       year: 2027
+    - course: MSc
+      institution: Central South University
+      year: 2023
 
 # Social/Academic Networking
 social:
@@ -56,16 +64,11 @@ user_groups:
 # User-specific content
 weight: 20
 ---
-
-LIU Fangyan - PhD student
-
 <!--more-->
-
-Preparation and investigation of the gel solid-state electrolyte in lithium-metal batteries
 
 ## Research Topic
 
-Preparation and investigation of the gel solid-state electrolyte in lithium-metal batteries
+聚合物电解质设计
 
 ## Period
 
@@ -77,4 +80,4 @@ PhD
 
 ## Anticipated Graduation Date
 
-30/08/2027
+01/06/2027

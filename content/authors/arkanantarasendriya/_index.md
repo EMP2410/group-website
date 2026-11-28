@@ -23,11 +23,13 @@ organizations:
   - name: City University of Hong Kong
     url: ''
 
+period_start: "2024-09"
+
 # Short bio (displayed in user profile at end posts)
 bio: PhD student researching Preparation and investigation of for superconducting ceramics materials.
 
 interests:
-  - Preparation and investigation of for superconducting ceramics materials
+  - Superconducting Ceramics
 
 education:
   courses:
@@ -57,15 +59,11 @@ user_groups:
 weight: 20
 ---
 
-Arkananta RASENDRIYA - PhD student
-
 <!--more-->
-
-Preparation and investigation of for superconducting ceramics materials
 
 ## Research Topic
 
-Preparation and investigation of for superconducting ceramics materials
+Preparation and investigation of superconducting ceramics materials
 
 ## Period
 

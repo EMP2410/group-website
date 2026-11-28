@@ -9,6 +9,13 @@
                   members - optional explicit list of author folder ids; when
                             present it fixes the order of the tier and bypasses
                             the group query
+                  first   - optional list of author folder ids pinned to the top
+                            of the tier; the rest of the tier is still resolved
+                            through the group query and sorted normally
+                  sort_by - optional per-group override of the sort key
+       sort_by - the block level sort key from content/people/index.md; used as
+                 the fallback for every group that does not set its own, so a
+                 single setting orders all tiers of the page.
 
      Returns a slice of pages, ready to be ranged over. The result is always
      built by appending to an empty slice so that its element type stays the
@@ -17,7 +24,7 @@
 {{ $group := .group }}
 {{ $key := $group.group | default $group.name }}
 
-{{ $sort_by := $group.sort_by | default "Params.last_name" }}
+{{ $sort_by := $group.sort_by | default .sort_by | default "Params.last_name" }}
 {{ $sort_by = partial "blox-core/functions/get_sort_by_parameter" $sort_by }}
 {{ $sort_ascending := $group.sort_ascending | default true }}
 {{ $sort_order := cond $sort_ascending "asc" "desc" }}
@@ -31,8 +38,21 @@
   {{ end }}
 {{ else }}
   {{ $query := where $authors ".Params.user_groups" "intersect" (slice $key) }}
+  {{ $pinned := slice }}
+  {{ with $group.first }}
+    {{ $pinned = . }}
+    {{ range $id := . }}
+      {{ with site.GetPage (printf "/authors/%s" $id) }}
+        {{ $members = $members | append . }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
   {{ range sort $query $sort_by $sort_order }}
-    {{ $members = $members | append . }}
+    {{ $folder := "" }}
+    {{ with .File }}{{ $folder = path.Base .Dir }}{{ end }}
+    {{ if not (in $pinned $folder) }}
+      {{ $members = $members | append . }}
+    {{ end }}
   {{ end }}
 {{ end }}
 

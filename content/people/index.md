@@ -18,6 +18,11 @@ sections:
       #     member  - compact tiles (postdocs, students, staff)
       #   `members` is optional; when present it fixes the order of that tier
       #   and bypasses the group query.
+      #   `first` is optional; it pins a few members to the top of that tier
+      #   while the rest keeps coming from the group query.
+      #   `sort_by` below orders every tier that does not fix its own order:
+      #   `Params.period_start` is the start of the member's Period section in
+      #   YYYY-MM form, so the people who joined earliest come first.
       #   A group may also carry `groups:` to nest sub-groups one level below
       #   it (Alumni). A sub-group is rendered as a sub-heading and its `group`
       #   value is matched against `user_groups` exactly, so sub-group names
@@ -40,6 +45,10 @@ sections:
         - name: Postdoctoral Researchers
           group: Postdoctoral Researchers
           layout: member
+          # Pinned to the top of this tier; everyone else is still
+          # collected from `user_groups` and ordered by `period_start`.
+          first:
+            - liuhan
         - name: PhD Students
           group: PhD Students
           layout: member
@@ -85,7 +94,7 @@ sections:
             - name: Former Visiting Students
               group: Alumni/Former Visiting Students
               layout: member
-      sort_by: Params.last_name
+      sort_by: Params.period_start
       sort_ascending: true
     design:
       show_interests: true

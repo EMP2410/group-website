@@ -1,7 +1,7 @@
 ---
 # Display name
-title: YI Xuerui
-
+title: Xuerui YI
+name_cn: 易雪蕊
 slug: yixuerui
 
 # Full Name (for SEO)
@@ -23,17 +23,25 @@ organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2024-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching Preparation and investigation of high voltage solid-state lithium-metal batteries.
+bio: PhD student researching Cathode materials for lithium-ion batteries.
 
 interests:
-  - Preparation and investigation of high voltage solid-state lithium-metal batteries
+  - Cathode Materials
+  - Lithium-Ion Batteries
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
       year: 2028
+    - course: MPhil
+      institution: Tianjin University
+      year: 2023
 
 # Social/Academic Networking
 social:
@@ -56,16 +64,11 @@ user_groups:
 # User-specific content
 weight: 20
 ---
-
-YI Xuerui - PhD student
-
 <!--more-->
-
-Preparation and investigation of high voltage solid-state lithium-metal batteries
 
 ## Research Topic
 
-Preparation and investigation of high voltage solid-state lithium-metal batteries
+Cathode materials for lithium-ion batteries
 
 ## Period
 
@@ -77,4 +80,4 @@ PhD
 
 ## Anticipated Graduation Date
 
-30/08/2028
+25/06/2028

@@ -1,39 +1,47 @@
 ---
 # Display name
-title: LI Wenjie
-
-slug: liwenjie
+title: Tingting LI
+name_cn: 李婷婷
+slug: litingting
 
 # Full Name (for SEO)
-first_name: Wenjie
+first_name: Tingting
 last_name: LI
 
 # Username (this should match the folder name)
 authors:
-  - liwenjie
+  - litingting
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: Postdoc (alloy materials)
+role: PhD Student
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2024-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on Postdoc (alloy materials).
+bio: PhD student researching 富锂锰基正极材料本征结构改性及适配其电解液体系设计研究.
 
 interests:
-  - Postdoc (alloy materials)
+  - 富锂锰基正极材料
+  - 电解液体系设计
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
-      year: 2024
+      year: 2028
+    - course: MPhil
+      institution: University of Chinese Academy of Sciences
+      year: 2023
 
 # Social/Academic Networking
 social:
@@ -52,20 +60,15 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Postdoctoral Researchers
+  - PhD Students
 # User-specific content
-weight: 10
+weight: 20
 ---
-
-LI Wenjie - Postdoc (alloy materials)
-
 <!--more-->
-
-Research, the structural analysis of Elinvar alloys
 
 ## Research Topic
 
-Postdoc (alloy materials)
+富锂锰基正极材料本征结构改性及适配其电解液体系设计研究
 
 ## Period
 
@@ -74,3 +77,7 @@ Postdoc (alloy materials)
 ## Degree
 
 PhD
+
+## Anticipated Graduation Date
+
+30/08/2028

@@ -1,7 +1,7 @@
 ---
 # Display name
-title: LIAO Yaqi
-
+title: Yaqi LIAO
+name_cn: 廖亚祺
 slug: liaoyaqi
 
 # Full Name (for SEO)
@@ -16,24 +16,30 @@ authors:
 superuser: false
 
 # Role/position
-role: Postdoc (solid state electrolyte)
+role: Postdoctoral Researcher
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2025-02"
+
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on Postdoc (solid state electrolyte).
+bio: You should be confident and hard-working.
 
 interests:
-  - Postdoc (solid state electrolyte)
+  - 锂/钠离子电池
+  - 电解液设计
+  - 界面反应机制
 
 education:
   courses:
     - course: PhD
-      institution: City University of Hong Kong
-      year: 2025
+      institution: Huazhong University of Science and Technology
+      year: 2024
 
 # Social/Academic Networking
 social:
@@ -43,6 +49,9 @@ social:
   - icon: google-scholar
     icon_pack: ai
     link: ''
+  - icon: orcid
+    icon_pack: ai
+    link: 'https://orcid.org/0000-0002-9800-7483'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
@@ -56,16 +65,11 @@ user_groups:
 # User-specific content
 weight: 10
 ---
-
-LIAO Yaqi - Postdoc (solid state electrolyte)
-
 <!--more-->
-
-Research on high performance electrolyte for stable high energy lithium-ion batteries
 
 ## Research Topic
 
-Postdoc (solid state electrolyte)
+锂/钠离子电池的电解液设计以及界面反应机制研究
 
 ## Period
 

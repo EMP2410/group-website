@@ -1,7 +1,7 @@
 ---
 # Display name
-title: LI Runkun
-
+title: Runkun LI
+name_cn: 李润坤
 slug: lirunkunnew
 
 # Full Name (for SEO)
@@ -23,17 +23,23 @@ organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2026-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching Structure study of amorphous alloy.
+bio: PhD student researching Energy-state control of metallic glasses.
 
 interests:
-  - Structure study of amorphous alloy
+  - Metallic Glasses
+  - Energy-State Control
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
       year: 2030
+    - course: MSc
 
 # Social/Academic Networking
 social:
@@ -56,16 +62,11 @@ user_groups:
 # User-specific content
 weight: 20
 ---
-
-LI Runkun - PhD student
-
 <!--more-->
-
-Structure study of amorphous alloy
 
 ## Research Topic
 
-Structure study of amorphous alloy
+Energy-state control of metallic glasses
 
 ## Period
 
@@ -77,4 +78,4 @@ PhD
 
 ## Anticipated Graduation Date
 
-30/08/2030
+31/08/2030

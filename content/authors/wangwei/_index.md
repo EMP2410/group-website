@@ -1,7 +1,7 @@
 ---
 # Display name
-title: WANG Wei
-
+title: Wei WANG
+name_cn: 王蔚
 slug: wangwei
 
 # Full Name (for SEO)
@@ -16,18 +16,24 @@ authors:
 superuser: false
 
 # Role/position
-role: PhD Student
+role: Postdoctoral Researcher
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2023-10"
+
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching structure study of battery materials.
+bio: 见微知著
 
 interests:
-  - structure study of battery materials
+  - Neutron Scattering
+  - Synchrotron X-ray Scattering
+  - Battery Electrode Structure
 
 education:
   courses:
@@ -43,6 +49,9 @@ social:
   - icon: google-scholar
     icon_pack: ai
     link: ''
+  - icon: link
+    icon_pack: fas
+    link: 'https://hellowei.cn'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
@@ -52,29 +61,20 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - PhD Students
+  - Postdoctoral Researchers
 # User-specific content
 weight: 20
 ---
-
-WANG Wei - PhD student
-
 <!--more-->
-
-structure study of battery materials
 
 ## Research Topic
 
-structure study of battery materials
+Advanced Neutron/Synchrotron Methods for Structural Analysis of Lithium-ion Battery Electrodes
 
 ## Period
 
-09/2021 - now
+10/2023 - now
 
 ## Degree
 
 PhD
-
-## Anticipated Graduation Date
-
-07/2026

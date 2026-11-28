@@ -1,7 +1,7 @@
 ---
 # Display name
-title: TANG Yu
-
+title: Yu TANG
+name_cn: 汤裕
 slug: tangyu
 
 # Full Name (for SEO)
@@ -16,24 +16,30 @@ authors:
 superuser: false
 
 # Role/position
-role: Postdoc (cathodes materials)
+role: Postdoctoral Researcher
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2026-08"
+
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on Postdoc (cathodes materials).
+bio: Postdoctoral researcher working on 快充/快放对锂离子电池正极材料结构的演变机制.
 
 interests:
-  - Postdoc (cathodes materials)
+  - 快充/快放
+  - 锂离子电池正极材料
+  - 结构演变机制
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
-      year: 2025
+      year: 2024
 
 # Social/Academic Networking
 social:
@@ -56,20 +62,15 @@ user_groups:
 # User-specific content
 weight: 10
 ---
-
-TANG Yu - Postdoc (cathodes materials)
-
 <!--more-->
-
-Research on ultra-stable high voltage cobalt oxide cathode materials
 
 ## Research Topic
 
-Postdoc (cathodes materials)
+快充/快放对锂离子电池正极材料结构的演变机制
 
 ## Period
 
-08/2025 - now
+08/2026 - now
 
 ## Degree
 

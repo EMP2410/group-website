@@ -1,6 +1,7 @@
 ---
 # Display name
-title: ZHANG Fengqi
+title: Fengqi ZHANG
+name_cn: 张烽起
 slug: zhangfengqi
 
 # Full Name (for SEO)
@@ -15,23 +16,28 @@ authors:
 superuser: false
 
 # Role/position
-role: Postdoc (energy conversion)
+role: Postdoctoral Researcher
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2023-01"
+
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on Postdoc (energy conversion).
+bio: Postdoctoral researcher working on Magnetic phase transition and solid-state cooling.
 
 interests:
-  - Postdoc (energy conversion)
+  - Magnetic Phase Transitions
+  - Solid-State Cooling
 
 education:
   courses:
     - course: PhD
-      institution: City University of Hong Kong
+      institution: TU Delft
       year: 2023
 
 # Social/Academic Networking
@@ -55,16 +61,11 @@ user_groups:
 # User-specific content
 weight: 10
 ---
-
-ZHANG Fengqi - Postdoc (energy conversion)
-
 <!--more-->
-
-Research, energy conversion, magnetism.
 
 ## Research Topic
 
-Postdoc (energy conversion)
+Magnetic phase transition and solid-state cooling
 
 ## Period
 

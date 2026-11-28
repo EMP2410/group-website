@@ -31,21 +31,20 @@ fundamentals and applications of neutron scattering.
 
 The confirmed invited-speaker lineup for the 2026 Forum:
 
-1. [**Prof. Hesheng Chen**](https://www.ihep.cas.cn/kydw/yszj/202312/t20231206_6906985.html) — Institute of High Energy Physics, CAS, China
-2. [**Prof. Eduardo Granado Monteiro da Silva**](https://sites.ifi.unicamp.br/egranado/en/) — University of Campinas (UNICAMP), Brazil
-3. [**Prof. Yoji Kobayashi**](https://www.kaust.edu.sa/en/study/faculty/yoji-kobayashi) — KAUST, Saudi Arabia
-4. [**Prof. Lars Bannenberg**](https://www.tudelft.nl/en/staff/l.j.bannenberg/) — Delft University of Technology, Netherlands
-5. [**Dr. James Steele**](https://www.materials.ox.ac.uk/people/james-steele) — University of Oxford, United Kingdom
-6. [**Dr. Maha Ismail**](https://cicenergigune.com/en/maha-ismail) — CIC energiGUNE, Spain
-7. [**Prof. Sheng Wang**](https://ihepwho.ihep.ac.cn/index/info/157) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
-8. [**Prof. Yandong Wang**](https://faculty.ustb.edu.cn/YandongWang/zh_CN/jsxx/91939/jsxx/jsxx.htm) — University of Science and Technology Beijing, China
-9. [**Prof. Bing Li**](http://www.imr.cas.cn/sourcedb/zw/rck/yjy_imr/202512/t20251228_8068501.html) — Institute of Metal Research, CAS, China
-10. [**Prof. Lunhua He**](https://people.ucas.ac.cn/~0004064) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
-11. [**Prof. Ping Miao**](https://people.ucas.ac.cn/~pingmiao) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
-12. [**Prof. Xunxiang Hu**](https://physics.scu.edu.cn/info/1029/3608.htm) — Sichuan University, China
-13. [**Prof. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
-14. Dr. Shaofei Wang — CATL 21C Innovation Lab, China
-15. [**Prof. Xinhui Lu**](https://wp.phy.cuhk.edu.hk/teaching-staff/lu-xinhui/) — The Chinese University of Hong Kong, Hong Kong SAR
+1. [**Prof. Eduardo Granado Monteiro da Silva**](https://sites.ifi.unicamp.br/egranado/en/) — University of Campinas (UNICAMP), Brazil
+2. [**Prof. Yoji Kobayashi**](https://www.kaust.edu.sa/en/study/faculty/yoji-kobayashi) — KAUST, Saudi Arabia
+3. [**Prof. Lars Bannenberg**](https://www.tudelft.nl/en/staff/l.j.bannenberg/) — Delft University of Technology, Netherlands
+4. [**Dr. James Steele**](https://www.materials.ox.ac.uk/people/james-steele) — University of Oxford, United Kingdom
+5. [**Dr. Maha Ismail**](https://cicenergigune.com/en/maha-ismail) — CIC energiGUNE, Spain
+6. [**Prof. Sheng Wang**](https://ihepwho.ihep.ac.cn/index/info/157) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
+7. [**Prof. Yandong Wang**](https://faculty.ustb.edu.cn/YandongWang/zh_CN/jsxx/91939/jsxx/jsxx.htm) — University of Science and Technology Beijing, China
+8. [**Prof. Bing Li**](http://www.imr.cas.cn/sourcedb/zw/rck/yjy_imr/202512/t20251228_8068501.html) — Institute of Metal Research, CAS, China
+9. [**Prof. Lunhua He**](https://people.ucas.ac.cn/~0004064) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
+10. [**Prof. Ping Miao**](https://people.ucas.ac.cn/~pingmiao) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
+11. [**Prof. Xunxiang Hu**](https://physics.scu.edu.cn/info/1029/3608.htm) — Sichuan University, China
+12. [**Prof. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
+13. [**Prof. Xinhui Lu**](https://wp.phy.cuhk.edu.hk/teaching-staff/lu-xinhui/) — The Chinese University of Hong Kong, Hong Kong SAR
+14. Prof. Zonghai Chen — Beijing University of Technology
 
 The scientific programme and the registration details are listed on the forum page.
 

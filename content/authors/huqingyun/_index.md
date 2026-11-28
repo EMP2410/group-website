@@ -1,42 +1,54 @@
 ---
 # Display name
-title: HUANG Yimeng
-
-slug: huangyimeng
+title: Qingyun HU
+name_cn: 胡清云
+slug: huqingyun
 
 # Full Name (for SEO)
-first_name: Yimeng
-last_name: HUANG
+first_name: Qingyun
+last_name: HU
 
 # Username (this should match the folder name)
 authors:
-  - huangyimeng
+  - huqingyun
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: Postdoc (cathodes materials)
+role: PhD Student
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2025-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on Postdoc (cathodes materials).
+bio: PhD student researching 基于机器学习方法的高电压复合固态电解质局域配位调控界面离子输运-反应耦合机制研究.
 
 interests:
-  - Postdoc (cathodes materials)
+  - 机器学习
+  - 复合固态电解质
+  - 界面离子输运
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
+      year: 2029
+    - course: MPhil
+      institution: Shanghai Jiao Tong University
       year: 2025
 
 # Social/Academic Networking
 social:
+  - icon: orcid
+    icon_pack: ai
+    link: 'https://orcid.org/0000-0001-5092-0567'
   - icon: envelope
     icon_pack: fas
     link: ''
@@ -51,22 +63,16 @@ email: ''
 highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
-# No group for now: removed from the Postdoctoral Researchers tier on
-# the People page, while the profile itself stays online.
-user_groups: []
+user_groups:
+  - PhD Students
 # User-specific content
-weight: 10
+weight: 20
 ---
-
-HUANG Yimeng - Postdoc (cathodes materials)
-
 <!--more-->
-
-Research on high voltage cathode materials for high energy density of lithium-ion batteries
 
 ## Research Topic
 
-Postdoc (cathodes materials)
+基于机器学习方法的高电压复合固态电解质局域配位调控界面离子输运-反应耦合机制研究
 
 ## Period
 
@@ -75,3 +81,7 @@ Postdoc (cathodes materials)
 ## Degree
 
 PhD
+
+## Anticipated Graduation Date
+
+30/08/2029

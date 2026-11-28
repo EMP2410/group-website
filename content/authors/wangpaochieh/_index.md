@@ -1,48 +1,55 @@
 ---
 # Display name
-title: ZHANG Zhuoxiao
-
-slug: zhangzhuoxiao
+title: Pao Chieh WANG
+name_cn: 王保捷
+slug: wangpaochieh
 
 # Full Name (for SEO)
-first_name: Zhuoxiao
-last_name: ZHANG
+first_name: Pao Chieh
+last_name: WANG
 
 # Username (this should match the folder name)
 authors:
-  - zhangzhuoxiao
+  - wangpaochieh
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: PhD Student
+role: Part-time PhD Student
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2025-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching Preparation and investigation of battery cathodes and solid electrolytes.
+bio: Binders for Si-based anodes, high nickel NCM cathodes, thick electrodes, environmental (water-based, PFAS free)
 
 interests:
-  - Preparation and investigation of battery cathodes and solid electrolytes
+  - Electrode Binders
+  - Silicon-Based Anodes
+  - High-Nickel NCM Cathodes
+  - PFAS-Free Electrodes
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
-      year: 2025
-
-# Career history (custom field, rendered by layouts/partials/blocks/v1/about.html)
-experience:
-  - title: PhD Student
-    institution: City University of Hong Kong
-    period: "09/2021 - 08/2025"
+      year: 2030
+    - course: BEng
+      institution: City University of Hong Kong
+      year: 2022
 
 # Social/Academic Networking
 social:
+  - icon: orcid
+    icon_pack: ai
+    link: 'https://orcid.org/0009-0008-8845-9890'
   - icon: envelope
     icon_pack: fas
     link: ''
@@ -58,25 +65,24 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Alumni/Graduated PhD Students
+  - PhD Students
 # User-specific content
 weight: 20
 ---
-
-ZHANG Zhuoxiao - PhD student
-
 <!--more-->
-
-Preparation and investigation of battery cathodes and solid electrolytes
 
 ## Research Topic
 
-Preparation and investigation of battery cathodes and solid electrolytes
+Developing functionalists binders to tailor to the needs of various electrode materials and systems.
 
 ## Period
 
-09/2021 - 08/2025
+09/2025 - now
 
 ## Degree
 
 PhD
+
+## Anticipated Graduation Date
+
+30/06/2030

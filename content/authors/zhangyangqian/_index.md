@@ -1,7 +1,7 @@
 ---
 # Display name
-title: ZHANG Yangqian
-
+title: Yangqian ZHANG
+name_cn: 張陽倩
 slug: zhangyangqian
 
 # Full Name (for SEO)
@@ -23,17 +23,23 @@ organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2023-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching Preparation and investigation of high voltage solid-state lithium-metal batteries.
+bio: PhD student researching Polymer-based solid-state electrolyte.
 
 interests:
-  - Preparation and investigation of high voltage solid-state lithium-metal batteries
+  - Polymer Solid-State Electrolytes
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
       year: 2027
+    - course: MSc
+      institution: City University of Hong Kong
 
 # Social/Academic Networking
 social:
@@ -56,16 +62,11 @@ user_groups:
 # User-specific content
 weight: 20
 ---
-
-ZHANG Yangqian - PhD student
-
 <!--more-->
-
-Preparation and investigation of high voltage solid-state lithium-metal batteries
 
 ## Research Topic
 
-Preparation and investigation of high voltage solid-state lithium-metal batteries
+Polymer-based solid-state electrolyte
 
 ## Period
 
@@ -77,4 +78,4 @@ PhD
 
 ## Anticipated Graduation Date
 
-30/08/2027
+31/08/2027

@@ -38,14 +38,14 @@
 {{ range $block.content.groups }}
   {{ $group := . }}
   {{ $layout := $group.layout | default "member" }}
-  {{ $members := partial "func/emp-people-group" (dict "authors" $authors "group" $group) }}
+  {{ $members := partial "func/emp-people-group" (dict "authors" $authors "group" $group "sort_by" $block.content.sort_by) }}
   {{ if or $members $group.groups }}
     {{ $units = $units | append (dict "name" $group.name "level" 2 "layout" $layout "members" $members) }}
   {{ end }}
   {{ range $group.groups }}
     {{ $sub := . }}
     {{ $sub_layout := $sub.layout | default $layout }}
-    {{ $sub_members := partial "func/emp-people-group" (dict "authors" $authors "group" $sub) }}
+    {{ $sub_members := partial "func/emp-people-group" (dict "authors" $authors "group" $sub "sort_by" $block.content.sort_by) }}
     {{ if $sub_members }}
       {{ $units = $units | append (dict "name" $sub.name "level" 3 "layout" $sub_layout "members" $sub_members) }}
     {{ end }}

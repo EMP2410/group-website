@@ -1,7 +1,7 @@
 ---
 # Display name
-title: YANG Jiayi
-
+title: Jiayi YANG
+name_cn: 杨家懿
 slug: yangjiayi
 
 # Full Name (for SEO)
@@ -16,29 +16,26 @@ authors:
 superuser: false
 
 # Role/position
-role: Special Associate Professor, Hangzhou Institute for Advanced Study
+role: ''
 
 # Organizations/Affiliations
 organizations:
   - name: Hangzhou Institute for Advanced Study
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2022-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: Former postdoctoral researcher of the lab, now Special Associate Professor at the Hangzhou Institute for Advanced Study.
+bio: Former postdoctoral researcher of the lab, now at the Hangzhou Institute for Advanced Study.
 
 interests:
-  - Postdoc (solid state electrolyte)
-
-education:
-  courses:
-    - course: PhD
-      institution: City University of Hong Kong
-      year: 2022
+  - 新能源电池材料
 
 # Career history (custom field, rendered by layouts/partials/blocks/v1/about.html)
 experience:
-  - title: Special Associate Professor
-    institution: Hangzhou Institute for Advanced Study
+  - title: Hangzhou Institute for Advanced Study
     period: "2025 - now"
   - title: Postdoctoral Researcher
     institution: City University of Hong Kong
@@ -65,16 +62,11 @@ user_groups:
 # User-specific content
 weight: 10
 ---
-
-YANG Jiayi - Special Associate Professor at Hangzhou Institute for Advanced Study
-
 <!--more-->
-
-Research, lab setup, solid state electrolytes
 
 ## Research Topic
 
-Postdoc (solid state electrolyte)
+新能源电池材料
 
 ## Period
 

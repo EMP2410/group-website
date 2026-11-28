@@ -1,7 +1,7 @@
 ---
 # Display name
-title: XUE Haoyuan
-
+title: Haoyuan XUE
+name_cn: 薛皓元
 slug: xuehaoyuannew
 
 # Full Name (for SEO)
@@ -23,17 +23,25 @@ organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2026-09"
+
 # Short bio (displayed in user profile at end posts)
 bio: PhD student researching Preparation and investigation of vanadium-based cation disordered rocksalt materials as high performance cathodes.
 
 interests:
-  - Preparation and investigation of vanadium-based cation disordered rocksalt materials as high performance cathodes
+  - Rocksalt Cathodes
+  - Vanadium-Based Cathodes
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
       year: 2030
+    - course: MSc
+      institution: National University of Singapore
+      year: 2025
 
 # Social/Academic Networking
 social:
@@ -56,12 +64,7 @@ user_groups:
 # User-specific content
 weight: 20
 ---
-
-XUE Haoyuan - PhD student
-
 <!--more-->
-
-Preparation and investigation of vanadium-based cation disordered rocksalt materials as high performance cathodes
 
 ## Research Topic
 
@@ -77,4 +80,4 @@ PhD
 
 ## Anticipated Graduation Date
 
-30/08/2030
+31/08/2030

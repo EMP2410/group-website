@@ -1,7 +1,7 @@
 ---
 # Display name
-title: YAN Jie
-
+title: Jie YAN
+name_cn: 严杰
 slug: yanjie
 
 # Full Name (for SEO)
@@ -16,24 +16,30 @@ authors:
 superuser: false
 
 # Role/position
-role: PhD Student
+role: Postdoctoral Researcher
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2026-11"
+
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching Investigation of heterostructured materials.
+bio: Research assistant working on 采用同步辐射和中子散射技术研究极端条件下金属材料的微观组织和性能.
 
 interests:
-  - Investigation of heterostructured materials
+  - 同步辐射
+  - 中子散射
+  - 极端条件下金属材料
 
 education:
   courses:
     - course: PhD
       institution: City University of Hong Kong
-      year: 2025
+      year: 2026
 
 # Social/Academic Networking
 social:
@@ -52,29 +58,20 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - PhD Students
+  - Postdoctoral Researchers
 # User-specific content
 weight: 20
 ---
-
-YAN Jie - PhD student
-
 <!--more-->
-
-Investigation of heterostructured materials
 
 ## Research Topic
 
-Investigation of heterostructured materials
+采用同步辐射和中子散射技术研究极端条件下金属材料的微观组织和性能
 
 ## Period
 
-09/2021 - now
+11/2026 - now
 
 ## Degree
 
 PhD
-
-## Anticipated Graduation Date
-
-30/08/2025

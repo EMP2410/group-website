@@ -2,7 +2,7 @@
 title: Covalent Boron-Oxygen Bond Stabilizes Anions Redox for Lithium-Rich Manganese-Based
   Oxide Cathodes Advanced Energy Materials
 authors:
-- LI Tingting, LIU Han, LIAO Yaqi, JIANG Yunshan, LIU Qi, REN Yang.
+- Tingting Li, Han Liu, Yaqi Liao, Yunshan Jiang, Qi Liu, Yang Ren.
 author_notes: []
 date: '2025-08-01T00:00:00Z'
 doi: ''
@@ -12,11 +12,11 @@ publication_types:
 publication: ''
 publication_short: ''
 abstract: Covalent Boron-Oxygen Bond Stabilizes Anions Redox for Lithium-Rich Manganese-Based
-  Oxide Cathodes Advanced Energy Materials by LI Tingting, LIU Han, LIAO Yaqi, JIANG
-  Yunshan, LIU Qi, REN Yang.
+  Oxide Cathodes Advanced Energy Materials by Tingting Li, Han Liu, Yaqi Liao, Yunshan
+  Jiang, Qi Liu, Yang Ren.
 summary: Covalent Boron-Oxygen Bond Stabilizes Anions Redox for Lithium-Rich Manganese-Based
-  Oxide Cathodes Advanced Energy Materials by LI Tingting, LIU Han, LIAO Yaqi, JIANG
-  Yunshan, LIU Qi, REN Yang.
+  Oxide Cathodes Advanced Energy Materials by Tingting Li, Han Liu, Yaqi Liao, Yunshan
+  Jiang, Qi Liu, Yang Ren.
 tags:
 - publication
 - journal

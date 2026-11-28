@@ -148,14 +148,6 @@ Additionally, the forum will provide opportunities for students and early-career
 
 <div class="speakers-grid">
 
-<div class="speaker-card" data-initial="H">
-
-![Prof. Hesheng Chen](speaker_chen_hesheng.jpg)
-
-[**Prof. Hesheng Chen**](https://www.ihep.cas.cn/kydw/yszj/202312/t20231206_6906985.html) — *Institute of High Energy Physics, CAS, China*
-
-</div>
-
 <div class="speaker-card" data-initial="E">
 
 ![Prof. Eduardo Granado Monteiro da Silva](speaker_granado_eduardo.jpg)
@@ -252,17 +244,17 @@ Additionally, the forum will provide opportunities for students and early-career
 
 </div>
 
-<div class="speaker-card" data-initial="S">
-
-Dr. Shaofei Wang — *CATL 21C Innovation Lab, China*
-
-</div>
-
 <div class="speaker-card" data-initial="X">
 
 ![Prof. Xinhui Lu](speaker_lu_xinhui.jpg)
 
 [**Prof. Xinhui Lu**](https://wp.phy.cuhk.edu.hk/teaching-staff/lu-xinhui/) — *The Chinese University of Hong Kong, Hong Kong SAR*
+
+</div>
+
+<div class="speaker-card" data-initial="Z">
+
+**Prof. Zonghai Chen** — *Beijing University of Technology*
 
 </div>
 

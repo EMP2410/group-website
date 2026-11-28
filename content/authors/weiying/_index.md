@@ -1,7 +1,7 @@
 ---
 # Display name
-title: WEI Ying
-
+title: Ying WEI
+name_cn: 魏颖
 slug: weiying
 
 # Full Name (for SEO)
@@ -16,18 +16,22 @@ authors:
 superuser: false
 
 # Role/position
-role: Postdoc (solid state electrolyte)
+role: Postdoctoral Researcher
 
 # Organizations/Affiliations
 organizations:
   - name: City University of Hong Kong
     url: ''
 
+# Period start (YYYY-MM, so it sorts chronologically; mirrors the
+# ## Period section in the body, which uses MM/YYYY)
+period_start: "2025-09"
+
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on Postdoc (solid state electrolyte).
+bio: Postdoctoral researcher working on 固态电池.
 
 interests:
-  - Postdoc (solid state electrolyte)
+  - 固态电池
 
 education:
   courses:
@@ -56,16 +60,11 @@ user_groups:
 # User-specific content
 weight: 10
 ---
-
-WEI Ying - Postdoc (solid state electrolyte)
-
 <!--more-->
-
-Research on in-situ composite solid-state electrolyte
 
 ## Research Topic
 
-Postdoc (solid state electrolyte)
+固态电池
 
 ## Period
 
