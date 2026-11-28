@@ -1634,28 +1634,6 @@ body #navbar-main .navbar-nav .nav-item .emp-taiji-btn:focus-visible {
   display: block;
 }
 
-/* The variant that sits in the collapsed mobile menu, where there is a text
-   label next to the glyph and no hover to reveal it. */
-.emp-taiji-btn--label {
-  display: inline-flex;
-  align-items: center;
-  line-height: 1.4;
-}
-.emp-taiji-btn__label {
-  margin-left: 0.5rem;
-}
-
-@media (max-width: 991.98px) {
-  /* In the collapsed menu the entry carries a text label, so it has to stay
-     readable; the glyph itself is kept faint so it does not shout. */
-  body #navbar-main .navbar-nav .nav-item .emp-taiji-btn--label {
-    opacity: 1;
-  }
-  body #navbar-main .navbar-nav .nav-item .emp-taiji-btn--label .emp-taiji-btn__icon {
-    opacity: 0.5;
-  }
-}
-
 /* Scroll lock while the overlay is open. */
 body.emp-taiji-open {
   overflow: hidden;

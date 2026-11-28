@@ -122,26 +122,6 @@
           {{ end }}
           {{ end }}
 
-        {{/* Narrow screens: the collapsed menu is the only place with room for
-             the technique map, because the brand name spans the whole width of
-             the collapsed navbar. */}}
-        {{ if $show_taiji }}
-        <li class="nav-item d-lg-none">
-          <a class="nav-link emp-taiji-btn emp-taiji-btn--label" href="{{ relURL "techniques/taiji/" }}" data-taiji-open
-             aria-label="Neutron and synchrotron technique map">
-            <svg class="emp-taiji-btn__icon" viewBox="0 0 32 32" width="16" height="16" aria-hidden="true" focusable="false">
-              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                <circle cx="16" cy="16" r="14"></circle>
-                <path d="M16,2 A7,7 0 0 1 16,16 A7,7 0 0 0 16,30"></path>
-              </g>
-              <circle cx="16" cy="9" r="2.6" fill="currentColor"></circle>
-              <circle cx="16" cy="23" r="2.6" fill="currentColor"></circle>
-            </svg>
-            <span class="emp-taiji-btn__label">Technique map</span>
-          </a>
-        </li>
-        {{ end }}
-
         {{ if site.Menus.main_right | and (eq $align_menu "l") }}
         </ul>
         <ul class="navbar-nav ml-md-auto">
@@ -185,10 +165,10 @@
              taiji glyph at low opacity that brightens on hover. The geometry is
              the same standard yin-yang used inside the map itself.
 
-             On wide screens the glyph sits in the icon row. Below the lg
-             breakpoint the navbar collapses and the brand name already spans
-             the full width, so there is no room for another icon there — the
-             same link is repeated inside the collapsed menu instead. */}}
+             Only the wide-screen icon row carries the entry. Below the lg
+             breakpoint the navbar collapses and the brand name spans the full
+             width, so the entry is dropped there entirely and the map stays
+             reachable through its own page. */}}
         {{ if $show_taiji }}
         <li class="nav-item d-none d-lg-inline-flex">
           <a class="nav-link emp-taiji-btn" href="{{ relURL "techniques/taiji/" }}" data-taiji-open
