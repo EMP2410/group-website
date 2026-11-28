@@ -1,7 +1,7 @@
 ---
 title: Dual-Anion-Rich Polymer Electrolytes for High-Voltage Solid-State Lithium Metal Batteries/ACS Nano
 authors: [zhangyangqian, liuhan, liufangyan, zhangshuoxiao, Mengyuan Zhou, liaoyaqi, weiying, Weixia Dong, Tianyi Li, Chen Liu, qiliu, Henghui Xu, Gang Sun, Zhenbo Wang, yangren, yangjiayi]
-author_notes: ['', '', '', '', '', '', '', '', '', 'Corresponding author', '', '', '', '', 'Corresponding author', 'Corresponding author']
+author_notes: []
 date: '2025-01-10T00:00:00Z'
 doi: 10.1021/acsnano.4c09953
 publishDate: '2025-01-10T00:00:00Z'

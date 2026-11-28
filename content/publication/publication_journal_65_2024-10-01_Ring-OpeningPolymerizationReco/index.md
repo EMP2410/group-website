@@ -1,7 +1,7 @@
 ---
 title: Ring-Opening Polymerization Reconfigures Polyacrylonitrile Network for Ultra Stable Solid-State Lithium Metal Batteries/Advanced Energy Materials
 authors: [liuhan, liaoyaqi, leungchihon, zhangyangqian, Yuewen Yang, liufangyan, weiying, Che Fan, zhangshuoxiao, Donghai Wang, yanjie, qiliu, Chiyuen Chung, yangren, Yunhui Huang, yangjiayi]
-author_notes: ['', '', '', '', '', '', '', '', '', '', '', '', '', 'Corresponding author', 'Corresponding author', 'Corresponding author']
+author_notes: []
 date: '2024-10-02T00:00:00Z'
 doi: 10.1002/aenm.202402795
 publishDate: '2024-10-02T00:00:00Z'
