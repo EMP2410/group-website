@@ -74,7 +74,7 @@ weight: 10
 
 ## Research Topic
 
-Nano-XRF与Nano-XRD的应用
+Nano-XRF与Nano-XRD的应用 (Applications of nano-XRF and nano-XRD)
 
 ## Period
 

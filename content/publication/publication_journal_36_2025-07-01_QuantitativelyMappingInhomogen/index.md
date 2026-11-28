@@ -12,7 +12,7 @@ abstract: The booming electric vehicle market is fueling demand for higher energ
 summary: '**_ACS Energy Letters._** (2025-06) The booming electric vehicle market is fueling demand for higher energy density and enhanced safety in lithium-ion batteries. State of charge (SOC), a critical metric for assessing battery performance, provides insights into the energy status, health, and safety of the battery.'
 tags: [publication, journal]
 featured: true
-weight: -3
+weight: -4
 url_pdf: https://pubs.acs.org/doi/pdf/10.1021/acsenergylett.5c01167
 url_code: ''
 url_dataset: ''

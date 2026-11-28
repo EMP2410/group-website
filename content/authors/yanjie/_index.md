@@ -28,12 +28,12 @@ organizations:
 period_start: "2026-11"
 
 # Short bio (displayed in user profile at end posts)
-bio: Research assistant working on 采用同步辐射和中子散射技术研究极端条件下金属材料的微观组织和性能.
+bio: Research assistant working on 采用同步辐射和中子散射技术研究极端条件下金属材料的微观组织和性能 (Probing the microstructure and properties of metallic materials under extreme conditions using synchrotron radiation and neutron scattering).
 
 interests:
-  - 同步辐射
-  - 中子散射
-  - 极端条件下金属材料
+  - 同步辐射 (Synchrotron radiation)
+  - 中子散射 (Neutron scattering)
+  - 极端条件下金属材料 (Metallic materials under extreme conditions)
 
 education:
   courses:
@@ -66,7 +66,7 @@ weight: 20
 
 ## Research Topic
 
-采用同步辐射和中子散射技术研究极端条件下金属材料的微观组织和性能
+采用同步辐射和中子散射技术研究极端条件下金属材料的微观组织和性能 (Probing the microstructure and properties of metallic materials under extreme conditions using synchrotron radiation and neutron scattering)
 
 ## Period
 

@@ -28,12 +28,12 @@ organizations:
 period_start: "2024-09"
 
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching 高能量密度锂金属电池的电解质设计与电极界面调控。.
+bio: PhD student researching 高能量密度锂金属电池的电解质设计与电极界面调控 (Electrolyte design and electrode-interface regulation for high-energy-density lithium-metal batteries).
 
 interests:
-  - 高能量密度锂金属电池
-  - 电解质设计
-  - 电极界面调控
+  - 高能量密度锂金属电池 (High-energy-density lithium-metal batteries)
+  - 电解质设计 (Electrolyte design)
+  - 电极界面调控 (Electrode-interface regulation)
 
 education:
   courses:
@@ -69,7 +69,7 @@ weight: 20
 
 ## Research Topic
 
-高能量密度锂金属电池的电解质设计与电极界面调控。
+高能量密度锂金属电池的电解质设计与电极界面调控。 (Electrolyte design and electrode-interface regulation for high-energy-density lithium-metal batteries)
 
 ## Period
 

@@ -12,7 +12,7 @@ abstract: The integration of artificial intelligence (AI) into materials science
 summary: '**_Advanced Functional Materials._** (2025-07) The integration of artificial intelligence (AI) into materials science has catalyzed a transformative revolution in energy storage technology, particularly in the development of advanced rechargeable battery systems. This paradigm shift is redefining traditional approaches to battery materials innovation by the emergence of AI‐driven methodology.'
 tags: [publication, journal]
 featured: true
-weight: -2
+weight: -1
 url_pdf: https://doi.org/10.1002/adfm.202508438
 url_code: ''
 url_dataset: ''

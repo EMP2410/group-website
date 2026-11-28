@@ -28,11 +28,11 @@ organizations:
 period_start: "2024-09"
 
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching 富锂锰基正极材料本征结构改性及适配其电解液体系设计研究.
+bio: PhD student researching 富锂锰基正极材料本征结构改性及适配其电解液体系设计研究 (Intrinsic structural modification of lithium-rich manganese-based cathode materials and design of compatible electrolyte systems).
 
 interests:
-  - 富锂锰基正极材料
-  - 电解液体系设计
+  - 富锂锰基正极材料 (Lithium-rich manganese-based cathode materials)
+  - 电解液体系设计 (Electrolyte system design)
 
 education:
   courses:
@@ -68,7 +68,7 @@ weight: 20
 
 ## Research Topic
 
-富锂锰基正极材料本征结构改性及适配其电解液体系设计研究
+富锂锰基正极材料本征结构改性及适配其电解液体系设计研究 (Intrinsic structural modification of lithium-rich manganese-based cathode materials and design of compatible electrolyte systems)
 
 ## Period
 

@@ -28,12 +28,12 @@ organizations:
 period_start: "2026-08"
 
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on 快充/快放对锂离子电池正极材料结构的演变机制.
+bio: Postdoctoral researcher working on 快充/快放对锂离子电池正极材料结构的演变机制 (Structural evolution mechanisms in lithium-ion battery cathode materials under fast charging and fast discharging).
 
 interests:
-  - 快充/快放
-  - 锂离子电池正极材料
-  - 结构演变机制
+  - 快充/快放 (Fast charging/fast discharging)
+  - 锂离子电池正极材料 (Lithium-ion battery cathode materials)
+  - 结构演变机制 (Structural evolution mechanisms)
 
 education:
   courses:
@@ -66,7 +66,7 @@ weight: 10
 
 ## Research Topic
 
-快充/快放对锂离子电池正极材料结构的演变机制
+快充/快放对锂离子电池正极材料结构的演变机制 (Structural evolution mechanisms in lithium-ion battery cathode materials under fast charging and fast discharging)
 
 ## Period
 

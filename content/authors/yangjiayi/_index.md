@@ -31,7 +31,7 @@ period_start: "2022-09"
 bio: Former postdoctoral researcher of the lab, now at the Hangzhou Institute for Advanced Study.
 
 interests:
-  - 新能源电池材料
+  - 新能源电池材料 (New-energy battery materials)
 
 # Career history (custom field, rendered by layouts/partials/blocks/v1/about.html)
 experience:
@@ -66,7 +66,7 @@ weight: 10
 
 ## Research Topic
 
-新能源电池材料
+新能源电池材料 (New-energy battery materials)
 
 ## Period
 

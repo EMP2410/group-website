@@ -12,7 +12,7 @@ abstract: High-nickel layered oxides are promising cathode materials for next-ge
 summary: '**_ACS Nano._** (2025-05) High-nickel layered oxides are promising cathode materials for next-generation lithium-ion batteries due to their high energy density, but their structural instability at high voltages remains a critical challenge. This study investigates how Ni migration influences phase segregation, Li/Ni antisite defect accumulation, and mechanical degradation in LiNiO 2 (LNO) through a combination of synchrotron X-ray diffraction (XRD), extended X-ray absorption fine structure (EXAFS), transmission electron microscopy (TEM), and density functional theory (DFT) calculations.'
 tags: [publication, journal]
 featured: true
-weight: -4
+weight: -6
 url_pdf: ''
 url_code: ''
 url_dataset: ''

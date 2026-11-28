@@ -28,11 +28,11 @@ organizations:
 period_start: "2023-09"
 
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching 聚合物电解质设计.
+bio: PhD student researching 聚合物电解质设计 (Polymer electrolyte design).
 
 interests:
-  - 聚合物电解质
-  - 电解质设计
+  - 聚合物电解质 (Polymer electrolytes)
+  - 电解质设计 (Electrolyte design)
 
 education:
   courses:
@@ -68,7 +68,7 @@ weight: 20
 
 ## Research Topic
 
-聚合物电解质设计
+聚合物电解质设计 (Polymer electrolyte design)
 
 ## Period
 

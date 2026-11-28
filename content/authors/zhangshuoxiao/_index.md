@@ -31,7 +31,7 @@ period_start: "2022-08"
 bio: PhD graduate of the lab.
 
 interests:
-  - 卤化物固态电解质
+  - 卤化物固态电解质 (Halide solid-state electrolytes)
 
 education:
   courses:
@@ -70,7 +70,7 @@ weight: 10
 
 ## Research Topic
 
-卤化物固态电解质
+卤化物固态电解质 (Halide solid-state electrolytes)
 
 ## Period
 

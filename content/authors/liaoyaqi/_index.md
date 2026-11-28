@@ -31,9 +31,9 @@ period_start: "2025-02"
 bio: You should be confident and hard-working.
 
 interests:
-  - 锂/钠离子电池
-  - 电解液设计
-  - 界面反应机制
+  - 锂/钠离子电池 (Li/Na-ion batteries)
+  - 电解液设计 (Electrolyte design)
+  - 界面反应机制 (Interfacial reaction mechanisms)
 
 education:
   courses:
@@ -69,7 +69,7 @@ weight: 10
 
 ## Research Topic
 
-锂/钠离子电池的电解液设计以及界面反应机制研究
+锂/钠离子电池的电解液设计以及界面反应机制研究 (Electrolyte design and interfacial reaction mechanisms for Li/Na-ion batteries)
 
 ## Period
 

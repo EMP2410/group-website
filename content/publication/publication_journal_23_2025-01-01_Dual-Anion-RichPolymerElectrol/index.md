@@ -1,7 +1,7 @@
 ---
 title: Dual-Anion-Rich Polymer Electrolytes for High-Voltage Solid-State Lithium Metal Batteries/ACS Nano
-authors: [zhangyangqian, liuhan, liufangyan, zhangshuoxiao, Mengyuan Zhou, liaoyaqi, Ying Jin Wei, Weixia Dong, Tianyi Li, Chen Liu, Qi Liu, Henghui Xu, Gang Sun, Zhen‐Bo Wang, yangren, yangjiayi]
-author_notes: []
+authors: [zhangyangqian, liuhan, liufangyan, zhangshuoxiao, Mengyuan Zhou, liaoyaqi, weiying, Weixia Dong, Tianyi Li, Chen Liu, qiliu, Henghui Xu, Gang Sun, Zhenbo Wang, yangren, yangjiayi]
+author_notes: ['', '', '', '', '', '', '', '', '', 'Corresponding author', '', '', '', '', 'Corresponding author', 'Corresponding author']
 date: '2025-01-10T00:00:00Z'
 doi: 10.1021/acsnano.4c09953
 publishDate: '2025-01-10T00:00:00Z'
@@ -12,7 +12,7 @@ abstract: Solid polymer electrolytes (SPEs) are promising candidates for lithium
 summary: '**_ACS Nano._** (2025-01) Solid polymer electrolytes (SPEs) are promising candidates for lithium metal batteries (LMBs) owing to their safety features and compatibility with lithium metal anodes. However, the inferior ionic conductivity and electrochemical stability of SPEs hinder their application in high-voltage solid-state LMBs (HVSSLMBs).'
 tags: [publication, journal]
 featured: true
-weight: -1
+weight: -5
 url_pdf: ''
 url_code: ''
 url_dataset: ''

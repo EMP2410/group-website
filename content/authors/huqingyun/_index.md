@@ -28,12 +28,12 @@ organizations:
 period_start: "2025-09"
 
 # Short bio (displayed in user profile at end posts)
-bio: PhD student researching 基于机器学习方法的高电压复合固态电解质局域配位调控界面离子输运-反应耦合机制研究.
+bio: PhD student researching 基于机器学习方法的高电压复合固态电解质局域配位调控界面离子输运-反应耦合机制研究 (Machine-learning-guided study of local coordination regulation for interfacial ion transport-reaction coupling in high-voltage composite solid-state electrolytes).
 
 interests:
-  - 机器学习
-  - 复合固态电解质
-  - 界面离子输运
+  - 机器学习 (Machine learning)
+  - 复合固态电解质 (Composite solid-state electrolytes)
+  - 界面离子输运 (Interfacial ion transport)
 
 education:
   courses:
@@ -72,7 +72,7 @@ weight: 20
 
 ## Research Topic
 
-基于机器学习方法的高电压复合固态电解质局域配位调控界面离子输运-反应耦合机制研究
+基于机器学习方法的高电压复合固态电解质局域配位调控界面离子输运-反应耦合机制研究 (Machine-learning-guided study of local coordination regulation for interfacial ion transport-reaction coupling in high-voltage composite solid-state electrolytes)
 
 ## Period
 

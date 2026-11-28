@@ -28,10 +28,10 @@ organizations:
 period_start: "2025-09"
 
 # Short bio (displayed in user profile at end posts)
-bio: Postdoctoral researcher working on 固态电池.
+bio: Postdoctoral researcher working on 固态电池 (Solid-state batteries).
 
 interests:
-  - 固态电池
+  - 固态电池 (Solid-state batteries)
 
 education:
   courses:
@@ -64,7 +64,7 @@ weight: 10
 
 ## Research Topic
 
-固态电池
+固态电池 (Solid-state batteries)
 
 ## Period
 
