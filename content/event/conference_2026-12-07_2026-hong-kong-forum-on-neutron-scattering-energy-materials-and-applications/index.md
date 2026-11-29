@@ -262,7 +262,7 @@ Additionally, the forum will provide opportunities for students and early-career
 
 ## Program
 
-Each talk lasts 30 minutes. Titles marked *to be confirmed* are still provisional, and two slots on Day 3 are still open.
+Each talk lasts 30 minutes. Titles that have not been released yet are marked *(title to be confirmed)*, and two slots on Day 3 are still open.
 
 ### Day 0 — Monday, 7 December 2026 (Arrival)
 
@@ -295,11 +295,11 @@ Each talk lasts 30 minutes. Titles marked *to be confirmed* are still provisiona
 
 | Time | Event |
 | --- | --- |
-| 10:00 – 10:30 | **Talk 9** — Prof. Yandong Wang (USTB, China): *In-situ neutron and synchrotron X-ray diffraction of deformation and phase transformation in metals (title to be confirmed)* |
+| 10:00 – 10:30 | **Talk 9** — Prof. Yandong Wang (USTB, China): *(title to be confirmed)* |
 | 10:30 – 11:00 | **Talk 10** — Prof. Yoji Kobayashi (KAUST, Saudi Arabia): *Relating the anionic structure in solids to mechanisms and activity in heterogeneous catalysis* |
 | 11:00 – 11:15 | Break |
 | 11:15 – 11:45 | **Talk 11** — Prof. Xunxiang Hu (Sichuan University, China): *Yttrium Hydride as a High-Temperature Neutron Moderator: From Hydrogen Dynamics to Microreactor Applications* |
-| 11:45 – 12:15 | **Talk 12** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *Synchrotron X-ray scattering of thin-film photovoltaic materials and battery electrode microstructures (title to be confirmed)* |
+| 11:45 – 12:15 | **Talk 12** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *(title to be confirmed)* |
 | 12:15 – 13:45 | Lunch at campus |
 | 13:45 – 20:30 | Lamma Island (南丫島) excursion and seafood dinner |
 
@@ -307,10 +307,10 @@ Each talk lasts 30 minutes. Titles marked *to be confirmed* are still provisiona
 
 | Time | Event |
 | --- | --- |
-| 10:00 – 10:30 | **Talk 13** — Prof. Zonghai Chen (Beijing University of Technology): *Cathode materials for next-generation lithium-ion batteries — an industrial perspective (title to be confirmed)* |
+| 10:00 – 10:30 | **Talk 13** — Prof. Zonghai Chen (Beijing University of Technology): *(title to be confirmed)* |
 | 10:30 – 11:00 | Talk 14 — to be confirmed |
 | 11:00 – 11:15 | Break |
-| 11:15 – 11:45 | **Talk 15** — Prof. Sheng Wang (CSNS, IHEP CAS): *Neutron scattering at CSNS and its applications to energy materials (title to be confirmed)* |
+| 11:15 – 11:45 | **Talk 15** — Prof. Sheng Wang (CSNS, IHEP CAS): *(title to be confirmed)* |
 | 11:45 – 12:15 | Talk 16 — to be confirmed |
 | 12:15 – 14:00 | Lunch at campus |
 | 14:00 – 15:30 | Lab tour |
