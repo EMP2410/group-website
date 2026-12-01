@@ -49,11 +49,15 @@
              the last entry of a strand would otherwise sit flush against the
              heading of the following one. */}}
         <div class="row mb-5" id="event_list_{{ $c }}">
-          <div class="col-lg-2">
-            <h3>{{ or (index $labels $c) (strings.Title $c) }}</h3>
+          <div class="col-lg-3">
+            {{/* The strand headings are long single words ("Collaboration"), so the
+                 label column is wide enough to keep them on one line, and the
+                 theme's `word-break: break-word` is switched off here to stop
+                 them being broken in the middle of a word. */}}
+            <h3 style="word-break:normal;overflow-wrap:normal">{{ or (index $labels $c) (strings.Title $c) }}</h3>
             <p class="text-muted mb-0">{{ len . }} {{ if eq (len .) 1 }}record{{ else }}records{{ end }}</p>
           </div>
-          <div class="col-lg-10">
+          <div class="col-lg-9">
             {{ range $index, $item := .ByDate.Reverse }}
               {{ partial "functions/render_view" (dict "page" $ "item" $item "view" ($.Params.view | default "compact") "index" $index) }}
             {{ end }}

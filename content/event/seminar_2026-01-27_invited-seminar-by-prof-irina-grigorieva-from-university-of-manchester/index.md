@@ -1,20 +1,30 @@
 ---
-title: "Invited Seminar by Prof. Irina GRIGORIEVA from University of Manchester"
+title: "Invited Seminar by Prof. Irina GRIGORIEVA from the University of Manchester"
 date: "2026-01-27"
 tags: ["seminar", "invited"]
 categories: [seminar]
-location: "JC STEM Lab of Energy and Materials Physics, CityUHK, Hong Kong"
+location: "Interdisciplinary Multi-function Room (AE-040), LG/F, Academic Exchange Building, CityUHK, Hong Kong"
 all_day: true
-summary: "Prof. Yang REN hosted Prof. Irina GRIGORIEVA, Professor of Physics at the University of Manchester, for a seminar titled 'Unconventional Superconductivity in Ma…"
+summary: "Prof. Yang REN hosted Prof. Irina GRIGORIEVA, Professor of Physics at the University of Manchester, for a seminar entitled “Unconventional Superconductivity in Materials with Strong Spin–Orbit Coupling.”"
 image:
-  filename: image8.png
+  filename: image1.png
   focal_point: 'top'
 ---
 
 <!--more-->
 
-Prof. Yang REN hosted Prof. Irina GRIGORIEVA, Professor of Physics at the University of Manchester, for a seminar titled 'Unconventional Superconductivity in Materials with Strong Spin-Orbit Coupling' on 27 January 2026. Prof. GRIGORIEVA introduced students and young researchers to cutting-edge topics in quantum materials, including spin-orbit coupling, unconventional superconductivity, two-dimensional materials, and emergent electronic states. Drawing on her extensive expertise and the University of Manchester's world-leading graphene and 2D materials research platform, she highlighted new pathways for exploring quantum and functional materials. Following the seminar, her visit to the JC STEM Lab stimulated in-depth discussions on future partnerships bridging Manchester's graphene strengths with the Lab's characterization capabilities.
+Prof. Yang REN hosted Prof. Irina GRIGORIEVA, Professor of Physics at the University of Manchester, for a seminar entitled “Unconventional Superconductivity in Materials with Strong Spin–Orbit Coupling.” Chaired by Prof. REN, the seminar introduced local students and young researchers to unconventional superconductivity, spin–orbit coupling, two-dimensional materials and emergent electronic states.
 
-![image8.png](image8.png)
+Following the seminar, Prof. GRIGORIEVA visited the JC STEM Lab of Energy and Materials Physics and discussed potential research collaboration with Prof. REN’s team. The team also visited the Hong Kong Productivity Council (HKPC) for exchanges on technology translation and industry collaboration.
 
-As part of the Lab's international collaboration activities, Prof. Irina GRIGORIEVA, Professor of Physics at the University of Manchester, was invited by Prof. Yang REN to deliver a seminar entitled 'Unconventional Superconductivity in Materials with Strong Spin–Orbit Coupling,' with Prof. REN serving as the Chair of the seminar. The seminar introduced local students and young researchers to frontier topics in quantum materials, including spin–orbit coupling, unconventional superconductivity, two-dimensional materials, and emergent electronic states. Prof. GRIGORIEVA has close academic links with the University of Manchester's world-leading graphene and two-dimensional materials research platform and is the wife and long-term collaborator of Nobel Laureate Prof. Andre Geim.
+![Seminar poster for the talk on unconventional superconductivity](image1.png)
+
+![Prof. Irina Grigorieva delivering the seminar](image2.png)
+
+![Seminar photo, lab visit and Hong Kong Productivity Council visit](image3.png)
+
+![Prof. Irina Grigorieva visiting the JC STEM Lab](image4.png)
+
+![Visit to the Hong Kong Productivity Council (1)](image5.png)
+
+![Visit to the Hong Kong Productivity Council (2)](image6.png)

@@ -1,6 +1,6 @@
 ---
 title: "Installation of Hong Kong's First XAFS System"
-date: "2024-01-01"
+date: "2024-06-01"
 tags: ["equipment", "milestone"]
 summary: "The Lab installed Hong Kong's first benchtop X-ray Absorption Fine Structure (XAFS) spectrometer, which has now entered the training and calibration phase."
 featured: false
