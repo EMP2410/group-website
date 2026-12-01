@@ -258,18 +258,24 @@ Additionally, the forum will provide opportunities for students and early-career
 
 </div>
 
+<div class="speaker-card" data-initial="Q">
+
+[**Prof. Qi Liu**](https://www.jclabemp.hk/author/qiliu/) — *City University of Hong Kong, Hong Kong SAR*
+
+</div>
+
 </div>
 
 ## Program
 
-Each talk lasts 30 minutes. Titles that have not been released yet are marked *(title to be confirmed)*, and two slots on Day 3 are still open.
+Each talk lasts 30 minutes. Titles that have not been released yet are marked *(title to be confirmed)*.
 
 ### Day 0 — Monday, 7 December 2026 (Arrival)
 
 | Time | Event |
 | --- | --- |
 | All day | Registration and check-in |
-| 18:30 – 20:00 | Welcome dinner |
+| 18:30 – 20:00 | Welcome dinner at Faculty Lounge, 9F, BOC, CityUHK (optional) |
 
 ### Day 1 — Tuesday, 8 December 2026
 
@@ -279,40 +285,39 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | 09:45 – 10:00 | Welcome remarks |
 | 10:00 – 10:30 | **Talk 1** — Prof. Eduardo Granado Monteiro da Silva (UNICAMP, Brazil): *Magnetism, orbital physics, and crystal structures of selected transition-metal oxides investigated with neutrons and synchrotron light* |
 | 10:30 – 11:00 | Break and group photo |
-| 11:00 – 11:30 | **Talk 2** — Prof. Lunhua He (CSNS, IHEP CAS): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
+| 11:00 – 11:30 | **Talk 2** — Prof. Lunhua He (CSNS, IHEP CAS, China): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
 | 11:30 – 12:00 | AOE Kickoff (Chair: Prof. David Srolovitz) |
-| 12:00 – 14:00 | Lunch at campus |
+| 12:00 – 14:00 | Lunch at Faculty Lounge, 9F, BOC, CityUHK |
 | 14:00 – 14:30 | **Talk 3** — Prof. Lars Bannenberg (TU Delft, Netherlands): *Neutron reflectometry for energy materials: Examples from the Delft neutron reflectometer* |
-| 14:30 – 15:00 | **Talk 4** — Prof. Ping Miao (CSNS, IHEP CAS): *The high-resolution neutron diffractometer TREND at China Spallation Neutron Source* |
-| 15:00 – 15:30 | **Talk 5** — Dr. Maha Ismail (CIC energiGUNE, Spain): *Integrating Neutron and Synchrotron Characterization to Unravel Reaction Mechanisms and Accelerate Battery Materials Research* |
+| 14:30 – 15:00 | **Talk 4** — Dr. James Steele (University of Oxford, UK): *Understanding Electrochemical Structural Evolution of NaₓNiO₂ Cathodes for Sodium-ion Batteries via In/Ex situ and Operando X-Ray & Neutron Diffraction* |
+| 15:00 – 15:30 | **Talk 5** — Prof. Ping Miao (CSNS, IHEP CAS, China): *The high-resolution neutron diffractometer TREND at China Spallation Neutron Source* |
 | 15:30 – 16:00 | Break |
-| 16:00 – 16:30 | **Talk 6** — Prof. Wang Hay Kan (CSNS, IHEP CAS): *Impact of Short-Range Structure on Lithium Battery Performance* |
-| 16:30 – 17:00 | **Talk 7** — Dr. James Steele (University of Oxford, UK): *Understanding Electrochemical Structural Evolution of NaₓNiO₂ Cathodes for Sodium-ion Batteries via In/Ex situ and Operando X-Ray & Neutron Diffraction* |
-| 17:00 – 17:30 | **Talk 8** — Prof. Bing Li (Institute of Metal Research, CAS): *Neutron scattering study of barocaloric materials* |
-| 17:30 – 20:00 | Dinner (off campus, invited participants only) |
+| 16:00 – 16:30 | **Talk 6** — Dr. Maha Ismail (CIC energiGUNE, Spain): *Integrating Neutron and Synchrotron Characterization to Unravel Reaction Mechanisms and Accelerate Battery Materials Research* |
+| 16:30 – 17:00 | **Talk 7** — Prof. Wang Hay Kan (CSNS, IHEP CAS, China): *Impact of Short-Range Structure on Lithium Battery Performance* |
+| 17:00 – 20:00 | Dinner at King Lung Heen, 4/F, Hong Kong Palace Museum |
 
 ### Day 2 — Wednesday, 9 December 2026
 
 | Time | Event |
 | --- | --- |
-| 10:00 – 10:30 | **Talk 9** — Prof. Yandong Wang (USTB, China): *(title to be confirmed)* |
-| 10:30 – 11:00 | **Talk 10** — Prof. Yoji Kobayashi (KAUST, Saudi Arabia): *Relating the anionic structure in solids to mechanisms and activity in heterogeneous catalysis* |
+| 10:00 – 10:30 | **Talk 8** — Prof. Yoji Kobayashi (KAUST, Saudi Arabia): *Relating the anionic structure in solids to mechanisms and activity in heterogeneous catalysis* |
+| 10:30 – 11:00 | **Talk 9** — Prof. Xunxiang Hu (Sichuan University, China): *Yttrium Hydride as a High-Temperature Neutron Moderator: From Hydrogen Dynamics to Microreactor Applications* |
 | 11:00 – 11:15 | Break |
-| 11:15 – 11:45 | **Talk 11** — Prof. Xunxiang Hu (Sichuan University, China): *Yttrium Hydride as a High-Temperature Neutron Moderator: From Hydrogen Dynamics to Microreactor Applications* |
-| 11:45 – 12:15 | **Talk 12** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *(title to be confirmed)* |
-| 12:15 – 13:45 | Lunch at campus |
-| 13:45 – 20:30 | Lamma Island (南丫島) excursion and seafood dinner |
+| 11:15 – 11:45 | **Talk 10** — Prof. Bing Li (Institute of Metal Research, CAS, China): *Neutron scattering study of barocaloric materials* |
+| 11:45 – 12:15 | **Talk 11** — Prof. Yandong Wang (University of Science and Technology Beijing, China): *(title to be confirmed)* |
+| 12:15 – 13:45 | Lunch at Lodge Bistro, Academic Exchange Building, CityUHK |
+| 13:45 – 20:30 | Lamma Island (南丫島) excursion (easy hiking) and seafood dinner |
 
 ### Day 3 — Thursday, 10 December 2026
 
 | Time | Event |
 | --- | --- |
-| 10:00 – 10:30 | **Talk 13** — Prof. Zonghai Chen (Beijing University of Technology): *(title to be confirmed)* |
-| 10:30 – 11:00 | Talk 14 — to be confirmed |
+| 10:00 – 10:30 | **Talk 12** — Prof. Sheng Wang (CSNS, IHEP CAS, China): *(title to be confirmed)* |
+| 10:30 – 11:00 | **Talk 13** — Prof. Qi Liu (CityUHK, Hong Kong SAR): *(title to be confirmed)* |
 | 11:00 – 11:15 | Break |
-| 11:15 – 11:45 | **Talk 15** — Prof. Sheng Wang (CSNS, IHEP CAS): *(title to be confirmed)* |
-| 11:45 – 12:15 | Talk 16 — to be confirmed |
-| 12:15 – 14:00 | Lunch at campus |
+| 11:15 – 11:45 | **Talk 14** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *(title to be confirmed)* |
+| 11:45 – 12:15 | **Talk 15** — Prof. Zonghai Chen (Beijing University of Technology, China): *(title to be confirmed)* |
+| 12:15 – 14:00 | Lunch at City Chinese Restaurant, 8/F, BOC, CityUHK |
 | 14:00 – 15:30 | Lab tour |
 | 15:30 – 16:00 | Break |
 | 16:00 – 17:30 | Discussion |
@@ -329,15 +334,16 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 
 | Meal | When | Where |
 | --- | --- | --- |
-| Meal 1 | Lunch, 8 December | On campus |
-| Meal 2 | Dinner, 8 December | Off campus — invited participants only |
-| Meal 3 | Lunch, 9 December | On campus |
-| Meal 4 | Seafood dinner, 9 December | Lamma Island — invited participants only |
-| Meal 5 | Lunch, 10 December | On campus |
+| Meal 1 | Welcome dinner, 7 December | Faculty Lounge, 9F, BOC, CityUHK (optional) |
+| Meal 2 | Lunch, 8 December | Faculty Lounge, 9F, BOC, CityUHK |
+| Meal 3 | Dinner, 8 December | King Lung Heen, 4/F, Hong Kong Palace Museum — off campus, invited participants only |
+| Meal 4 | Lunch, 9 December | Lodge Bistro, Academic Exchange Building, CityUHK |
+| Meal 5 | Seafood dinner, 9 December | Lamma Island — invited participants only |
+| Meal 6 | Lunch, 10 December | City Chinese Restaurant, 8/F, BOC, CityUHK |
 
 ### Transport
 
-- **8 December, 17:30** — coach departs CityUHK, 83 Tat Chee Avenue (outside the "四不像" sculpture), for the dinner venue.
+- **8 December, 17:00** — coach departs CityUHK, 83 Tat Chee Avenue (outside the "四不像" sculpture), for the dinner at King Lung Heen, 4/F, Hong Kong Palace Museum.
 - **9 December, 13:45** — coach departs CityUHK, 83 Tat Chee Avenue (outside the "四不像" sculpture), for Tsim Sha Tsui Public Pier and onward to Lamma Island.
 
 ### Wi-Fi
