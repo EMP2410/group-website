@@ -18,5 +18,3 @@ To further promote industry–academia–research integration, the teams also vi
 This achievement demonstrates how the Lab uses synchrotron and neutron large-scale facilities as a platform to establish domestic collaboration for both education and research activities. It also highlights the effectiveness of cross-border collaboration among CityUHK, CityUHK (Dongguan), and industry partners in promoting joint research, resource sharing, talent development, and technology translation in the Greater Bay Area.
 
 ![Synchrotron and neutron characterisation of metallic glasses](image1.png)
-
-![Technical exchange with Dongguan Yihao Metal Technology](image2.png)

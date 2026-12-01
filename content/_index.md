@@ -90,7 +90,7 @@ sections:
       title: About
       subtitle: Who we are and what we work on
       text: |
-        <p class="emp-about-intro">The <strong>Hong Kong JC STEM Lab of Energy and Materials Physics</strong> is a large CityU laboratory in the Department of Physics at City University of Hong Kong, led by <strong>Prof. Yang Ren</strong> as Lab Director.</p>
+        <p class="emp-about-intro">The <strong>Hong Kong JC STEM Lab of Energy and Materials Physics</strong> is sponsored by The Hong Kong Jockey Club Charities Trust and located in the Department of Physics at City University of Hong Kong, led by <strong>Prof. Yang Ren</strong> as Lab Director.</p>
         <div class="emp-about-body">
         <p>We investigate the <strong>structure–property relationships</strong> of advanced materials using <strong>synchrotron X-ray and neutron scattering</strong> techniques. Our work spans electrochemical energy storage and catalysis, quantum materials, and the structural analysis of cultural heritage objects.</p>
         </div>
