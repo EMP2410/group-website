@@ -480,13 +480,25 @@ body.navbar-transparent #navbar-main .navbar-nav .nav-link.active {
 }
 
 /* Two-axis scrim: a vertical wash for the overall mood plus a left-weighted
-   one so the headline stays legible over any frame. */
+   one so the headline stays legible over any frame.
+
+   The wash is deliberately light. Every alpha here is 0.75x of the original
+   (0.72/0.28/0 -> 0.54/0.21/0 and 0.5/0.2/0.8 -> 0.375/0.15/0.6) so the
+   footage keeps its own colour instead of being washed to navy. The gradient
+   geometry is unchanged: same two axes, same stop positions, so the shape of
+   the shade still reads exactly as before - only lighter.
+
+   With a lighter wash the white headline sits over brighter footage, so the
+   title/subtitle carry a tight, glyph-hugging shadow (see below) to hold the
+   contrast floor that the heavier scrim used to provide. The shadow is a
+   small halo that follows the letterforms, so it keeps the text readable
+   without putting a visible panel or band back over the footage. */
 .emp-hero__scrim {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to right, rgba(8, 20, 36, 0.72) 0%, rgba(8, 20, 36, 0.28) 52%, rgba(8, 20, 36, 0) 78%),
-    linear-gradient(to bottom, rgba(8, 20, 36, 0.5) 0%, rgba(8, 20, 36, 0.2) 38%, rgba(8, 20, 36, 0.8) 100%);
+    linear-gradient(to right, rgba(8, 20, 36, 0.54) 0%, rgba(8, 20, 36, 0.21) 52%, rgba(8, 20, 36, 0) 78%),
+    linear-gradient(to bottom, rgba(8, 20, 36, 0.375) 0%, rgba(8, 20, 36, 0.15) 38%, rgba(8, 20, 36, 0.6) 100%);
 }
 
 /* Centred without CSS `min()` — Dart Sass parses `min()` as its own function
@@ -533,7 +545,7 @@ body.navbar-transparent #navbar-main .navbar-nav .nav-link.active {
   /* Must be explicit: the theme sets `h1..h6 { color: #313131 }`, which beats
      the white inherited from .emp-hero__body. */
   color: #fff;
-  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65), 0 2px 10px rgba(0, 0, 0, 0.5), 0 4px 22px rgba(0, 0, 0, 0.45);
   transition-delay: 0.25s;
 }
 
@@ -544,7 +556,7 @@ body.navbar-transparent #navbar-main .navbar-nav .nav-link.active {
   font-weight: 300;
   line-height: 1.55;
   color: rgba(255, 255, 255, 0.92);
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7), 0 2px 10px rgba(0, 0, 0, 0.55), 0 2px 12px rgba(0, 0, 0, 0.45);
   transition-delay: 0.45s;
 }
 
