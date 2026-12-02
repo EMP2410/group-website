@@ -38,13 +38,18 @@ sections:
           subtitle: Follow our students from the City University of Hong Kong campus to the Hong Kong JC STEM Lab of Energy and Materials Physics.
           duration_ms: 15000
           video:
-            filename: part1.mp4
+            # 720p / no-audio / faststart derivative of part1.mp4. The hero
+            # autoplays muted, and the 1080p master (18.5 MB, ~10.5 Mbps)
+            # could not be streamed reliably from GitHub Pages - playback
+            # stalled once the buffer ran dry. This derivative is 1.4 MB.
+            filename: part1-720.mp4
             poster: part1.jpg
         - title: Inside the Lab
           subtitle: A walkthrough of our instruments, equipment and the people who keep the experiments running.
           duration_ms: 16000
           video:
-            filename: part2.mp4
+            # Same derivative treatment as part1 above: 2.1 MB, no audio.
+            filename: part2-720.mp4
             poster: part2.jpg
         - title: Celebrating the Opening
           subtitle: The Hong Kong JC STEM Lab of Energy and Materials Physics officially opens its doors.
