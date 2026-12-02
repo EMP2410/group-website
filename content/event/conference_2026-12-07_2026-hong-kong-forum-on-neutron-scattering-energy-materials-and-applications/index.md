@@ -336,9 +336,9 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | --- | --- | --- |
 | Meal 1 | Welcome dinner, 7 December | Faculty Lounge, 9F, BOC, CityUHK (optional) |
 | Meal 2 | Lunch, 8 December | Faculty Lounge, 9F, BOC, CityUHK |
-| Meal 3 | Dinner, 8 December | King Lung Heen, 4/F, Hong Kong Palace Museum — off campus, invited participants only |
+| Meal 3 | Dinner, 8 December | King Lung Heen, 4/F, Hong Kong Palace Museum — off campus |
 | Meal 4 | Lunch, 9 December | Lodge Bistro, Academic Exchange Building, CityUHK |
-| Meal 5 | Seafood dinner, 9 December | Lamma Island — invited participants only |
+| Meal 5 | Seafood dinner, 9 December | Lamma Island |
 | Meal 6 | Lunch, 10 December | City Chinese Restaurant, 8/F, BOC, CityUHK |
 
 **Lunches, dinners and tours are open to speakers and invited guests only.**
