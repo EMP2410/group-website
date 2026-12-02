@@ -341,10 +341,7 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | Meal 5 | Seafood dinner, 9 December | Lamma Island — invited participants only |
 | Meal 6 | Lunch, 10 December | City Chinese Restaurant, 8/F, BOC, CityUHK |
 
-### Transport
-
-- **8 December, 17:00** — coach departs CityUHK, 83 Tat Chee Avenue (outside the "四不像" sculpture), for the dinner at King Lung Heen, 4/F, Hong Kong Palace Museum.
-- **9 December, 13:45** — coach departs CityUHK, 83 Tat Chee Avenue (outside the "四不像" sculpture), for Tsim Sha Tsui Public Pier and onward to Lamma Island.
+**Lunches, dinners and tours are open to speakers and invited guests only.**
 
 ### Wi-Fi
 
