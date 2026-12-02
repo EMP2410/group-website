@@ -38,10 +38,12 @@ sections:
           subtitle: Follow our students from the City University of Hong Kong campus to the Hong Kong JC STEM Lab of Energy and Materials Physics.
           duration_ms: 15000
           video:
-            # 720p / no-audio / faststart derivative of part1.mp4. The hero
-            # autoplays muted, and the 1080p master (18.5 MB, ~10.5 Mbps)
-            # could not be streamed reliably from GitHub Pages - playback
-            # stalled once the buffer ran dry. This derivative is 1.4 MB.
+            # 720p / no-audio / faststart derivative of the original 1080p
+            # part1.mp4 master (18.5 MB, ~10.5 Mbps). The hero autoplays
+            # muted, and the master could not be streamed reliably from
+            # GitHub Pages - playback stalled once the buffer ran dry. This
+            # derivative is 1.4 MB. The master itself is no longer in the
+            # repo (kept offline only), so this file is what the hero plays.
             filename: part1-720.mp4
             poster: part1.jpg
         - title: Inside the Lab
@@ -94,6 +96,9 @@ sections:
     content:
       title: About
       subtitle: Who we are and what we work on
+      # The click-to-play film below uses part2-film-720.mp4 (2.3 MB, 720p,
+      # original audio track kept); the 19 MB 1080p master is no longer in
+      # the repo.
       text: |
         <p class="emp-about-intro">The <strong>Hong Kong JC STEM Lab of Energy and Materials Physics</strong> is sponsored by The Hong Kong Jockey Club Charities Trust and located in the Department of Physics at City University of Hong Kong, led by <strong>Prof. Yang Ren</strong> as Lab Director.</p>
         <div class="emp-about-body">
