@@ -152,7 +152,7 @@ sections:
   # the image's own aspect ratio in custom.scss (.section-banner-coders) rather
   # than by `spacing: padding` here: a fixed 200px top/bottom padding pins the
   # box to a constant 400px tall, and background-size:cover then crops the
-  # 2.864:1 image - 34% of its width on a phone, 40% of its height at 4K.
+  # 2.688:1 image - 36% of its width on a phone, most of its height at 4K.
   # Do not re-add `spacing: padding` to this block.
   - block: markdown
     content:
@@ -163,7 +163,7 @@ sections:
       columns: '1'
       background:
         image:
-          filename: coders.png
+          filename: JC.png
           filters:
             brightness: 1
           parallax: false
@@ -175,7 +175,7 @@ sections:
   # --------------------------------------------------------- publications ----
   - block: collection
     content:
-      title: Latest Publications
+      title: Publications
       text: ""
       count: 5
       # Featured publications carry `weight: -1` in their front matter. Hugo sorts

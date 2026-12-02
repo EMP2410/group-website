@@ -365,7 +365,7 @@ body.navbar-transparent #navbar-main .navbar-nav .nav-link.active {
   }
 }
 
-/* Section 3 (coders.png banner) is a markdown block with no body content.
+/* Section 3 (JC.png banner) is a markdown block with no body content.
    Without this rule the empty row renders ~36+36 px of padding as a white
    strip on top of the bg-image. Hide the empty markdown container/row/col
    so the section is a pure bg-image banner with only the design padding. */
@@ -376,25 +376,26 @@ body.navbar-transparent #navbar-main .navbar-nav .nav-link.active {
 }
 
 /* Size the section box to the image instead of padding it to a fixed height.
-   coders.png is 3403x1188 (2.864:1) and is NOT a full-bleed photo: it carries
-   real content in both halves (dark/text region x 7.1%-41.7%, photo region
-   x 50%-100%) wrapped in ~150px of pure white top and bottom. The markdown
+   JC.png is 2382x886 (2.688:1) and is NOT a full-bleed photo: it carries real
+   content across the frame (CityU logo and vertical Chinese text on the left,
+   the coloured lab skyline drawing in the middle, the Jockey Club block on the
+   right) wrapped in ~160px of pure white top and ~115px bottom. The markdown
    block's `spacing: padding: ['200px','0',...]` renders as an inline
    `padding:200px 0`, pinning the box to a constant 400px tall, so
    background-size:cover then crops by whatever the ratio mismatch is:
-     390px  wide -> scale 0.337, shows only 34% of the width (near-blank)
-     1920px wide -> 135px cut off top and bottom, right at the content edge
-     3840px wide -> 470px cut off top and bottom = 40% of the image height
+     390px  wide -> scale 0.452, shows only 36% of the width (near-blank)
+     1920px wide -> cut off top and bottom, right at the content edge
+     3840px wide -> cut off most of the top and bottom of the image
    Giving the box the image's own ratio makes cover fit exactly, so nothing is
-   cropped at any width. Heights become 136px @390, 503px @1440, 670px @1920.
+   cropped at any width. Heights become 145px @390, 536px @1440, 714px @1920.
    This selector beats the theme's `.home-section { padding: 110px 0 }`, and the
    block no longer sets `spacing: padding`, so no inline style competes. */
 .home-section.section-banner-coders {
   padding: 0;
-  aspect-ratio: 3403 / 1188;
+  aspect-ratio: 2382 / 886;
 }
 
-/* A 2.864:1 band at full 4K bleed would be 1341px tall - 62% of a 2160px
+/* A 2.688:1 band at full 4K bleed would be 1428px tall - 66% of a 2160px
    viewport. Cap the bleed instead. Both the image's own margins and the
    section background are pure white, so the area outside the cap is
    invisible and the band still reads as full width. */
