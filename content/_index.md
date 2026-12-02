@@ -99,7 +99,7 @@ sections:
         <div class="emp-about-body">
         <p>We investigate the <strong>structure–property relationships</strong> of advanced materials using <strong>synchrotron X-ray and neutron scattering</strong> techniques. Our work spans electrochemical energy storage and catalysis, quantum materials, and the structural analysis of cultural heritage objects.</p>
         </div>
-        {{< empfilm video="part2.mp4" poster="part2.jpg" caption="Inside the Lab — a walkthrough of our instruments, equipment and the people who keep the experiments running." >}}
+        {{< empfilm video="part2-film-720.mp4" poster="part2.jpg" caption="Inside the Lab — a walkthrough of our instruments, equipment and the people who keep the experiments running." >}}
     design:
       columns: '1'
       css_class: section-narrow emp-section
