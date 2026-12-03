@@ -260,6 +260,8 @@ Additionally, the forum will provide opportunities for students and early-career
 
 <div class="speaker-card" data-initial="Q">
 
+![Prof. Qi Liu](speaker_liu_qi.jpg)
+
 [**Prof. Qi Liu**](https://www.jclabemp.hk/author/qiliu/) — *City University of Hong Kong, Hong Kong SAR*
 
 </div>
