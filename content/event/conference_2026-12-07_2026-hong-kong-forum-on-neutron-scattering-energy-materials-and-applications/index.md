@@ -252,12 +252,6 @@ Additionally, the forum will provide opportunities for students and early-career
 
 </div>
 
-<div class="speaker-card" data-initial="Z">
-
-**Prof. Zonghai Chen** — *Beijing University of Technology*
-
-</div>
-
 <div class="speaker-card" data-initial="Q">
 
 ![Prof. Qi Liu](speaker_liu_qi.jpg)
@@ -318,8 +312,8 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | 10:30 – 11:00 | **Talk 13** — Prof. Qi Liu (CityUHK, Hong Kong SAR): *(title to be confirmed)* |
 | 11:00 – 11:15 | Break |
 | 11:15 – 11:45 | **Talk 14** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *(title to be confirmed)* |
-| 11:45 – 12:15 | **Talk 15** — Prof. Zonghai Chen (Beijing University of Technology, China): *(title to be confirmed)* |
-| 12:15 – 14:00 | Lunch at City Chinese Restaurant, 8/F, BOC, CityUHK |
+| 11:45 – 12:00 | Close remarks |
+| 12:00 – 14:00 | Lunch at City Chinese Restaurant, 8/F, BOC, CityUHK |
 | 14:00 – 15:30 | Lab tour |
 | 15:30 – 16:00 | Break |
 | 16:00 – 17:30 | Discussion |
