@@ -300,7 +300,7 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | 10:30 – 11:00 | **Talk 9** — Prof. Xunxiang Hu (Sichuan University, China): *Yttrium Hydride as a High-Temperature Neutron Moderator: From Hydrogen Dynamics to Microreactor Applications* |
 | 11:00 – 11:15 | Break |
 | 11:15 – 11:45 | **Talk 10** — Prof. Bing Li (Institute of Metal Research, CAS, China): *Neutron scattering study of barocaloric materials* |
-| 11:45 – 12:15 | **Talk 11** — Prof. Yandong Wang (University of Science and Technology Beijing, China): *(title to be confirmed)* |
+| 11:45 – 12:15 | **Talk 11** — Prof. Yandong Wang (University of Science and Technology Beijing, China): *Metallic Materials for Nuclear Energy: New Insights via Synchrotron X-ray and Neutron Diffraction* |
 | 12:15 – 13:45 | Lunch at Lodge Bistro, Academic Exchange Building, CityUHK |
 | 13:45 – 20:30 | Lamma Island (南丫島) excursion (easy hiking) and seafood dinner |
 

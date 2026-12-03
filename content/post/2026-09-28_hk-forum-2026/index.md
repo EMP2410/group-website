@@ -44,8 +44,7 @@ The confirmed invited-speaker lineup for the 2026 Forum:
 11. [**Prof. Xunxiang Hu**](https://physics.scu.edu.cn/info/1029/3608.htm) — Sichuan University, China
 12. [**Prof. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
 13. [**Prof. Xinhui Lu**](https://wp.phy.cuhk.edu.hk/teaching-staff/lu-xinhui/) — The Chinese University of Hong Kong, Hong Kong SAR
-14. Prof. Zonghai Chen — Beijing University of Technology
-15. [**Prof. Qi Liu**](https://www.jclabemp.hk/author/qiliu/) — City University of Hong Kong, Hong Kong SAR
+14. [**Prof. Qi Liu**](https://www.jclabemp.hk/author/qiliu/) — City University of Hong Kong, Hong Kong SAR
 
 The scientific programme and the registration details are listed on the forum page.
 
