@@ -313,7 +313,7 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | 10:00 – 10:30 | **Talk 12** — Prof. Sheng Wang (CSNS, IHEP CAS, China): *(title to be confirmed)* |
 | 10:30 – 11:00 | **Talk 13** — Prof. Qi Liu (CityUHK, Hong Kong SAR): *(title to be confirmed)* |
 | 11:00 – 11:15 | Break |
-| 11:15 – 11:45 | **Talk 14** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *(title to be confirmed)* |
+| 11:15 – 11:45 | **Talk 14** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *Linking Multiscale Morphology to Device Loss Mechanisms in Organic Photovoltaics* |
 | 11:45 – 12:00 | Close remarks |
 | 12:00 – 14:00 | Lunch at City Chinese Restaurant, 8/F, BOC, CityUHK |
 | 14:00 – 15:30 | Lab tour |
