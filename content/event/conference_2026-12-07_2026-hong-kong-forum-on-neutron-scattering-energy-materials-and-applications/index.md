@@ -116,7 +116,7 @@ image:
 
 The Hong Kong Forum on Neutron Scattering is a conference series that focuses on specific aspects of neutron scattering science and their applications. The **2026 Forum** will feature **energy materials and applications**, particularly in relation to scientific research, instrument development and industrial applications.
 
-Sponsored by the **Center for Neutron Scattering at City University of Hong Kong (CityUHK)**, the forum will bring together researchers from academia and industry, along with specialists from major international neutron scattering facilities, to discuss the latest developments in neutron scattering (including synchrotron) and its applications to energy materials such as batteries, fuel cells, hydrogen storage, energy conversion materials and nuclear energy. Participants will share recent findings and exchange views on current challenges in the field.
+Organized by the **Centre for Neutron Scattering at City University of Hong Kong (CityUHK)**, the forum will bring together researchers from academia and industry, along with specialists from major international neutron scattering facilities, to discuss the latest developments in neutron scattering (including synchrotron) and its applications to energy materials such as batteries, fuel cells, hydrogen storage, energy conversion materials and nuclear energy. Participants will share recent findings and exchange views on current challenges in the field.
 
 Additionally, the forum will provide opportunities for students and early-career scientists in Hong Kong and the surrounding area to learn the fundamentals and applications of neutron scattering.
 
@@ -124,6 +124,8 @@ Additionally, the forum will provide opportunities for students and early-career
 
 - **Dates:** 7–11 December 2026 (check-in and welcome dinner on 7 December; scientific sessions 8–10 December; optional CSNS tour by request on 11 December)
 - **Hosts:** Prof. Yang Ren, City University of Hong Kong and Prof. Wen Yin, CSNS
+- **Organizer:** Centre for Neutron Scattering (CNS), City University of Hong Kong
+- **Sponsor:** University Grants Committee (UGC) and Research Grants Council (RGC), Hong Kong SAR
 - **Venue:** Eminence Galaxy, Room 11-231, LAU, City University of Hong Kong
 - **Format:** In-person conference
 - **Language:** English
@@ -352,15 +354,27 @@ Please scan the QR code below to complete the participants information form. **R
 
 If you cannot scan the code, please fill in the form via the link: [2026 HK Forum on Neutron Scattering – Participants Information](https://forms.cloud.microsoft.com/Pages/ResponsePage.aspx?id=g84JIeR9cUSR_yBT-Qof2f1gHscHcgNMo0n294rAUQ5UM0dERjFEU0E0UkJJWUFGN0FGTlpGNEEyWC4u)
 
-## Host and Sponsors
+## Organizer and Sponsors
 
 
 
-**Host:** Prof. Yang Ren, City University of Hong Kong and Prof. Wen Yin, CSNS.
+**Hosts:** Prof. Yang Ren, City University of Hong Kong and Prof. Wen Yin, CSNS.
 
 
 
-**Sponsored by the [Center for Neutron Scattering at CityUHK](https://www.cityu.edu.hk/cns).**
+**Organized by** the [Centre for Neutron Scattering at CityUHK](https://www.cityu.edu.hk/cns).
+
+
+
+**Sponsored by** the University Grants Committee (UGC) and the Research Grants Council (RGC) of the Hong Kong Special Administrative Region, China.
+
+
+
+## Acknowledgement
+
+
+
+The organisation of this forum was supported by the University Grants Committee (UGC) of the Hong Kong Special Administrative Region, China and the Research Grants Council (RGC) of the Hong Kong Special Administrative Region, China.
 
 
 
@@ -368,7 +382,7 @@ If you cannot scan the code, please fill in the form via the link: [2026 HK Foru
 
 
 
-**Center for Neutron Scattering**
+**Centre for Neutron Scattering**
 
 City University of Hong Kong
 
