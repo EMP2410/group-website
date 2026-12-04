@@ -279,12 +279,11 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 
 | Time | Event |
 | --- | --- |
-| 09:30 – 09:45 | Opening remarks |
-| 09:45 – 10:00 | Welcome remarks |
-| 10:00 – 10:30 | **Talk 1** — Prof. Eduardo Granado Monteiro da Silva (UNICAMP, Brazil): *Magnetism, orbital physics, and crystal structures of selected transition-metal oxides investigated with neutrons and synchrotron light* |
-| 10:30 – 11:00 | Break and group photo |
-| 11:00 – 11:30 | **Talk 2** — Prof. Lunhua He (CSNS, IHEP CAS, China): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
-| 11:30 – 12:00 | AOE Kickoff (Chair: Prof. David Srolovitz) |
+| 10:00 – 10:15 | Opening remarks |
+| 10:15 – 10:30 | Welcome remarks |
+| 10:30 – 11:00 | **Talk 1** — Prof. Eduardo Granado Monteiro da Silva (UNICAMP, Brazil): *Magnetism, orbital physics, and crystal structures of selected transition-metal oxides investigated with neutrons and synchrotron light* |
+| 11:00 – 11:30 | Break and group photo |
+| 11:30 – 12:00 | **Talk 2** — Prof. Lunhua He (CSNS, IHEP CAS, China): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
 | 12:00 – 14:00 | Lunch at Faculty Lounge, 9F, BOC, CityUHK |
 | 14:00 – 14:30 | **Talk 3** — Prof. Lars Bannenberg (TU Delft, Netherlands): *Neutron reflectometry for energy materials: Examples from the Delft neutron reflectometer* |
 | 14:30 – 15:00 | **Talk 4** — Dr. James Steele (University of Oxford, UK): *Understanding Electrochemical Structural Evolution of NaₓNiO₂ Cathodes for Sodium-ion Batteries via In/Ex situ and Operando X-Ray & Neutron Diffraction* |
