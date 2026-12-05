@@ -361,7 +361,7 @@ If you cannot scan the code, please fill in the form via the link: [2026 HK Foru
 
 
 
-**Chair:** Prof. Hesheng Chen and Prof. Xunli Wang.
+**Chair:** Prof. Xunli Wang, Prof. Sheng Wang.
 
 
 
@@ -397,15 +397,23 @@ The organisation of this forum was supported by the University Grants Committee 
 
 
 
-**Centre for Neutron Scattering**
+[**George LEUNG**](https://www.jclabemp.hk/author/leungchihon/)
 
-City University of Hong Kong
+Mobile: +852 9449 4292
 
-Tat Chee Avenue, Kowloon, Hong Kong
+Email: [chleung485-c@my.cityu.edu.hk](mailto:chleung485-c@my.cityu.edu.hk)
 
-Email: [chleung485-c@my.cityu.edu.hk](mailto:chleung485-c@my.cityu.edu.hk)（[George](https://www.jclabemp.hk/author/leungchihon/)）
 
-Email: [wwang345@cityu.edu.hk](mailto:wwang345@cityu.edu.hk)（[Wei](https://www.jclabemp.hk/author/wangwei/)）
+
+[**Prof. Han LIU**](https://www.jclabemp.hk/author/liuhan/)
+
+Mobile: +852 68756557
+
+Email: [hliu238@cityu.edu.hk](mailto:hliu238@cityu.edu.hk)
+
+
+
+Please contact George and Prof. LIU for any questions about the programme, registration, accommodation, or logistics.
 
 
 
