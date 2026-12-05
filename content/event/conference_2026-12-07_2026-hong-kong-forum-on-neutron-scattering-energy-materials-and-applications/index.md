@@ -353,6 +353,22 @@ Please scan the QR code below to complete the participants information form. **R
 
 If you cannot scan the code, please fill in the form via the link: [2026 HK Forum on Neutron Scattering – Participants Information](https://forms.cloud.microsoft.com/Pages/ResponsePage.aspx?id=g84JIeR9cUSR_yBT-Qof2f1gHscHcgNMo0n294rAUQ5UM0dERjFEU0E0UkJJWUFGN0FGTlpGNEEyWC4u)
 
+## Committee
+
+
+
+**Committee:** Prof. Hesheng Chen, Prof. Xunli Wang, Prof. Sheng Wang, Prof. Yang Ren and Prof. Wen Yin.
+
+
+
+**Chair:** Prof. Hesheng Chen and Prof. Xunli Wang.
+
+
+
+**Local Chair:** Prof. Yang Ren and Prof. Wen Yin.
+
+
+
 ## Organizer and Sponsors
 
 
