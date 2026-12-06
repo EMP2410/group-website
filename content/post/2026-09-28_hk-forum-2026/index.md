@@ -37,7 +37,7 @@ The confirmed invited-speaker lineup for the 2026 Forum:
 
 1. [**Prof. Eduardo Granado Monteiro da Silva**](https://sites.ifi.unicamp.br/egranado/en/) — University of Campinas (UNICAMP), Brazil
 2. [**Prof. Yoji Kobayashi**](https://www.kaust.edu.sa/en/study/faculty/yoji-kobayashi) — KAUST, Saudi Arabia
-3. [**Dr. Lars Bannenberg**](https://www.tudelft.nl/en/staff/l.j.bannenberg/) — Delft University of Technology, Netherlands
+3. [**Prof. Lars Bannenberg**](https://www.tudelft.nl/en/staff/l.j.bannenberg/) — Delft University of Technology, Netherlands
 4. [**Dr. James Steele**](https://www.materials.ox.ac.uk/people/james-steele) — University of Oxford, United Kingdom
 5. [**Dr. Maha Ismail**](https://cicenergigune.com/en/maha-ismail) — CIC energiGUNE, Spain
 6. [**Prof. Yandong Wang**](https://faculty.ustb.edu.cn/YandongWang/zh_CN/jsxx/91939/jsxx/jsxx.htm) — University of Science and Technology Beijing, China
@@ -45,7 +45,7 @@ The confirmed invited-speaker lineup for the 2026 Forum:
 8. [**Prof. Lunhua He**](https://people.ucas.ac.cn/~0004064) — China Spallation Neutron Source (CSNS), Institute of Physics, CAS, China
 9. [**Prof. Ping Miao**](https://people.ucas.ac.cn/~pingmiao) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
 10. [**Prof. Xunxiang Hu**](https://physics.scu.edu.cn/info/1029/3608.htm) — Sichuan University, China
-11. [**Dr. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
+11. [**Prof. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
 12. [**Prof. Xinhui Lu**](https://wp.phy.cuhk.edu.hk/teaching-staff/lu-xinhui/) — The Chinese University of Hong Kong, Hong Kong SAR
 13. [**Prof. Qi Liu**](https://www.jclabemp.hk/author/qiliu/) — City University of Hong Kong, Hong Kong SAR
 14. **Dr. Jiasen Guo** — City University of Hong Kong, Hong Kong SAR

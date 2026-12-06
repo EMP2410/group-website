@@ -168,9 +168,9 @@ Additionally, the forum will provide opportunities for students and early-career
 
 <div class="speaker-card" data-initial="L">
 
-![Dr. Lars Bannenberg](speaker_bannenberg_lars.jpg)
+![Prof. Lars Bannenberg](speaker_bannenberg_lars.jpg)
 
-[**Dr. Lars Bannenberg**](https://www.tudelft.nl/en/staff/l.j.bannenberg/) — *Delft University of Technology, Netherlands*
+[**Prof. Lars Bannenberg**](https://www.tudelft.nl/en/staff/l.j.bannenberg/) — *Delft University of Technology, Netherlands*
 
 </div>
 
@@ -232,9 +232,9 @@ Additionally, the forum will provide opportunities for students and early-career
 
 <div class="speaker-card" data-initial="H">
 
-![Dr. Wang Hay Kan](speaker_jian_hongxi.jpg)
+![Prof. Wang Hay Kan](speaker_jian_hongxi.jpg)
 
-[**Dr. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — *China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China*
+[**Prof. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — *China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China*
 
 </div>
 
@@ -287,12 +287,12 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | 11:00 – 11:30 | **Talk 1** — Prof. Eduardo Granado Monteiro da Silva (UNICAMP, Brazil): *Magnetism, orbital physics, and crystal structures of selected transition-metal oxides investigated with neutrons and synchrotron light* |
 | 11:30 – 12:00 | **Talk 2** — Prof. Lunhua He (CSNS, IPHY CAS, China): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
 | 12:00 – 14:00 | Lunch at Faculty Lounge, 9F, BOC, CityUHK |
-| 14:00 – 14:30 | **Talk 3** — Dr. Lars Bannenberg (TU Delft, Netherlands): *Neutron reflectometry for energy materials: Examples from the Delft neutron reflectometer* |
+| 14:00 – 14:30 | **Talk 3** — Prof. Lars Bannenberg (TU Delft, Netherlands): *Neutron reflectometry for energy materials: Examples from the Delft neutron reflectometer* |
 | 14:30 – 15:00 | **Talk 4** — Dr. James Steele (University of Oxford, UK): *Understanding Electrochemical Structural Evolution of NaₓNiO₂ Cathodes for Sodium-ion Batteries via In/Ex situ and Operando X-Ray & Neutron Diffraction* |
 | 15:00 – 15:30 | **Talk 5** — Prof. Ping Miao (CSNS, IHEP CAS, China): *The high-resolution neutron diffractometer TREND at China Spallation Neutron Source* |
 | 15:30 – 16:00 | Break |
 | 16:00 – 16:30 | **Talk 6** — Dr. Maha Ismail (CIC energiGUNE, Spain): *Integrating Neutron and Synchrotron Characterization to Unravel Reaction Mechanisms and Accelerate Battery Materials Research* |
-| 16:30 – 17:00 | **Talk 7** — Dr. Wang Hay Kan (CSNS, IHEP CAS, China): *Impact of Short-Range Structure on Lithium Battery Performance* |
+| 16:30 – 17:00 | **Talk 7** — Prof. Wang Hay Kan (CSNS, IHEP CAS, China): *Impact of Short-Range Structure on Lithium Battery Performance* |
 | 17:00 – 20:00 | Dinner at King Lung Heen, 4/F, Hong Kong Palace Museum |
 
 ### Day 2 — Wednesday, 9 December 2026
