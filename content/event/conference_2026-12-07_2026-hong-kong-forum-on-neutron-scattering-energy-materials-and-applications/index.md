@@ -168,9 +168,9 @@ Additionally, the forum will provide opportunities for students and early-career
 
 <div class="speaker-card" data-initial="L">
 
-![Prof. Lars Bannenberg](speaker_bannenberg_lars.jpg)
+![Dr. Lars Bannenberg](speaker_bannenberg_lars.jpg)
 
-[**Prof. Lars Bannenberg**](https://www.tudelft.nl/en/staff/l.j.bannenberg/) — *Delft University of Technology, Netherlands*
+[**Dr. Lars Bannenberg**](https://www.tudelft.nl/en/staff/l.j.bannenberg/) — *Delft University of Technology, Netherlands*
 
 </div>
 
@@ -187,14 +187,6 @@ Additionally, the forum will provide opportunities for students and early-career
 ![Dr. Maha Ismail](speaker_ismail_maha.jpg)
 
 [**Dr. Maha Ismail**](https://cicenergigune.com/en/maha-ismail) — *CIC energiGUNE, Spain*
-
-</div>
-
-<div class="speaker-card" data-initial="S">
-
-![Prof. Sheng Wang](speaker_wang_sheng.jpg)
-
-[**Prof. Sheng Wang**](https://ihepwho.ihep.ac.cn/index/info/157) — *China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China*
 
 </div>
 
@@ -240,9 +232,9 @@ Additionally, the forum will provide opportunities for students and early-career
 
 <div class="speaker-card" data-initial="H">
 
-![Prof. Wang Hay Kan](speaker_jian_hongxi.jpg)
+![Dr. Wang Hay Kan](speaker_jian_hongxi.jpg)
 
-[**Prof. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — *China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China*
+[**Dr. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — *China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China*
 
 </div>
 
@@ -262,11 +254,21 @@ Additionally, the forum will provide opportunities for students and early-career
 
 </div>
 
+<div class="speaker-card" data-initial="Y">
+
+![Prof. Yang Ren](speaker_ren_yang.jpg)
+
+[**Prof. Yang Ren**](https://www.jclabemp.hk/author/yangren/) — *City University of Hong Kong, Hong Kong SAR*
+
+</div>
+
 </div>
 
 ## Program
 
 Each talk lasts 30 minutes. Titles that have not been released yet are marked *(title to be confirmed)*.
+
+*Lunch, dinner, excursion and tour activities are open to speakers and invited guests only.*
 
 ### Day 0 — Monday, 7 December 2026 (Arrival)
 
@@ -281,16 +283,16 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | --- | --- |
 | 10:00 – 10:15 | Opening remarks |
 | 10:15 – 10:30 | Welcome remarks |
-| 10:30 – 11:00 | **Talk 1** — Prof. Eduardo Granado Monteiro da Silva (UNICAMP, Brazil): *Magnetism, orbital physics, and crystal structures of selected transition-metal oxides investigated with neutrons and synchrotron light* |
-| 11:00 – 11:30 | Break and group photo |
+| 10:30 – 11:00 | Break and group photo |
+| 11:00 – 11:30 | **Talk 1** — Prof. Eduardo Granado Monteiro da Silva (UNICAMP, Brazil): *Magnetism, orbital physics, and crystal structures of selected transition-metal oxides investigated with neutrons and synchrotron light* |
 | 11:30 – 12:00 | **Talk 2** — Prof. Lunhua He (CSNS, IPHY CAS, China): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
 | 12:00 – 14:00 | Lunch at Faculty Lounge, 9F, BOC, CityUHK |
-| 14:00 – 14:30 | **Talk 3** — Prof. Lars Bannenberg (TU Delft, Netherlands): *Neutron reflectometry for energy materials: Examples from the Delft neutron reflectometer* |
+| 14:00 – 14:30 | **Talk 3** — Dr. Lars Bannenberg (TU Delft, Netherlands): *Neutron reflectometry for energy materials: Examples from the Delft neutron reflectometer* |
 | 14:30 – 15:00 | **Talk 4** — Dr. James Steele (University of Oxford, UK): *Understanding Electrochemical Structural Evolution of NaₓNiO₂ Cathodes for Sodium-ion Batteries via In/Ex situ and Operando X-Ray & Neutron Diffraction* |
 | 15:00 – 15:30 | **Talk 5** — Prof. Ping Miao (CSNS, IHEP CAS, China): *The high-resolution neutron diffractometer TREND at China Spallation Neutron Source* |
 | 15:30 – 16:00 | Break |
 | 16:00 – 16:30 | **Talk 6** — Dr. Maha Ismail (CIC energiGUNE, Spain): *Integrating Neutron and Synchrotron Characterization to Unravel Reaction Mechanisms and Accelerate Battery Materials Research* |
-| 16:30 – 17:00 | **Talk 7** — Prof. Wang Hay Kan (CSNS, IHEP CAS, China): *Impact of Short-Range Structure on Lithium Battery Performance* |
+| 16:30 – 17:00 | **Talk 7** — Dr. Wang Hay Kan (CSNS, IHEP CAS, China): *Impact of Short-Range Structure on Lithium Battery Performance* |
 | 17:00 – 20:00 | Dinner at King Lung Heen, 4/F, Hong Kong Palace Museum |
 
 ### Day 2 — Wednesday, 9 December 2026
@@ -309,12 +311,12 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 
 | Time | Event |
 | --- | --- |
-| 10:00 – 10:30 | **Talk 12** — Prof. Sheng Wang (CSNS, IHEP CAS, China): *(title to be confirmed)* |
-| 10:30 – 11:00 | **Talk 13** — Prof. Yandong Wang (University of Science and Technology Beijing, China): *Metallic Materials for Nuclear Energy: New Insights via Synchrotron X-ray and Neutron Diffraction* |
+| 10:00 – 10:30 | **Talk 12** — Prof. Yandong Wang (University of Science and Technology Beijing, China): *Metallic Materials for Nuclear Energy: New Insights via Synchrotron X-ray and Neutron Diffraction* |
+| 10:30 – 11:00 | **Talk 13** — Dr. Jiasen Guo (CityUHK, Hong Kong SAR): *Neutron scattering study of coupled spin, lattice and charge in multiferroic CuCrP₂S₆* |
 | 11:00 – 11:15 | Break |
 | 11:15 – 11:45 | **Talk 14** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *Linking Multiscale Morphology to Device Loss Mechanisms in Organic Photovoltaics* |
-| 11:45 – 12:00 | Close remarks |
-| 12:00 – 14:00 | Lunch at City Chinese Restaurant, 8/F, BOC, CityUHK |
+| 11:45 – 12:15 | **Talk 15** — Prof. Yang Ren (CityUHK, Hong Kong SAR): *(title to be confirmed)* |
+| 12:15 – 14:00 | Lunch at City Chinese Restaurant, 8/F, BOC, CityUHK |
 | 14:00 – 15:30 | Lab tour |
 | 15:30 – 16:00 | Break |
 | 16:00 – 17:30 | Discussion |
@@ -338,7 +340,7 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | Meal 5 | Seafood dinner, 9 December | Lamma Island |
 | Meal 6 | Lunch, 10 December | City Chinese Restaurant, 8/F, BOC, CityUHK |
 
-**Lunches, dinners and tours are open to speakers and invited guests only.**
+**Lunches, dinners, excursions and tours are open to speakers and invited guests only.**
 
 ### Wi-Fi
 
