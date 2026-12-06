@@ -43,7 +43,7 @@ The confirmed invited-speaker lineup for the 2026 Forum:
 6. [**Prof. Sheng Wang**](https://ihepwho.ihep.ac.cn/index/info/157) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
 7. [**Prof. Yandong Wang**](https://faculty.ustb.edu.cn/YandongWang/zh_CN/jsxx/91939/jsxx/jsxx.htm) — University of Science and Technology Beijing, China
 8. [**Prof. Bing Li**](http://www.imr.cas.cn/sourcedb/zw/rck/yjy_imr/202512/t20251228_8068501.html) — Institute of Metal Research, CAS, China
-9. [**Prof. Lunhua He**](https://people.ucas.ac.cn/~0004064) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
+9. [**Prof. Lunhua He**](https://people.ucas.ac.cn/~0004064) — China Spallation Neutron Source (CSNS), Institute of Physics, CAS, China
 10. [**Prof. Ping Miao**](https://people.ucas.ac.cn/~pingmiao) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China
 11. [**Prof. Xunxiang Hu**](https://physics.scu.edu.cn/info/1029/3608.htm) — Sichuan University, China
 12. [**Prof. Wang Hay Kan**](https://people.ucas.ac.cn/~jianhx) — China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China

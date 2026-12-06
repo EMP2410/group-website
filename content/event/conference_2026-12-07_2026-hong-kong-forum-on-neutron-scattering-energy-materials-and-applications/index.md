@@ -218,7 +218,7 @@ Additionally, the forum will provide opportunities for students and early-career
 
 ![Prof. Lunhua He](speaker_he_lunhua.jpg)
 
-[**Prof. Lunhua He**](https://people.ucas.ac.cn/~0004064) — *China Spallation Neutron Source (CSNS), Institute of High Energy Physics, CAS, China*
+[**Prof. Lunhua He**](https://people.ucas.ac.cn/~0004064) — *China Spallation Neutron Source (CSNS), Institute of Physics, CAS, China*
 
 </div>
 
@@ -283,7 +283,7 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | 10:15 – 10:30 | Welcome remarks |
 | 10:30 – 11:00 | **Talk 1** — Prof. Eduardo Granado Monteiro da Silva (UNICAMP, Brazil): *Magnetism, orbital physics, and crystal structures of selected transition-metal oxides investigated with neutrons and synchrotron light* |
 | 11:00 – 11:30 | Break and group photo |
-| 11:30 – 12:00 | **Talk 2** — Prof. Lunhua He (CSNS, IHEP CAS, China): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
+| 11:30 – 12:00 | **Talk 2** — Prof. Lunhua He (CSNS, IPHY CAS, China): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
 | 12:00 – 14:00 | Lunch at Faculty Lounge, 9F, BOC, CityUHK |
 | 14:00 – 14:30 | **Talk 3** — Prof. Lars Bannenberg (TU Delft, Netherlands): *Neutron reflectometry for energy materials: Examples from the Delft neutron reflectometer* |
 | 14:30 – 15:00 | **Talk 4** — Dr. James Steele (University of Oxford, UK): *Understanding Electrochemical Structural Evolution of NaₓNiO₂ Cathodes for Sodium-ion Batteries via In/Ex situ and Operando X-Ray & Neutron Diffraction* |
