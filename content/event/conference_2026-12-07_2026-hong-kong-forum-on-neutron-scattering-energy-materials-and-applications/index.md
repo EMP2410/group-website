@@ -264,7 +264,7 @@ Additionally, the forum will provide opportunities for students and early-career
 
 ## Program
 
-Each talk lasts 30 minutes. Titles that have not been released yet are marked *(title to be confirmed)*.
+Each talk lasts 30 minutes.
 
 *Lunch, dinner, excursion and tour activities are open to speakers and invited guests only.*
 
@@ -279,8 +279,9 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 
 | Time | Event |
 | --- | --- |
-| 10:00 – 10:15 | Opening remarks |
-| 10:15 – 10:30 | Welcome remarks |
+| 10:00 – 10:05 | Opening remarks |
+| 10:05 – 10:10 | Welcome remarks |
+| 10:10 – 10:30 | Brief Introduction of CSNS by Prof. Wen Yin |
 | 10:30 – 11:00 | Break and group photo |
 | 11:00 – 11:30 | **Talk 1** — Prof. Eduardo Granado Monteiro da Silva (UNICAMP, Brazil): *Magnetism, orbital physics, and crystal structures of selected transition-metal oxides investigated with neutrons and synchrotron light* |
 | 11:30 – 12:00 | **Talk 2** — Prof. Lunhua He (CSNS, IPHY CAS, China): *Research Progress and Applications of the General Purpose Powder Diffractometer in Energy Materials* |
