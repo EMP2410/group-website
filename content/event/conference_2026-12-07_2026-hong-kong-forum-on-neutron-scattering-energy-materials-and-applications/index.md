@@ -192,6 +192,14 @@ Additionally, the forum will provide opportunities for students and early-career
 
 <div class="speaker-card" data-initial="Y">
 
+![Prof. Yang Ren](speaker_ren_yang.jpg)
+
+[**Prof. Yang Ren**](https://www.jclabemp.hk/author/yangren/) — *City University of Hong Kong, Hong Kong SAR*
+
+</div>
+
+<div class="speaker-card" data-initial="Y">
+
 ![Prof. Yandong Wang](speaker_wang_yandong.jpg)
 
 [**Prof. Yandong Wang**](https://faculty.ustb.edu.cn/YandongWang/zh_CN/jsxx/91939/jsxx/jsxx.htm) — *University of Science and Technology Beijing, China*
@@ -251,14 +259,6 @@ Additionally, the forum will provide opportunities for students and early-career
 ![Prof. Qi Liu](speaker_liu_qi.jpg)
 
 [**Prof. Qi Liu**](https://www.jclabemp.hk/author/qiliu/) — *City University of Hong Kong, Hong Kong SAR*
-
-</div>
-
-<div class="speaker-card" data-initial="Y">
-
-![Prof. Yang Ren](speaker_ren_yang.jpg)
-
-[**Prof. Yang Ren**](https://www.jclabemp.hk/author/yangren/) — *City University of Hong Kong, Hong Kong SAR*
 
 </div>
 
