@@ -49,7 +49,7 @@ The confirmed invited-speaker lineup for the 2026 Forum:
 12. [**Prof. Xinhui Lu**](https://wp.phy.cuhk.edu.hk/teaching-staff/lu-xinhui/) — The Chinese University of Hong Kong, Hong Kong SAR
 13. [**Prof. Qi Liu**](https://www.jclabemp.hk/author/qiliu/) — City University of Hong Kong, Hong Kong SAR
 14. **Dr. Jiasen Guo** — City University of Hong Kong, Hong Kong SAR
-15. [**Prof. Yang Ren**](https://www.jclabemp.hk/author/yangren/) — City University of Hong Kong, Hong Kong SAR
+15. **Prof. Zonghai Chen** — Beijing University of Technology, China
 
 The scientific programme and the registration details are listed on the forum page.
 

@@ -192,14 +192,6 @@ Additionally, the forum will provide opportunities for students and early-career
 
 <div class="speaker-card" data-initial="Y">
 
-![Prof. Yang Ren](speaker_ren_yang.jpg)
-
-[**Prof. Yang Ren**](https://www.jclabemp.hk/author/yangren/) — *City University of Hong Kong, Hong Kong SAR*
-
-</div>
-
-<div class="speaker-card" data-initial="Y">
-
 ![Prof. Yandong Wang](speaker_wang_yandong.jpg)
 
 [**Prof. Yandong Wang**](https://faculty.ustb.edu.cn/YandongWang/zh_CN/jsxx/91939/jsxx/jsxx.htm) — *University of Science and Technology Beijing, China*
@@ -262,6 +254,12 @@ Additionally, the forum will provide opportunities for students and early-career
 
 </div>
 
+<div class="speaker-card" data-initial="Z">
+
+**Prof. Zonghai Chen** — *Beijing University of Technology, China*
+
+</div>
+
 </div>
 
 ## Program
@@ -303,7 +301,7 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 | 10:30 – 11:00 | **Talk 9** — Prof. Xunxiang Hu (Sichuan University, China): *Yttrium Hydride as a High-Temperature Neutron Moderator: From Hydrogen Dynamics to Microreactor Applications* |
 | 11:00 – 11:15 | Break |
 | 11:15 – 11:45 | **Talk 10** — Prof. Bing Li (Institute of Metal Research, CAS, China): *Neutron scattering study of barocaloric materials* |
-| 11:45 – 12:15 | **Talk 11** — Prof. Qi Liu (CityUHK, Hong Kong SAR): *(title to be confirmed)* |
+| 11:45 – 12:15 | **Talk 11** — Prof. Yandong Wang (University of Science and Technology Beijing, China): *Metallic Materials for Nuclear Energy: New Insights via Synchrotron X-ray and Neutron Diffraction* |
 | 12:15 – 13:45 | Lunch at Lodge Bistro, Academic Exchange Building, CityUHK |
 | 13:45 – 20:30 | Lamma Island (南丫島) excursion (easy hiking) and seafood dinner |
 
@@ -311,11 +309,11 @@ Each talk lasts 30 minutes. Titles that have not been released yet are marked *(
 
 | Time | Event |
 | --- | --- |
-| 10:00 – 10:30 | **Talk 12** — Prof. Yandong Wang (University of Science and Technology Beijing, China): *Metallic Materials for Nuclear Energy: New Insights via Synchrotron X-ray and Neutron Diffraction* |
-| 10:30 – 11:00 | **Talk 13** — Dr. Jiasen Guo (CityUHK, Hong Kong SAR): *Neutron scattering study of coupled spin, lattice and charge in multiferroic CuCrP₂S₆* |
+| 10:00 – 10:30 | **Talk 12** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *Linking Multiscale Morphology to Device Loss Mechanisms in Organic Photovoltaics* |
+| 10:30 – 11:00 | **Talk 13** — Prof. Qi Liu (CityUHK, Hong Kong SAR): *High-capacity Lithium-rich Cathode Materials for High-energy Lithium-ion Batteries* |
 | 11:00 – 11:15 | Break |
-| 11:15 – 11:45 | **Talk 14** — Prof. Xinhui Lu (CUHK, Hong Kong SAR): *Linking Multiscale Morphology to Device Loss Mechanisms in Organic Photovoltaics* |
-| 11:45 – 12:15 | **Talk 15** — Prof. Yang Ren (CityUHK, Hong Kong SAR): *(title to be confirmed)* |
+| 11:15 – 11:45 | **Talk 14** — Dr. Jiasen Guo (CityUHK, Hong Kong SAR): *Neutron scattering study of coupled spin, lattice and charge in multiferroic CuCrP₂S₆* |
+| 11:45 – 12:15 | **Talk 15** — Prof. Zonghai Chen (Beijing University of Technology, China): *Neutron scattering for battery research* |
 | 12:15 – 14:00 | Lunch at City Chinese Restaurant, 8/F, BOC, CityUHK |
 | 14:00 – 15:30 | Lab tour |
 | 15:30 – 16:00 | Break |
