@@ -65,13 +65,14 @@ sections:
           group: Visiting Scholars
           layout: member
           # Visiting fellows and visiting students share one tier. The order
-          # is fixed here on purpose: staff first, students last.
+          # is fixed here on purpose: the visiting staff first, then the
+          # visiting student.
           members:
-            - quyaohui
             - yangyulong
             - liulihua
             - pengbo
             - wenjiayun
+            - quyaohui
             - zhangjingxi
         - name: Administration
           group: Administration
