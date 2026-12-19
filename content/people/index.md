@@ -64,9 +64,15 @@ sections:
         - name: Visiting Scholars
           group: Visiting Scholars
           layout: member
-        - name: Visiting Students
-          group: Visiting Students
-          layout: member
+          # Visiting fellows and visiting students share one tier. The order
+          # is fixed here on purpose: staff first, students last.
+          members:
+            - quyaohui
+            - yangyulong
+            - liulihua
+            - pengbo
+            - wenjiayun
+            - zhangjingxi
         - name: Administration
           group: Administration
           layout: member
@@ -91,9 +97,14 @@ sections:
             - name: Former Visiting Scholars
               group: Alumni/Former Visiting Scholars
               layout: member
-            - name: Former Visiting Students
-              group: Alumni/Former Visiting Students
-              layout: member
+              # Fixed order: Pan Yu sits right after Chen Cunguang, the rest
+              # keeps the chronological order. `members` bypasses the group
+              # query, so anyone new has to be added here as well.
+              members:
+                - chencunguang
+                - panyu
+                - bincao
+                - maqincan
       sort_by: Params.period_start
       sort_ascending: true
     design:
