@@ -5,8 +5,12 @@
 /resources/
 public/
 assets/jsconfig.json
-.hugo_build.lock 
-public/ 
-.hugo_build.lock 
-public/ 
-resources/ 
+.hugo_build.lock
+
+# Local build logs / scratch output that used to be committed by accident
+_hugo_*.log
+_hugo_*.err
+_authors_list.txt
+
+# Editor backups of content pages (Hugo would publish these as downloads)
+*.bak
