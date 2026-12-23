@@ -196,7 +196,7 @@ The meeting also carried the social programme that has become a fixture of the f
 
 <div class="forum-gallery" id="forum-gallery">
 
-{{< figure src="image1.jpg" caption="The main hall of Eminence Galaxy, CityUHK, during the scientific sessions" >}}
+{{< figure src="image1.jpg" caption="Participants seated in the Eminence Galaxy meeting room at CityUHK" >}}
 
 {{< figure src="image2.jpg" caption="Prof. Wen Yin introducing the IHEP and CSNS facilities at the opening of the forum" >}}
 
@@ -212,7 +212,7 @@ The meeting also carried the social programme that has become a fixture of the f
 
 {{< figure src="image8.jpg" caption="Questions from the audience during the discussion session" >}}
 
-{{< figure src="image9.jpg" caption="Session chair and speaker preparing for the discussion" >}}
+{{< figure src="image9.jpg" caption="A participant raising a question during the discussion session" >}}
 
 {{< figure src="image10.jpg" caption="Group photo of forum participants" >}}
 
