@@ -1,6 +1,8 @@
 ---
 title: "2026 Hong Kong Forum on Neutron Scattering Concludes Successfully"
-date: "2026-12-19"
+date: "2026-12-11"
+aliases:
+  - /post/2026-12-19_hk-forum-2026-concluded/
 tags: ["forum", "neutron"]
 featured: false
 summary: "The 2026 Hong Kong Forum on Neutron Scattering was held from 7 to 11 December 2026 at CityUHK, gathering 15 invited speakers from six countries to discuss energy materials and applications."
