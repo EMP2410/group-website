@@ -218,7 +218,7 @@ The meeting also carried the social programme that has become a fixture of the f
 
 {{< figure src="image11.jpg" caption="Group photo during the Lamma Island excursion" >}}
 
-{{< figure src="image12.jpg" caption="Informal dinner with participants during the post-forum visit" >}}
+{{< figure src="image12.jpg" caption="Seafood dinner on Lamma Island with forum participants" >}}
 
 </div>
 <div class="forum-gallery-hint">12 photos — click the pile to expand</div>
