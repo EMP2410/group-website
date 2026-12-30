@@ -34,7 +34,7 @@ sections:
       css_class: fullscreen emp-hero-section
     content:
       slides:
-        - title: A Tour of CityU
+        - title: A Tour of CityUHK
           subtitle: Follow our students from the City University of Hong Kong campus to the Hong Kong JC STEM Lab of Energy and Materials Physics.
           duration_ms: 15000
           video:
@@ -118,7 +118,7 @@ sections:
       title: Our Team
       subtitle: One laboratory, four research groups
       text: |
-        <p class="emp-about-body">The Hong Kong JC STEM Lab of <em>Energy and Materials Physics</em> is a large CityU laboratory. Faculty, postdoctoral researchers and students work side by side across four research areas, sharing the same instruments, the same beamtime and the same group meetings.</p>
+        <p class="emp-about-body">The Hong Kong JC STEM Lab of <em>Energy and Materials Physics</em> is a large CityUHK laboratory. Faculty, postdoctoral researchers and students work side by side across four research areas, sharing the same instruments, the same beamtime and the same group meetings.</p>
         <ul class="emp-team-list">
         <li><strong>Director</strong> — <a href="{{< relref "/authors/yangren" >}}">Prof. Yang Ren</a>, Chair Professor and Head of the Department of Physics, City University of Hong Kong</li>
         <li><strong>Principal Investigators</strong> — <a href="{{< relref "/authors/lidanfeng" >}}">Prof. Danfeng Denver Li</a> (oxide heterostructures and low-dimensional superconductivity), <a href="{{< relref "/authors/qiliu" >}}">Prof. Qi Liu</a> (neutron and synchrotron probes of energy materials), <a href="{{< relref "/authors/majunzhang" >}}">Prof. Junzhang Ma</a> (topological and correlated quantum materials), <a href="{{< relref "/authors/yuchai" >}}">Prof. Yu Chai</a> (soft matter at interfaces) and <a href="{{< relref "/authors/haixingli" >}}">Prof. Haixing Li</a> (single-molecule transport and molecular electronics)</li>
