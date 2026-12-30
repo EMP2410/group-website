@@ -39,7 +39,7 @@ sections:
           link: 'https://emp2410.github.io/personal-site/'
         - icon: graduation-cap
           icon_pack: fas
-          name: CityU Scholar Profile
+          name: CityUHK Scholar Profile
           link: 'https://scholars.cityu.edu.hk/en/persons/yang-ren'
         - icon: orcid
           icon_pack: ai

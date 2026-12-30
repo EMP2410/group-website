@@ -27,7 +27,7 @@ organizations:
     url: 'https://scholars.cityu.edu.hk/en/organisations/department-of-materials-science-and-engineering/'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Yang REN is Chair Professor and Head at the Department of Physics, City University of Hong Kong, and Director of the Hong Kong JC STEM Lab of "Energy and Materials Physics". He leads a large CityU laboratory of faculty, postdoctoral researchers and students working across energy and materials physics.
+bio: Yang REN is Chair Professor and Head at the Department of Physics, City University of Hong Kong, and Director of the Hong Kong JC STEM Lab of "Energy and Materials Physics". He leads a large CityUHK laboratory of faculty, postdoctoral researchers and students working across energy and materials physics.
 
 interests:
   - Synchrotron X-ray Scattering
@@ -108,4 +108,4 @@ user_groups:
   - Director
 ---
 
-Yang REN is Chair Professor and Head at the Department of Physics, City University of Hong Kong (CityU), and Director of the Hong Kong JC STEM Lab of "Energy and Materials Physics". Prior to joining CityU in 2021, he was a Senior Physicist at Argonne National Laboratory, and a lead beamline scientist at the Advanced Photon Source. His research interests focus on the structure–property studies of materials by utilizing synchrotron X-ray and neutron scattering and other techniques, including investigations of phase transitions, correlated electron systems, engineering materials, nanoparticles and nanocomposites, and energy storage and conversion materials. He has published nearly 940 peer-reviewed articles in *Nature*, *Science*, *Physical Review Letters* and other prestigious journals, with a Google H-index of 114 and over 51,000 citations.
+Yang REN is Chair Professor and Head at the Department of Physics, City University of Hong Kong (CityUHK), and Director of the Hong Kong JC STEM Lab of "Energy and Materials Physics". Prior to joining CityUHK in 2021, he was a Senior Physicist at Argonne National Laboratory, and a lead beamline scientist at the Advanced Photon Source. His research interests focus on the structure–property studies of materials by utilizing synchrotron X-ray and neutron scattering and other techniques, including investigations of phase transitions, correlated electron systems, engineering materials, nanoparticles and nanocomposites, and energy storage and conversion materials. He has published nearly 940 peer-reviewed articles in *Nature*, *Science*, *Physical Review Letters* and other prestigious journals, with a Google H-index of 114 and over 51,000 citations.
